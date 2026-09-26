@@ -19,5 +19,7 @@ namespace app
         static TanksApplication* GetTemplateApplication();
 
         void Init() override;
+
+        void CreateInitialSingletonComponents() override;
     };
 }

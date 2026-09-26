@@ -2,6 +2,7 @@
 #include "generated/Classes.generated.h"
 #include "generated/Systems.generated.h"
 #include "engine/ecs/Prefab.h"
+#include "singleton_components/EnemyWorldStateComponent.h"
 
 namespace app
 {
@@ -19,5 +20,12 @@ namespace app
 #if !SPARK_EDITOR
         m_World.LoadScene("/assets/maps/L_Simple.sass");
 #endif
+    }
+
+    void TanksApplication::CreateInitialSingletonComponents()
+    {
+        Application::CreateInitialSingletonComponents();
+
+        m_World.AddSingletonComponent<EnemyWorldStateComponent>();
     }
 }

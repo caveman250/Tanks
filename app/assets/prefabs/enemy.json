@@ -104,6 +104,9 @@
             "HealthComponent": {
                 "health": "Float"
             }
+        },
+        {
+            "EnemyTurretComponent": null
         }
     ],
     "root": {
@@ -278,6 +281,9 @@
                                             }
                                         }
                                     }
+                                },
+                                {
+                                    "EnemyTurretComponent": null
                                 }
                             ]
                         }

@@ -69,24 +69,11 @@ namespace app
 
                     math::Vec3 mouseLocalPos = math::Inverse(transform.parent->worldTransform) * math::Vec4{ mouseWorldPos.x, mouseWorldPos.y, mouseWorldPos.z, 1.f };
 
-                    const math::Vec3 f(math::Normalized(mouseLocalPos - transform.pos));
-                    const math::Vec3 s(math::Normalized(Cross(f, math::Vec3(0.f, 1.f, 0.f))));
-                    const math::Vec3 u(Cross(s, f));
+                    math::Vec3 dir = mouseLocalPos - transform.pos;
+                    float yaw = std::atan2(dir.x, dir.z);
+                    transform.rot.y = math::Degrees(yaw);
 
-                    math::Mat4 rotMat(1);
-                    rotMat[0][0] = s.x;
-                    rotMat[1][0] = s.y;
-                    rotMat[2][0] = s.z;
-                    rotMat[0][1] = u.x;
-                    rotMat[1][1] = u.y;
-                    rotMat[2][1] = u.z;
-                    rotMat[0][2] = f.x;
-                    rotMat[1][2] = f.y;
-                    rotMat[2][2] = f.z;
-                    rotMat[3][0] = -Dot(s, transform.pos);
-                    rotMat[3][1] = -Dot(u, transform.pos);
-                    rotMat[3][2] = Dot(f, transform.pos);
-                    transform.rot = math::EulerFromMat4(rotMat);
+                    math::Vec3 f = math::Normalized(dir);
 
                     worldPos = math::Vec3{ transform.worldTransform[3].x, transform.worldTransform[3].y, transform.worldTransform[3].z };
                     input::InputUtil::ProcessMouseEvents(entity, input, [transform, worldPos, entity, f](const input::MouseEvent& mouseEvent)

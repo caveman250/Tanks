@@ -27,17 +27,12 @@
             }
         },
         {
-            "AABBColliderComponent": {
-                "aabb": "Object",
+            "OBBColliderComponent": {
+                "center": "Object",
+                "extents": "Object",
                 "collisionChannel": "Object",
                 "dynamic": "bool",
                 "onCollisionEnter": "Object"
-            }
-        },
-        {
-            "AABB": {
-                "center": "Object",
-                "size": "Object"
             }
         },
         {
@@ -119,23 +114,19 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 0.25,
-                                                        "y": 0.25,
-                                                        "z": 0.25
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 0.125,
+                                                "y": 0.125,
+                                                "z": 0.125
                                             }
                                         },
                                         "dynamic": true,

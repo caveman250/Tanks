@@ -13,9 +13,8 @@
 #include "components/HealthComponent.h"
 #include "components/PlayerComponent.h"
 #include "engine/ecs/Signal.h"
-#include "engine/geo/components/AABBColliderComponent.h"
+#include "engine/geo/components/OBBColliderComponent.h"
 #include "engine/geo/singleton_components/CollisionComponent.h"
-#include "engine/geo/util/CollisionUtil.h"
 #include "platform/IWindow.h"
 #include "singleton_components/EnemyWorldStateComponent.h"
 
@@ -25,25 +24,43 @@ namespace app
     {
         return ecs::SystemDeclaration()
                .WithComponent<const PlayerComponent>()
-               .WithComponent<ecs::components::TransformComponent>()
+               .WithComponent<const geo::components::OBBColliderComponent>()
                .WithSingletonComponent<EnemyWorldStateComponent>()
+               .WithSingletonComponent<const geo::singleton_components::CollisionComponent>()
                .WithDependency<PlayerMovementSystem>();
     }
 
     void EnemyWorldStateSystem::OnUpdate(const ecs::QueryResults& results)
     {
+        auto* worldState = results.updateData.GetSingletonComponent<EnemyWorldStateComponent>();
+
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
             const auto& entities = updateData.GetEntities();
-            auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
             auto* worldState = updateData.GetSingletonComponent<EnemyWorldStateComponent>();
+            const auto* collision = updateData.GetSingletonComponent<const geo::singleton_components::CollisionComponent>();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
-                auto& transform = transforms[i];
+                const auto record = collision->colliders.find(entities[i]);
+                if (record == collision->colliders.end()) continue;
 
-                worldState->playerPos = transform.pos;
+                if (worldState->playerId == ecs::InvalidEntity)
+                {
+                    worldState->playerId = entities[i];
+                }
+                worldState->playerPos = math::Vec3(record->second.worldTransform[3]);
+                worldState->playerOBB = record->second.obb;
             }
         });
+
+        for (auto& alert : worldState->alerts | std::views::reverse)
+        {
+            alert.timeRemaining -= Application::Get()->GetDeltaTime();
+            if (alert.timeRemaining < 0.f)
+            {
+                std::erase(worldState->alerts, alert);
+            }
+        }
     }
 }

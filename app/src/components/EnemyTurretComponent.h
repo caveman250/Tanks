@@ -8,8 +8,15 @@ namespace app
         SPARK_COMPONENT()
 
         float fireTimer = 0.f;
+        float worldY = 0.f;
 
         SPARK_MEMBER(Serialized)
-        float fireInterval = 1.f;
+        float fireInterval = 100.f;
+
+        SPARK_MEMBER(Serialized)
+        float rotateSpeed = 1.f;
+
+        SPARK_MEMBER(Serialized)
+        float acceptableFireAngleDegrees = 5.f;
     };
 }

@@ -53,6 +53,31 @@
             }
         },
         {
+            "OBBColliderComponent": {
+                "center": "Object",
+                "collisionChannel": "Object",
+                "dynamic": "bool",
+                "extents": "Object",
+                "onCollisionEnter": "Object"
+            }
+        },
+        {
+            "Signal<Id, Id>": {
+                "m_RegisteredHandles": "Array"
+            }
+        },
+        {
+            "SignalHandle": {
+                "functionName": "String",
+                "systemName": "String"
+            }
+        },
+        {
+            "CollisionChannel": {
+                "channel": "String"
+            }
+        },
+        {
             "MeshComponent": {
                 "materialAsset": "Object",
                 "materialInstanceAsset": "Object",
@@ -74,36 +99,6 @@
         {
             "AssetReference<MaterialInstance>": {
                 "m_AssetPath": "String"
-            }
-        },
-        {
-            "AABBColliderComponent": {
-                "aabb": "Object",
-                "collisionChannel": "Object",
-                "dynamic": "bool",
-                "onCollisionEnter": "Object"
-            }
-        },
-        {
-            "AABB": {
-                "center": "Object",
-                "size": "Object"
-            }
-        },
-        {
-            "Signal<Id>": {
-                "m_RegisteredHandles": "Array"
-            }
-        },
-        {
-            "SignalHandle": {
-                "functionName": "String",
-                "systemName": "String"
-            }
-        },
-        {
-            "CollisionChannel": {
-                "channel": "String"
             }
         },
         {
@@ -300,6 +295,38 @@
                             },
                             "components": [
                                 {
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        },
+                                        "dynamic": false,
+                                        "onCollisionEnter": {
+                                            "Signal<Id, Id>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": null
+                                                }
+                                            }
+                                        },
+                                        "collisionChannel": {
+                                            "CollisionChannel": {
+                                                "channel": "Default"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
                                     "MeshComponent": {
                                         "model": {
                                             "AssetReference<Model>": {
@@ -362,28 +389,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 4.0,
-                                                        "y": 2.0,
-                                                        "z": 4.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -460,28 +483,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 4.0,
-                                                        "y": 2.0,
-                                                        "z": 2.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -558,28 +577,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 4.0,
-                                                        "y": 2.0,
-                                                        "z": 2.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -656,28 +671,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 1.0,
-                                                        "y": 2.0,
-                                                        "z": 20.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -754,28 +765,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 1.0,
-                                                        "y": 2.0,
-                                                        "z": 18.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -852,28 +859,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 18.0,
-                                                        "y": 2.0,
-                                                        "z": 1.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -917,7 +920,7 @@
                                             "Vec3": {
                                                 "x": 4.683509826660156,
                                                 "y": 2.0,
-                                                "z": 18.995676040649414
+                                                "z": 20.278820037841797
                                             }
                                         },
                                         "rot": {
@@ -950,28 +953,24 @@
                             },
                             "components": [
                                 {
-                                    "AABBColliderComponent": {
-                                        "aabb": {
-                                            "AABB": {
-                                                "center": {
-                                                    "Vec3": {
-                                                        "x": 0.0,
-                                                        "y": 0.0,
-                                                        "z": 0.0
-                                                    }
-                                                },
-                                                "size": {
-                                                    "Vec3": {
-                                                        "x": 18.0,
-                                                        "y": 2.0,
-                                                        "z": 1.0
-                                                    }
-                                                }
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": false,
                                         "onCollisionEnter": {
-                                            "Signal<Id>": {
+                                            "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
                                                     "struct": "SignalHandle",
                                                     "contents": null
@@ -1103,9 +1102,9 @@
                             },
                             "pos": {
                                 "Vec3": {
-                                    "x": 13.331210136413574,
+                                    "x": 8.899406433105469,
                                     "y": 0.670285701751709,
-                                    "z": 0.625244140625
+                                    "z": 8.772621154785156
                                 }
                             },
                             "rot": {
@@ -1133,9 +1132,69 @@
                             },
                             "pos": {
                                 "Vec3": {
-                                    "x": 0.0,
+                                    "x": 16.82414436340332,
                                     "y": 0.6700000166893005,
-                                    "z": -13.097663879394531
+                                    "z": -0.7762794494628906
+                                }
+                            },
+                            "rot": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "scale": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 1.0,
+                                    "z": 1.0
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "ScenePrefabData": {
+                            "prefab": {
+                                "AssetReference<Prefab>": {
+                                    "m_AssetPath": "/assets/prefabs/enemy.sass"
+                                }
+                            },
+                            "pos": {
+                                "Vec3": {
+                                    "x": 0.565032958984375,
+                                    "y": 0.6700000166893005,
+                                    "z": -5.89357328414917
+                                }
+                            },
+                            "rot": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "scale": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 1.0,
+                                    "z": 1.0
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "ScenePrefabData": {
+                            "prefab": {
+                                "AssetReference<Prefab>": {
+                                    "m_AssetPath": "/assets/prefabs/enemy.sass"
+                                }
+                            },
+                            "pos": {
+                                "Vec3": {
+                                    "x": 5.198638916015625,
+                                    "y": 0.6700000166893005,
+                                    "z": -4.258522987365723
                                 }
                             },
                             "rot": {
@@ -1158,15 +1217,15 @@
             },
             "m_EditorCameraPos": {
                 "Vec3": {
-                    "x": 38.74159240722656,
-                    "y": 26.569955825805664,
-                    "z": -7.792924880981445
+                    "x": 32.15074920654297,
+                    "y": 18.50753402709961,
+                    "z": -3.944153070449829
                 }
             },
             "m_EditorCameraRot": {
                 "Vec3": {
-                    "x": -0.5749998092651367,
-                    "y": 5.065005302429199,
+                    "x": -0.6450021266937256,
+                    "y": 4.660009860992432,
                     "z": 0.0
                 }
             },

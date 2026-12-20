@@ -1,29 +1,28 @@
 #include "PlayerTurretSystem.h"
 
+#include "engine/Application.h"
 #include "components/PlayerTurretComponent.h"
+#include "components/BulletComponent.h"
+#include "components/HealthComponent.h"
 #include "engine/ecs/components/TransformComponent.h"
 #include "engine/input/InputComponent.h"
 #include "engine/camera/ActiveCameraComponent.h"
 #include "engine/math/util/ViewportUtil.h"
 #include "engine/input/InputUtil.h"
-#include "engine/ui/Rect.h"
-#include "components/BulletComponent.h"
-#include "components/HealthComponent.h"
-#include "engine/ecs/Signal.h"
-#include "engine/geo/components/AABBColliderComponent.h"
-#include "engine/geo/singleton_components/CollisionComponent.h"
-#include "engine/geo/util/CollisionUtil.h"
-#include "platform/IWindow.h"
+#include "engine/geo/components/OBBColliderComponent.h"
+#include "PlayerTurretAim.h"
+#include "components/EnemyComponent.h"
+#include "singleton_components/EnemyWorldStateComponent.h"
 
 namespace app
 {
     ecs::SystemDeclaration PlayerTurretSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
-               .WithComponent<const PlayerTurretComponent>()
+               .WithComponent<PlayerTurretComponent>()
                .WithComponent<ecs::components::TransformComponent>()
                .WithSingletonComponent<input::InputComponent>()
-               .WithSingletonComponent<camera::ActiveCameraComponent>();
+               .WithSingletonComponent<const camera::ActiveCameraComponent>();
     }
 
     void PlayerTurretSystem::OnUpdate(const ecs::QueryResults& results)
@@ -33,81 +32,103 @@ namespace app
             const auto& entities = updateData.GetEntities();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
             auto* input = updateData.GetSingletonComponent<input::InputComponent>();
-            auto* camera = updateData.GetSingletonComponent<camera::ActiveCameraComponent>();
+            const auto* camera = updateData.GetSingletonComponent<const camera::ActiveCameraComponent>();
+            const auto viewportSize = Application::Get()->GetGameViewportSize();
 
-#if SPARK_EDITOR
-            const auto viewportRect = Application::Get()->GetEditor()->GetViewportRect();
-            const math::IntVec2 mousePos = editor::util::ScreenSpaceToGameViewportSpace( input->mouseX,  input->mouseY);
-#else
-            auto* window = Application::Get()->GetWindow();
-            const auto viewportRect = ui::Rect{ { 0, 0 },  { window->GetWidth(), window->GetHeight()} };
-            const math::IntVec2 mousePos = { input->mouseX, input->mouseY };
-#endif
+            if (viewportSize.x <= 0 || viewportSize.y <= 0)
+            {
+                return;
+            }
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 const auto& entity = entities[i];
                 auto& transform = transforms[i];
+                const math::Mat4 parentWorldTransform = transform.parent
+                    ? transform.parent->worldTransform
+                    : math::Mat4(1.f);
 
-                if (transform.parent)
+                if (transform.parent && transform.parent->worldTransform[3].x == std::numeric_limits<float>::max())
                 {
-                    math::Vec3 worldPos = math::Vec3{ transform.worldTransform[3].x, transform.worldTransform[3].y, transform.worldTransform[3].z };
-                    if (worldPos == std::numeric_limits<float>::max())
-                    {
-                        continue;
-                    }
-
-                    math::Vec3 mouseWorldPos = math::util::ScreenToWorldPoint(mousePos
-                                                          , camera->pos
-                                                          , camera->view
-                                                          , camera->proj
-                                                          , math::Vec4(0.f,
-                                                              0.f,
-                                                              static_cast<float>(viewportRect.size.x),
-                                                              static_cast<float>(viewportRect.size.y)),
-                                                          worldPos.y);
-
-                    math::Vec3 mouseLocalPos = math::Inverse(transform.parent->worldTransform) * math::Vec4{ mouseWorldPos.x, mouseWorldPos.y, mouseWorldPos.z, 1.f };
-
-                    math::Vec3 dir = mouseLocalPos - transform.pos;
-                    float yaw = std::atan2(dir.x, dir.z);
-                    transform.rot.y = math::Degrees(yaw);
-
-                    math::Vec3 f = math::Normalized(dir);
-
-                    worldPos = math::Vec3{ transform.worldTransform[3].x, transform.worldTransform[3].y, transform.worldTransform[3].z };
-                    input::InputUtil::ProcessMouseEvents(entity, input, [transform, worldPos, entity, f](const input::MouseEvent& mouseEvent)
-                    {
-                        if (mouseEvent.button == input::MouseButton::Left && mouseEvent.state == input::KeyState::Down)
-                        {
-                            auto* world = Application::Get()->GetWorld();
-                            math::Vec3 forward = transform.parent->worldTransform * math::Vec4(f, 0.f);
-                            auto bulletPos = worldPos + forward * 2;
-
-                            auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(), asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/bullet.sass"), &bulletPos, nullptr, nullptr, false);
-                            std::function func = [forward, parent = entity](const ecs::Id&, BulletComponent* bullet, geo::components::AABBColliderComponent* aabb)
-                            {
-                                bullet->velocity = forward;
-
-                                aabb->onCollisionEnter.Subscribe([](ecs::Id bullet, ecs::Id other)
-                                {
-                                    auto* world = Application::Get()->GetWorld();
-                                    world->DestroyEntity(bullet);
-                                    if (world->HasComponent<HealthComponent>(other))
-                                    {
-                                        auto* health = world->GetComponent<HealthComponent>(other);
-                                        health->health -= 20;
-                                    }
-                                });
-
-                            };
-                            newPrefab.ForEachEntity<BulletComponent, geo::components::AABBColliderComponent>(func);
-                        }
-
-                        return false;
-                    });
+                    continue;
                 }
 
+                const math::Vec4 worldPosition = parentWorldTransform * math::Vec4(transform.pos, 1.f);
+                if (!std::isfinite(worldPosition.x) || !std::isfinite(worldPosition.y) ||
+                    !std::isfinite(worldPosition.z) || !std::isfinite(worldPosition.w) ||
+                    std::abs(worldPosition.w) < 1e-6f)
+                {
+                    continue;
+                }
+
+                const math::Vec3 worldPos(worldPosition.x / worldPosition.w,
+                                          worldPosition.y / worldPosition.w,
+                                          worldPosition.z / worldPosition.w);
+                if (!std::isfinite(worldPos.x) || !std::isfinite(worldPos.y) || !std::isfinite(worldPos.z))
+                {
+                    continue;
+                }
+
+#if SPARK_EDITOR
+                if (!editor::util::PosWithinViewport(input->mouseX, input->mouseY))
+                {
+                    continue;
+                }
+                const math::Vec2 mousePos(editor::util::ScreenSpaceToGameViewportSpace(input->mouseX, input->mouseY));
+#else
+                const math::Vec2 mousePos(static_cast<float>(input->mouseX), static_cast<float>(input->mouseY));
+#endif
+                const math::Vec3 rayDirection = math::util::ScreenRay(
+                    mousePos,
+                    camera->pos,
+                    camera->view,
+                    camera->proj,
+                    math::Vec4(0.f, 0.f, static_cast<float>(viewportSize.x), static_cast<float>(viewportSize.y)));
+                const auto aim = util::CalculatePlayerTurretAim(geo::Ray{ camera->pos, rayDirection }, worldPos, parentWorldTransform);
+                if (!aim)
+                {
+                    continue;
+                }
+
+                transform.rot.y = aim->yawDegrees;
+                const math::Vec3 bulletPos = worldPos + aim->worldForward * 2.f;
+                input::InputUtil::ProcessMouseEvents(entity, input, [bulletPos, forward = aim->worldForward](const input::MouseEvent& mouseEvent)
+                {
+                    if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)
+                    {
+                        return false;
+                    }
+
+                    auto* world = Application::Get()->GetWorld();
+                    auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(), asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/bullet.sass"), &bulletPos, nullptr, nullptr, false);
+                    std::function func = [forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
+                    {
+                        bullet->velocity = forward;
+
+                        obb->onCollisionEnter.Subscribe([](ecs::Id bullet, ecs::Id other)
+                        {
+                            auto* world = Application::Get()->GetWorld();
+                            auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
+                            if (world->HasComponent<HealthComponent>(other))
+                            {
+                                auto* health = world->GetComponent<HealthComponent>(other);
+                                health->health -= 20;
+                            }
+
+                            if (world->HasComponent<EnemyComponent>(other))
+                            {
+                                auto* worldState = world->GetSingletonComponent<EnemyWorldStateComponent>();
+                                auto& memory = worldState->enemyMemory[other];
+                                memory.hurtFromDir = -transform->worldTransform[2];
+                                worldState->alerts.emplace_back(Alert(transform->pos, 20.f, 1.f));
+                            }
+
+                            world->DestroyEntity(bullet);
+                        });
+                    };
+                    newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
+                    return true;
+                });
             }
         });
     }

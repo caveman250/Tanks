@@ -1,6 +1,5 @@
 #include "EnemyMovementSystem.h"
 
-#include "EnemyMovementSettings.h"
 #include "EnemyWorldStateSystem.h"
 #include "engine/ecs/components/TransformComponent.h"
 #include "engine/geo/components/OBBColliderComponent.h"

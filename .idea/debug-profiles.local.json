@@ -1,0 +1,10 @@
+{
+  "debug-profiles": [
+    {
+      "id": "deb1fda2-7d7e-456c-9f55-f7503ac130d1",
+      "type": "lldb",
+      "name": "/Users/ouchqt/checkouts/LLVM-22.1.8-macOS-ARM64/bin/lldb",
+      "executable": "/Users/ouchqt/checkouts/LLVM-22.1.8-macOS-ARM64/bin/lldb"
+    }
+  ]
+}

@@ -120,7 +120,7 @@ namespace app
                                 auto* worldState = world->GetSingletonComponent<EnemyWorldStateComponent>();
                                 auto& memory = worldState->enemyMemory[other];
                                 memory.hurtFromDir = -transform->worldTransform[2];
-                                worldState->alerts.emplace_back(Alert(transform->pos, 20.f, 1.f));
+                                worldState->alerts.emplace_back(Alert(transform->pos -  memory.hurtFromDir * 10, 20.f, 1.f));
                             }
 
                             world->DestroyEntity(bullet);

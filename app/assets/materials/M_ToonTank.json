@@ -105,6 +105,11 @@
                     },
                     {
                         "AssetReference<Shader>": {
+                            "m_AssetPath": "/engine_assets/shaders/pbr_maps.sass"
+                        }
+                    },
+                    {
+                        "AssetReference<Shader>": {
                             "m_AssetPath": "/engine_assets/shaders/lighting.sass"
                         }
                     }
@@ -203,7 +208,26 @@
                                                 "contents": [
                                                     {
                                                         "AssetReference<Texture>": {
-                                                            "m_AssetPath": "/assets/textures/toon_tank_palette.sass"
+                                                            "m_AssetPath": "/assets/textures/toon_tank_albedo.sass"
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "Internal_MapItemString_Object": {
+                                    "key": "MaskMap",
+                                    "value": {
+                                        "UniformValue<AssetReference<Texture>>": {
+                                            "value": {
+                                                "struct": "AssetReference<Texture>",
+                                                "contents": [
+                                                    {
+                                                        "AssetReference<Texture>": {
+                                                            "m_AssetPath": "/assets/textures/toon_tank_mask.sass"
                                                         }
                                                     }
                                                 ]

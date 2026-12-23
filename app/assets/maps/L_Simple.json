@@ -118,6 +118,45 @@
             }
         },
         {
+            "WidgetComponent": {
+                "updateEnabled": "bool",
+                "visibility": "String"
+            }
+        },
+        {
+            "RectTransformComponent": {
+                "anchors": "Object",
+                "maxAspectRatio": "Float",
+                "maxHeight": "Float",
+                "maxWidth": "Float",
+                "maxX": "Float",
+                "maxY": "Float",
+                "minAspectRatio": "Float",
+                "minHeight": "Float",
+                "minWidth": "Float",
+                "minX": "Float",
+                "minY": "Float"
+            }
+        },
+        {
+            "Anchors": {
+                "bottom": "Float",
+                "left": "Float",
+                "right": "Float",
+                "top": "Float"
+            }
+        },
+        {
+            "ImageComponent": {
+                "texture": "Object"
+            }
+        },
+        {
+            "AssetReference<Texture>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
             "ScenePrefabData": {
                 "pos": "Object",
                 "prefab": "Object",
@@ -1180,6 +1219,59 @@
                                 }
                             ]
                         }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 21,
+                            "name": "New Entity",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 0.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 20.0,
+                                        "minY": 20.0,
+                                        "maxX": 100.0,
+                                        "maxY": 100.0,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "ImageComponent": {
+                                        "texture": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/engine_assets/textures/default_file.sass"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                }
+                            ]
+                        }
                     }
                 ]
             },
@@ -1310,15 +1402,15 @@
             },
             "m_EditorCameraPos": {
                 "Vec3": {
-                    "x": 44.56026077270508,
-                    "y": 44.60231399536133,
-                    "z": -14.896583557128906
+                    "x": 41.332481384277344,
+                    "y": 37.61944580078125,
+                    "z": -8.198019981384277
                 }
             },
             "m_EditorCameraRot": {
                 "Vec3": {
-                    "x": -0.7450027465820313,
-                    "y": 17.655139923095703,
+                    "x": -0.8050025701522827,
+                    "y": 17.670150756835938,
                     "z": 0.0
                 }
             },

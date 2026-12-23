@@ -30,11 +30,15 @@
             }
         },
         {
-            "PointLightComponent": {
+            "RectLightComponent": {
+                "barnDoorAngle": "Float",
+                "barnDoorLength": "Float",
                 "castShadow": "bool",
                 "color": "Object",
+                "height": "Float",
                 "power": "Float",
-                "shadowDistance": "Float"
+                "range": "Float",
+                "width": "Float"
             }
         },
         {
@@ -104,6 +108,16 @@
             }
         },
         {
+            "SpotLightComponent": {
+                "castShadow": "bool",
+                "color": "Object",
+                "innerAngle": "Float",
+                "outerAngle": "Float",
+                "power": "Float",
+                "range": "Float"
+            }
+        },
+        {
             "ScenePrefabData": {
                 "pos": "Object",
                 "prefab": "Object",
@@ -125,7 +139,7 @@
                     {
                         "SceneEntityData": {
                             "entity": 0,
-                            "name": "Light",
+                            "name": "Corner Light 1",
                             "flags": 0,
                             "children": {
                                 "struct": "uint64_t",
@@ -133,17 +147,21 @@
                             },
                             "components": [
                                 {
-                                    "PointLightComponent": {
+                                    "RectLightComponent": {
                                         "color": {
                                             "Vec3": {
-                                                "x": 0.5,
+                                                "x": 0.0,
                                                 "y": 1.0,
-                                                "z": 0.5
+                                                "z": 1.0
                                             }
                                         },
                                         "power": 100.0,
-                                        "castShadow": true,
-                                        "shadowDistance": 100.0
+                                        "range": 100.0,
+                                        "width": 2.0,
+                                        "height": 1.0,
+                                        "barnDoorAngle": 45.0,
+                                        "barnDoorLength": 2.0,
+                                        "castShadow": true
                                     }
                                 },
                                 {
@@ -153,16 +171,16 @@
                                     "TransformComponent": {
                                         "pos": {
                                             "Vec3": {
-                                                "x": -5.210964202880859,
-                                                "y": 3.8740673065185547,
-                                                "z": 11.007158279418945
+                                                "x": 23.59550666809082,
+                                                "y": 9.054737091064453,
+                                                "z": 18.581682205200195
                                             }
                                         },
                                         "rot": {
                                             "Vec3": {
-                                                "x": 0.0,
-                                                "y": 0.0,
-                                                "z": 0.0
+                                                "x": 116.06250762939453,
+                                                "y": -14.251212120056152,
+                                                "z": -26.717788696289063
                                             }
                                         },
                                         "scale": {
@@ -180,116 +198,6 @@
                     {
                         "SceneEntityData": {
                             "entity": 1,
-                            "name": "Light2",
-                            "flags": 0,
-                            "children": {
-                                "struct": "uint64_t",
-                                "contents": null
-                            },
-                            "components": [
-                                {
-                                    "PointLightComponent": {
-                                        "color": {
-                                            "Vec3": {
-                                                "x": 0.0,
-                                                "y": 1.0,
-                                                "z": 1.0
-                                            }
-                                        },
-                                        "power": 100.0,
-                                        "castShadow": true,
-                                        "shadowDistance": 200.0
-                                    }
-                                },
-                                {
-                                    "RootComponent": null
-                                },
-                                {
-                                    "TransformComponent": {
-                                        "pos": {
-                                            "Vec3": {
-                                                "x": 14.50564956665039,
-                                                "y": 4.344427108764648,
-                                                "z": 9.300477981567383
-                                            }
-                                        },
-                                        "rot": {
-                                            "Vec3": {
-                                                "x": 0.0,
-                                                "y": 0.0,
-                                                "z": 0.0
-                                            }
-                                        },
-                                        "scale": {
-                                            "Vec3": {
-                                                "x": 1.0,
-                                                "y": 1.0,
-                                                "z": 1.0
-                                            }
-                                        }
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "SceneEntityData": {
-                            "entity": 2,
-                            "name": "Light3",
-                            "flags": 0,
-                            "children": {
-                                "struct": "uint64_t",
-                                "contents": null
-                            },
-                            "components": [
-                                {
-                                    "PointLightComponent": {
-                                        "color": {
-                                            "Vec3": {
-                                                "x": 1.0,
-                                                "y": 0.0,
-                                                "z": 1.0
-                                            }
-                                        },
-                                        "power": 100.0,
-                                        "castShadow": true,
-                                        "shadowDistance": 100.0
-                                    }
-                                },
-                                {
-                                    "RootComponent": null
-                                },
-                                {
-                                    "TransformComponent": {
-                                        "pos": {
-                                            "Vec3": {
-                                                "x": -2.1285362243652344,
-                                                "y": 5.618775367736816,
-                                                "z": -12.575996398925781
-                                            }
-                                        },
-                                        "rot": {
-                                            "Vec3": {
-                                                "x": 0.0,
-                                                "y": 0.0,
-                                                "z": 0.0
-                                            }
-                                        },
-                                        "scale": {
-                                            "Vec3": {
-                                                "x": 1.0,
-                                                "y": 1.0,
-                                                "z": 1.0
-                                            }
-                                        }
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "SceneEntityData": {
-                            "entity": 3,
                             "name": "Floor",
                             "flags": 0,
                             "children": {
@@ -383,7 +291,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 4,
+                            "entity": 2,
                             "name": "Wall1",
                             "flags": 0,
                             "children": {
@@ -477,7 +385,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 5,
+                            "entity": 3,
                             "name": "Wall2",
                             "flags": 0,
                             "children": {
@@ -571,7 +479,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 6,
+                            "entity": 4,
                             "name": "Wall3",
                             "flags": 0,
                             "children": {
@@ -665,7 +573,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 7,
+                            "entity": 5,
                             "name": "ExteriorWall1",
                             "flags": 0,
                             "children": {
@@ -759,7 +667,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 8,
+                            "entity": 6,
                             "name": "ExteriorWall2",
                             "flags": 0,
                             "children": {
@@ -853,7 +761,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 9,
+                            "entity": 7,
                             "name": "ExteriorWall3",
                             "flags": 0,
                             "children": {
@@ -947,7 +855,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 10,
+                            "entity": 8,
                             "name": "ExteriorWall4",
                             "flags": 0,
                             "children": {
@@ -1032,6 +940,240 @@
                                                 "x": 1.0,
                                                 "y": 2.0,
                                                 "z": 18.0
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 9,
+                            "name": "Corner Light 2",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "RectLightComponent": {
+                                        "color": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 0.0,
+                                                "z": 1.0
+                                            }
+                                        },
+                                        "power": 100.0,
+                                        "range": 100.0,
+                                        "width": 2.0,
+                                        "height": 1.0,
+                                        "barnDoorAngle": 45.0,
+                                        "barnDoorLength": 2.0,
+                                        "castShadow": true
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": -13.23696517944336,
+                                                "y": 9.054737091064453,
+                                                "z": 19.963977813720703
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 109.61491394042969,
+                                                "y": 22.43580436706543,
+                                                "z": 46.961097717285156
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 10,
+                            "name": "Corner Light 3",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "RectLightComponent": {
+                                        "color": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "power": 100.0,
+                                        "range": 100.0,
+                                        "width": 2.0,
+                                        "height": 1.0,
+                                        "barnDoorAngle": 45.0,
+                                        "barnDoorLength": 2.0,
+                                        "castShadow": true
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": -13.044391632080078,
+                                                "y": 9.054737091064453,
+                                                "z": -19.800809860229492
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 66.55657958984375,
+                                                "y": 18.376096725463867,
+                                                "z": 143.9830322265625
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 11,
+                            "name": "Corner Light 4",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "RectLightComponent": {
+                                        "color": {
+                                            "Vec3": {
+                                                "x": 0.5,
+                                                "y": 1.0,
+                                                "z": 0.5
+                                            }
+                                        },
+                                        "power": 100.0,
+                                        "range": 100.0,
+                                        "width": 2.0,
+                                        "height": 1.0,
+                                        "barnDoorAngle": 45.0,
+                                        "barnDoorLength": 2.0,
+                                        "castShadow": true
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": 23.38721466064453,
+                                                "y": 9.054737091064453,
+                                                "z": -18.47129249572754
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 69.18566131591797,
+                                                "y": -21.336380004882813,
+                                                "z": -136.25570678710938
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 12,
+                            "name": "Main Light",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "SpotLightComponent": {
+                                        "color": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        },
+                                        "power": 600.0,
+                                        "range": 30.0,
+                                        "innerAngle": 40.0,
+                                        "outerAngle": 50.0,
+                                        "castShadow": true
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": 6.107334136962891,
+                                                "y": 20.67226219177246,
+                                                "z": 0.6441192626953125
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 90.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         }
                                     }
@@ -1168,15 +1310,15 @@
             },
             "m_EditorCameraPos": {
                 "Vec3": {
-                    "x": 39.84130859375,
-                    "y": 29.28295135498047,
-                    "z": -26.730920791625977
+                    "x": 44.56026077270508,
+                    "y": 44.60231399536133,
+                    "z": -14.896583557128906
                 }
             },
             "m_EditorCameraRot": {
                 "Vec3": {
-                    "x": -0.6200025677680969,
-                    "y": 17.88010597229004,
+                    "x": -0.7450027465820313,
+                    "y": 17.655139923095703,
                     "z": 0.0
                 }
             },

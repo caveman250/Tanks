@@ -1,5 +1,6 @@
 #pragma once
 #include "engine/ecs/Component.h"
+#include "engine/math/math.h"
 
 namespace app
 {
@@ -10,7 +11,8 @@ namespace app
         SPARK_MEMBER(Serialized)
         float moveSpeed = 5.f;
 
-        std::deque<math::Vec3> path;
+        std::deque<se::math::Vec3> path;
         float repathThresholdSq = 4.f;
+        bool isMoving = false;
     };
 }

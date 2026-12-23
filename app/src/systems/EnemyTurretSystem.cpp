@@ -1,6 +1,7 @@
 #include "EnemyTurretSystem.h"
 
 #include "EnemyMovementSystem.h"
+#include "util/TankAnimationUtil.h"
 #include "engine/ecs/util/TransformUtil.h"
 #include "EnemyWorldStateSystem.h"
 #include "engine/ecs/components/TransformComponent.h"
@@ -114,6 +115,7 @@ namespace app
                         if (turret.fireTimer >= turret.fireInterval)
                         {
                             turret.fireTimer = 0.f;
+                            turret.hasFired = true;
 
                             const math::Vec3 forward = aim.worldForward;
                             const math::Vec3 bulletPos = worldPos + forward * 2.f;
@@ -132,6 +134,7 @@ namespace app
                                     {
                                         auto* health = world->GetComponent<HealthComponent>(other);
                                         health->health -= 20;
+                                        util::PlayDamageAnim(other);
                                     }
                                 });
                             };

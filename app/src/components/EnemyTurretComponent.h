@@ -7,6 +7,8 @@ namespace app
     {
         SPARK_COMPONENT()
 
+        bool hasFired = false;
+
         float fireTimer = 0.f;
         float worldY = 0.f;
 

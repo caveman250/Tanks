@@ -5,6 +5,9 @@
 
 namespace app
 {
+    constexpr float CameraHeight = 50.f;
+    constexpr float CameraTiltDegrees = 15.f;
+
     ecs::SystemDeclaration PlayerCameraSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
@@ -26,8 +29,8 @@ namespace app
             {
                 auto& transform = transforms[i];
 
-                camera->pos.x = transform.pos.x;
-                camera->pos.y = 50.f;
+                camera->pos.x = transform.pos.x + (CameraHeight - transform.pos.y) * std::tan(math::Radians(CameraTiltDegrees));
+                camera->pos.y = CameraHeight;
                 camera->pos.z = transform.pos.z;
                 camera->rot.y = 90.f;
                 camera->rot.x = 90.f;
@@ -44,7 +47,7 @@ namespace app
                 math::Vec3 up = math::Cross(right, forward);
                 camera->view = math::LookAt(
                         camera->pos,
-                        camera->pos + math::Vec3(0.f, -1.f, 0.f),
+                        transform.pos,
                         up);
 
                 auto gameViewport = app->GetGameViewportSize();

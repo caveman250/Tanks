@@ -29,9 +29,9 @@
         {
             "OBBColliderComponent": {
                 "center": "Object",
-                "extents": "Object",
                 "collisionChannel": "Object",
                 "dynamic": "bool",
+                "extents": "Object",
                 "onCollisionEnter": "Object"
             }
         },
@@ -56,20 +56,6 @@
         {
             "CollisionChannel": {
                 "channel": "String"
-            }
-        },
-        {
-            "MeshComponent": {
-                "materialAsset": "Object",
-                "materialInstanceAsset": "Object",
-                "model": "Object",
-                "renderLayer": "Int32",
-                "visible": "bool"
-            }
-        },
-        {
-            "AssetReference<Model>": {
-                "m_AssetPath": "String"
             }
         },
         {
@@ -107,6 +93,41 @@
         },
         {
             "PlayerTurretComponent": null
+        },
+        {
+            "SkinnedMeshComponent": {
+                "materialAsset": "Object",
+                "materialInstanceAsset": "Object",
+                "model": "Object",
+                "renderLayer": "Int32",
+                "visible": "bool"
+            }
+        },
+        {
+            "AssetReference<SkinnedModel>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AnimatorComponent": {
+                "layers": "Array"
+            }
+        },
+        {
+            "AnimationLayer": {
+                "blendMode": "String",
+                "clip": "Object",
+                "loop": "bool",
+                "playing": "bool",
+                "speed": "Float",
+                "time": "Float",
+                "weight": "Float"
+            }
+        },
+        {
+            "AnimationClipName": {
+                "name": "String"
+            }
         }
     ],
     "root": {
@@ -163,24 +184,48 @@
                                     }
                                 },
                                 {
-                                    "MeshComponent": {
+                                    "SkinnedMeshComponent": {
                                         "model": {
-                                            "AssetReference<Model>": {
-                                                "m_AssetPath": "/assets/models/tank.sass"
+                                            "AssetReference<SkinnedModel>": {
+                                                "m_AssetPath": "/assets/models/toon_tank.sass"
                                             }
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": ""
+                                                "m_AssetPath": "/assets/materials/M_ToonTank.sass"
                                             }
                                         },
                                         "materialInstanceAsset": {
                                             "AssetReference<MaterialInstance>": {
-                                                "m_AssetPath": "/assets/materials/MI_Tank.sass"
+                                                "m_AssetPath": ""
                                             }
                                         },
                                         "renderLayer": 0,
                                         "visible": true
+                                    }
+                                },
+                                {
+                                    "AnimatorComponent": {
+                                        "layers": {
+                                            "struct": "AnimationLayer",
+                                            "contents": [
+                                                {
+                                                    "AnimationLayer": {
+                                                        "clip": {
+                                                            "AnimationClipName": {
+                                                                "name": "Idle"
+                                                            }
+                                                        },
+                                                        "blendMode": "Override",
+                                                        "weight": 1.0,
+                                                        "speed": 1.0,
+                                                        "loop": true,
+                                                        "playing": true,
+                                                        "time": 0.0
+                                                    }
+                                                }
+                                            ]
+                                        }
                                     }
                                 },
                                 {
@@ -194,7 +239,7 @@
                                         "pos": {
                                             "Vec3": {
                                                 "x": 2.3508145809173584,
-                                                "y": 0.0,
+                                                "y": 0.4228099584579468,
                                                 "z": 0.0
                                             }
                                         },
@@ -238,24 +283,48 @@
                             },
                             "components": [
                                 {
-                                    "MeshComponent": {
+                                    "SkinnedMeshComponent": {
                                         "model": {
-                                            "AssetReference<Model>": {
-                                                "m_AssetPath": "/assets/models/turret.sass"
+                                            "AssetReference<SkinnedModel>": {
+                                                "m_AssetPath": "/assets/models/toon_turret.sass"
                                             }
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": ""
+                                                "m_AssetPath": "/assets/materials/M_ToonTank.sass"
                                             }
                                         },
                                         "materialInstanceAsset": {
                                             "AssetReference<MaterialInstance>": {
-                                                "m_AssetPath": "/assets/materials/MI_Turret.sass"
+                                                "m_AssetPath": ""
                                             }
                                         },
                                         "renderLayer": 0,
                                         "visible": true
+                                    }
+                                },
+                                {
+                                    "AnimatorComponent": {
+                                        "layers": {
+                                            "struct": "AnimationLayer",
+                                            "contents": [
+                                                {
+                                                    "AnimationLayer": {
+                                                        "clip": {
+                                                            "AnimationClipName": {
+                                                                "name": "Idle"
+                                                            }
+                                                        },
+                                                        "blendMode": "Override",
+                                                        "weight": 1.0,
+                                                        "speed": 1.0,
+                                                        "loop": true,
+                                                        "playing": true,
+                                                        "time": 0.0
+                                                    }
+                                                }
+                                            ]
+                                        }
                                     }
                                 },
                                 {

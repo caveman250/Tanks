@@ -29,9 +29,9 @@
         {
             "OBBColliderComponent": {
                 "center": "Object",
-                "extents": "Object",
                 "collisionChannel": "Object",
                 "dynamic": "bool",
+                "extents": "Object",
                 "onCollisionEnter": "Object"
             }
         },
@@ -59,7 +59,7 @@
             }
         },
         {
-            "MeshComponent": {
+            "SkinnedMeshComponent": {
                 "materialAsset": "Object",
                 "materialInstanceAsset": "Object",
                 "model": "Object",
@@ -68,7 +68,7 @@
             }
         },
         {
-            "AssetReference<Model>": {
+            "AssetReference<SkinnedModel>": {
                 "m_AssetPath": "String"
             }
         },
@@ -89,6 +89,27 @@
             "RootComponent": null
         },
         {
+            "AnimatorComponent": {
+                "layers": "Array"
+            }
+        },
+        {
+            "AnimationLayer": {
+                "blendMode": "String",
+                "clip": "Object",
+                "loop": "bool",
+                "playing": "bool",
+                "speed": "Float",
+                "time": "Float",
+                "weight": "Float"
+            }
+        },
+        {
+            "AnimationClipName": {
+                "name": "String"
+            }
+        },
+        {
             "TransformComponent": {
                 "pos": "Object",
                 "rot": "Object",
@@ -107,7 +128,9 @@
         },
         {
             "EnemyTurretComponent": {
-                "fireInterval": "Float"
+                "acceptableFireAngleDegrees": "Float",
+                "fireInterval": "Float",
+                "rotateSpeed": "Float"
             }
         }
     ],
@@ -165,20 +188,20 @@
                                     }
                                 },
                                 {
-                                    "MeshComponent": {
+                                    "SkinnedMeshComponent": {
                                         "model": {
-                                            "AssetReference<Model>": {
-                                                "m_AssetPath": "/assets/models/tank.sass"
+                                            "AssetReference<SkinnedModel>": {
+                                                "m_AssetPath": "/assets/models/toon_tank.sass"
                                             }
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": ""
+                                                "m_AssetPath": "/assets/materials/M_ToonTankRed.sass"
                                             }
                                         },
                                         "materialInstanceAsset": {
                                             "AssetReference<MaterialInstance>": {
-                                                "m_AssetPath": "/assets/materials/MI_Enemy.sass"
+                                                "m_AssetPath": ""
                                             }
                                         },
                                         "renderLayer": 0,
@@ -190,6 +213,30 @@
                                 },
                                 {
                                     "RootComponent": null
+                                },
+                                {
+                                    "AnimatorComponent": {
+                                        "layers": {
+                                            "struct": "AnimationLayer",
+                                            "contents": [
+                                                {
+                                                    "AnimationLayer": {
+                                                        "clip": {
+                                                            "AnimationClipName": {
+                                                                "name": "Idle"
+                                                            }
+                                                        },
+                                                        "blendMode": "Override",
+                                                        "weight": 1.0,
+                                                        "speed": 1.0,
+                                                        "loop": true,
+                                                        "playing": true,
+                                                        "time": 0.44200536608695984
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
                                 },
                                 {
                                     "TransformComponent": {
@@ -240,24 +287,48 @@
                             },
                             "components": [
                                 {
-                                    "MeshComponent": {
+                                    "SkinnedMeshComponent": {
                                         "model": {
-                                            "AssetReference<Model>": {
-                                                "m_AssetPath": "/assets/models/turret.sass"
+                                            "AssetReference<SkinnedModel>": {
+                                                "m_AssetPath": "/assets/models/toon_turret.sass"
                                             }
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": ""
+                                                "m_AssetPath": "/assets/materials/M_ToonTankRed.sass"
                                             }
                                         },
                                         "materialInstanceAsset": {
                                             "AssetReference<MaterialInstance>": {
-                                                "m_AssetPath": "/assets/materials/MI_EnemyTurret.sass"
+                                                "m_AssetPath": ""
                                             }
                                         },
                                         "renderLayer": 0,
                                         "visible": true
+                                    }
+                                },
+                                {
+                                    "AnimatorComponent": {
+                                        "layers": {
+                                            "struct": "AnimationLayer",
+                                            "contents": [
+                                                {
+                                                    "AnimationLayer": {
+                                                        "clip": {
+                                                            "AnimationClipName": {
+                                                                "name": "Idle"
+                                                            }
+                                                        },
+                                                        "blendMode": "Override",
+                                                        "weight": 1.0,
+                                                        "speed": 1.0,
+                                                        "loop": true,
+                                                        "playing": true,
+                                                        "time": 0.4340890944004059
+                                                    }
+                                                }
+                                            ]
+                                        }
                                     }
                                 },
                                 {
@@ -287,7 +358,9 @@
                                 },
                                 {
                                     "EnemyTurretComponent": {
-                                        "fireInterval": 1.0
+                                        "fireInterval": 1.0,
+                                        "rotateSpeed": 1.0,
+                                        "acceptableFireAngleDegrees": 5.0
                                     }
                                 }
                             ]

@@ -55,7 +55,7 @@ namespace app
                 {
                     transform.rot.y = std::accumulate(desiredRotations.begin(), desiredRotations.end(), float{}) / desiredRotations.size();
 
-                    if (player.isMovingDown && player.isMovingLeft)
+                    if (player.isMovingUp && player.isMovingLeft)
                     {
                         transform.rot.y += 180.f;
                     }

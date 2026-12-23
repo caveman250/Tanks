@@ -1,5 +1,7 @@
 #include "PlayerTurretSystem.h"
 
+#include "util/TankAnimationUtil.h"
+
 #include "engine/Application.h"
 #include "components/PlayerTurretComponent.h"
 #include "components/BulletComponent.h"
@@ -31,6 +33,7 @@ namespace app
         {
             const auto& entities = updateData.GetEntities();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
+            auto* turrets = updateData.GetComponentArray<PlayerTurretComponent>();
             auto* input = updateData.GetSingletonComponent<input::InputComponent>();
             const auto* camera = updateData.GetSingletonComponent<const camera::ActiveCameraComponent>();
             const auto viewportSize = Application::Get()->GetGameViewportSize();
@@ -92,12 +95,14 @@ namespace app
 
                 transform.rot.y = aim->yawDegrees;
                 const math::Vec3 bulletPos = worldPos + aim->worldForward * 2.f;
-                input::InputUtil::ProcessMouseEvents(entity, input, [bulletPos, forward = aim->worldForward](const input::MouseEvent& mouseEvent)
+                input::InputUtil::ProcessMouseEvents(entity, input, [turret = &turrets[i], bulletPos, forward = aim->worldForward](const input::MouseEvent& mouseEvent)
                 {
                     if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)
                     {
                         return false;
                     }
+
+                    turret->hasFired = true;
 
                     auto* world = Application::Get()->GetWorld();
                     auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(), asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/bullet.sass"), &bulletPos, nullptr, nullptr, false);
@@ -113,6 +118,7 @@ namespace app
                             {
                                 auto* health = world->GetComponent<HealthComponent>(other);
                                 health->health -= 20;
+                                util::PlayDamageAnim(other);
                             }
 
                             if (world->HasComponent<EnemyComponent>(other))

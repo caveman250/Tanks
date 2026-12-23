@@ -45,6 +45,7 @@ namespace app
                 const auto& entity = entities[i];
                 auto& enemy = enemies[i];
                 auto& transform = transforms[i];
+                enemy.isMoving = false;
                 const auto collider = collision->colliders.find(entities[i]);
                 if (collider == collision->colliders.end()) continue;
 
@@ -123,6 +124,7 @@ namespace app
                     if (const auto localDisplacement = geo::util::WorldVectorToLocal(worldDisplacement, parentWorldTransform))
                     {
                         transform.pos += *localDisplacement;
+                        enemy.isMoving = math::MagnitudeSquared(worldDisplacement) > 1e-8f;
                     }
 
                     const float arrivalRadius = 0.2f;

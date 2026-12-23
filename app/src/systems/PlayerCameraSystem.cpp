@@ -5,7 +5,7 @@
 
 namespace app
 {
-    constexpr float CameraHeight = 50.f;
+    constexpr float CameraHeight = 30.f;
     constexpr float CameraTiltDegrees = 15.f;
 
     ecs::SystemDeclaration PlayerCameraSystem::GetSystemDeclaration()

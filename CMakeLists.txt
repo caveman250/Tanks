@@ -6,6 +6,8 @@ else ()
     project(Spark LANGUAGES C CXX)
 endif()
 
+include(CTest)
+
 option(USE_EDITOR "" OFF)
 option(DIST_BUILD "" OFF)
 

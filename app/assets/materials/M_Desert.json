@@ -208,7 +208,7 @@
                                                 "contents": [
                                                     {
                                                         "AssetReference<Texture>": {
-                                                            "m_AssetPath": "/assets/textures/desert_mesa_albedo.sass"
+                                                            "m_AssetPath": "/assets/textures/desert_ground_albedo.sass"
                                                         }
                                                     }
                                                 ]
@@ -227,7 +227,7 @@
                                                 "contents": [
                                                     {
                                                         "AssetReference<Texture>": {
-                                                            "m_AssetPath": "/assets/textures/desert_mesa_mask.sass"
+                                                            "m_AssetPath": "/assets/textures/desert_ground_mask.sass"
                                                         }
                                                     }
                                                 ]
@@ -240,7 +240,7 @@
                     }
                 }
             },
-            "m_SourcePath": "/source_assets/materials/M_DesertMesa.json"
+            "m_SourcePath": "/source_assets/materials/M_Desert.json"
         }
     }
 }

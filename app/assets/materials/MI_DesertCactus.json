@@ -1,0 +1,123 @@
+{
+    "structs": [
+        {
+            "MaterialInstance": {
+                "m_Material": "Object",
+                "m_SourcePath": "String",
+                "m_UniformStorage": "Object"
+            }
+        },
+        {
+            "AssetReference<Material>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "UniformStorage": {
+                "m_Storage": "Array"
+            }
+        },
+        {
+            "Internal_MapItemString_Object": {
+                "key": "String",
+                "value": "Object"
+            }
+        },
+        {
+            "UniformValue<float>": {
+                "value": "Array"
+            }
+        },
+        {
+            "float": {
+                "val": "Float"
+            }
+        },
+        {
+            "UniformValue<AssetReference<Texture>>": {
+                "value": "Array"
+            }
+        },
+        {
+            "AssetReference<Texture>": {
+                "m_AssetPath": "String"
+            }
+        }
+    ],
+    "root": {
+        "MaterialInstance": {
+            "m_Material": {
+                "AssetReference<Material>": {
+                    "m_AssetPath": "/assets/materials/M_Desert.sass"
+                }
+            },
+            "m_UniformStorage": {
+                "UniformStorage": {
+                    "m_Storage": {
+                        "struct": "Internal_MapItemString_Object",
+                        "contents": [
+                            {
+                                "Internal_MapItemString_Object": {
+                                    "key": "shininess",
+                                    "value": {
+                                        "UniformValue<float>": {
+                                            "value": {
+                                                "struct": "float",
+                                                "contents": [
+                                                    {
+                                                        "float": {
+                                                            "val": 1.0
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "Internal_MapItemString_Object": {
+                                    "key": "Texture",
+                                    "value": {
+                                        "UniformValue<AssetReference<Texture>>": {
+                                            "value": {
+                                                "struct": "AssetReference<Texture>",
+                                                "contents": [
+                                                    {
+                                                        "AssetReference<Texture>": {
+                                                            "m_AssetPath": "/assets/textures/desert_cactus_albedo.sass"
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "Internal_MapItemString_Object": {
+                                    "key": "MaskMap",
+                                    "value": {
+                                        "UniformValue<AssetReference<Texture>>": {
+                                            "value": {
+                                                "struct": "AssetReference<Texture>",
+                                                "contents": [
+                                                    {
+                                                        "AssetReference<Texture>": {
+                                                            "m_AssetPath": "/assets/textures/desert_cactus_mask.sass"
+                                                        }
+                                                    }
+                                                ]
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            "m_SourcePath": "/source_assets/materials/MI_DesertCactus.json"
+        }
+    }
+}

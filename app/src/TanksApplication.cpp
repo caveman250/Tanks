@@ -2,7 +2,6 @@
 #include "generated/Classes.generated.h"
 #include "generated/Systems.generated.h"
 #include "engine/ecs/Prefab.h"
-#include "engine/project/ProjectSettings.h"
 #include "singleton_components/EnemyWorldStateComponent.h"
 
 namespace app
@@ -17,14 +16,6 @@ namespace app
         Application::Init();
         se::app_InitClassReflection();
         se::app_InitSystems(&m_World);
-
-#if !SPARK_EDITOR
-        const auto& defaultMap = se::project::ProjectSettings::Get().defaultGameMap;
-        if (defaultMap.IsSet())
-        {
-            m_World.LoadScene(defaultMap.GetAssetPath());
-        }
-#endif
     }
 
     void TanksApplication::CreateInitialSingletonComponents()

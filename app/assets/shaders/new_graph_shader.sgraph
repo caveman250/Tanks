@@ -1,0 +1,204 @@
+{
+    "structs": [
+        {
+            "ShaderGraph": {
+                "links": "Array",
+                "nodes": "Array",
+                "stage": "String"
+            }
+        },
+        {
+            "ShaderGraphNode": {
+                "id": "Int32",
+                "kind": "String",
+                "name": "String",
+                "ports": "Array",
+                "position": "Object",
+                "value": "Object"
+            }
+        },
+        {
+            "Vec2": {
+                "x": "Float",
+                "y": "Float"
+            }
+        },
+        {
+            "Vec4": {
+                "w": "Float",
+                "x": "Float",
+                "y": "Float",
+                "z": "Float"
+            }
+        },
+        {
+            "std::string": {
+                "val": "String"
+            }
+        },
+        {
+            "ShaderGraphLink": {
+                "fromNode": "Int32",
+                "fromPin": "String",
+                "toNode": "Int32",
+                "toPin": "String"
+            }
+        }
+    ],
+    "root": {
+        "ShaderGraph": {
+            "stage": "Fragment",
+            "nodes": {
+                "struct": "ShaderGraphNode",
+                "contents": [
+                    {
+                        "ShaderGraphNode": {
+                            "id": 1,
+                            "kind": "Entry",
+                            "position": {
+                                "Vec2": {
+                                    "x": -252.0,
+                                    "y": -30.0
+                                }
+                            },
+                            "name": "",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": [
+                                    {
+                                        "std::string": {
+                                            "val": "FragmentUV"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragColor"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "ShaderGraphNode": {
+                            "id": 2,
+                            "kind": "Output",
+                            "position": {
+                                "Vec2": {
+                                    "x": 420.0,
+                                    "y": 30.0
+                                }
+                            },
+                            "name": "",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": [
+                                    {
+                                        "std::string": {
+                                            "val": "FragColor"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "ShaderGraphNode": {
+                            "id": 3,
+                            "kind": "Constant",
+                            "position": {
+                                "Vec2": {
+                                    "x": -258.0,
+                                    "y": 229.0
+                                }
+                            },
+                            "name": "vec4",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.5,
+                                    "y": 0.5,
+                                    "z": 0.0,
+                                    "w": 1.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": null
+                            }
+                        }
+                    },
+                    {
+                        "ShaderGraphNode": {
+                            "id": 4,
+                            "kind": "Operator",
+                            "position": {
+                                "Vec2": {
+                                    "x": -63.0,
+                                    "y": 114.0
+                                }
+                            },
+                            "name": "+",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": null
+                            }
+                        }
+                    }
+                ]
+            },
+            "links": {
+                "struct": "ShaderGraphLink",
+                "contents": [
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 1,
+                            "fromPin": "FragColor",
+                            "toNode": 4,
+                            "toPin": "a"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 3,
+                            "fromPin": "value",
+                            "toNode": 4,
+                            "toPin": "b"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 4,
+                            "fromPin": "result",
+                            "toNode": 2,
+                            "toPin": "FragColor"
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -3,6 +3,7 @@
         {
             "Prefab": {
                 "m_Entities": "Array",
+                "m_Outline": "Array",
                 "m_SourcePath": "String"
             }
         },
@@ -29,9 +30,9 @@
         {
             "OBBColliderComponent": {
                 "center": "Object",
-                "extents": "Object",
                 "collisionChannel": "Object",
                 "dynamic": "bool",
+                "extents": "Object",
                 "onCollisionEnter": "Object"
             }
         },
@@ -96,6 +97,16 @@
             "BulletComponent": {
                 "velocity": "Object"
             }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
+            }
         }
     ],
     "root": {
@@ -124,9 +135,9 @@
                                         },
                                         "extents": {
                                             "Vec3": {
-                                                "x": 0.125,
-                                                "y": 0.125,
-                                                "z": 0.125
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
                                             }
                                         },
                                         "dynamic": true,
@@ -174,7 +185,7 @@
                                         "pos": {
                                             "Vec3": {
                                                 "x": 0.0,
-                                                "y": 0.0,
+                                                "y": 0.2728099226951599,
                                                 "z": 0.0
                                             }
                                         },
@@ -206,6 +217,21 @@
                                     }
                                 }
                             ]
+                        }
+                    }
+                ]
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
                         }
                     }
                 ]

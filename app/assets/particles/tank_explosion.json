@@ -1,0 +1,394 @@
+{
+    "structs": [
+        {
+            "ParticleSystem": {
+                "m_Emitters": "Array",
+                "m_SourcePath": "String"
+            }
+        },
+        {
+            "ParticleEmitter": {
+                "name": "String",
+                "enabled": "bool",
+                "looping": "bool",
+                "startDelay": "Float",
+                "duration": "Float",
+                "spawnRate": "Float",
+                "burstCount": "Int32",
+                "maxParticles": "Int32",
+                "lifetimeMin": "Float",
+                "lifetimeMax": "Float",
+                "offset": "Object",
+                "spawnRadius": "Float",
+                "direction": "Object",
+                "spreadAngle": "Float",
+                "speedMin": "Float",
+                "speedMax": "Float",
+                "gravity": "Object",
+                "drag": "Float",
+                "startSize": "Float",
+                "endSize": "Float",
+                "sizeVariance": "Float",
+                "startColour": "Object",
+                "endColour": "Object",
+                "startAlpha": "Float",
+                "endAlpha": "Float",
+                "maxSpin": "Float",
+                "blend": "String",
+                "texture": "Object"
+            }
+        },
+        {
+            "Vec3": {
+                "x": "Float",
+                "y": "Float",
+                "z": "Float"
+            }
+        },
+        {
+            "AssetReference<Texture>": {
+                "m_AssetPath": "String"
+            }
+        }
+    ],
+    "root": {
+        "ParticleSystem": {
+            "m_Emitters": {
+                "struct": "ParticleEmitter",
+                "contents": [
+                    {
+                        "ParticleEmitter": {
+                            "name": "Flash",
+                            "enabled": true,
+                            "looping": false,
+                            "startDelay": 0.0,
+                            "duration": 0.1,
+                            "spawnRate": 0.0,
+                            "burstCount": 4,
+                            "maxParticles": 128,
+                            "lifetimeMin": 0.12,
+                            "lifetimeMax": 0.22,
+                            "offset": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.9,
+                                    "z": 0.0
+                                }
+                            },
+                            "spawnRadius": 0.15,
+                            "direction": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "spreadAngle": 180.0,
+                            "speedMin": 0.0,
+                            "speedMax": 0.6,
+                            "gravity": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "drag": 0.0,
+                            "startSize": 4.5,
+                            "endSize": 9.0,
+                            "sizeVariance": 0.3,
+                            "startColour": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 0.95,
+                                    "z": 0.7
+                                }
+                            },
+                            "endColour": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 0.45,
+                                    "z": 0.05
+                                }
+                            },
+                            "startAlpha": 1.0,
+                            "endAlpha": 0.0,
+                            "maxSpin": 60.0,
+                            "blend": "Additive",
+                            "texture": {
+                                "AssetReference<Texture>": {
+                                    "m_AssetPath": "/engine_assets/textures/particle_soft.sass"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "ParticleEmitter": {
+                            "name": "Fireball",
+                            "enabled": true,
+                            "looping": false,
+                            "startDelay": 0.0,
+                            "duration": 0.25,
+                            "spawnRate": 80.0,
+                            "burstCount": 45,
+                            "maxParticles": 128,
+                            "lifetimeMin": 0.35,
+                            "lifetimeMax": 0.85,
+                            "offset": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.9,
+                                    "z": 0.0
+                                }
+                            },
+                            "spawnRadius": 0.9,
+                            "direction": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "spreadAngle": 180.0,
+                            "speedMin": 1.5,
+                            "speedMax": 7.5,
+                            "gravity": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 3.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "drag": 3.0,
+                            "startSize": 1.5,
+                            "endSize": 3.3,
+                            "sizeVariance": 0.3,
+                            "startColour": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 0.7,
+                                    "z": 0.2
+                                }
+                            },
+                            "endColour": {
+                                "Vec3": {
+                                    "x": 0.55,
+                                    "y": 0.08,
+                                    "z": 0.02
+                                }
+                            },
+                            "startAlpha": 1.0,
+                            "endAlpha": 0.0,
+                            "maxSpin": 60.0,
+                            "blend": "Additive",
+                            "texture": {
+                                "AssetReference<Texture>": {
+                                    "m_AssetPath": "/engine_assets/textures/particle_puff.sass"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "ParticleEmitter": {
+                            "name": "Smoke",
+                            "enabled": true,
+                            "looping": false,
+                            "startDelay": 0.1,
+                            "duration": 0.8,
+                            "spawnRate": 25.0,
+                            "burstCount": 20,
+                            "maxParticles": 128,
+                            "lifetimeMin": 1.4,
+                            "lifetimeMax": 2.6,
+                            "offset": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.2,
+                                    "z": 0.0
+                                }
+                            },
+                            "spawnRadius": 1.05,
+                            "direction": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "spreadAngle": 60.0,
+                            "speedMin": 0.75,
+                            "speedMax": 3.75,
+                            "gravity": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.35,
+                                    "z": 0.0
+                                }
+                            },
+                            "drag": 1.0,
+                            "startSize": 1.65,
+                            "endSize": 4.8,
+                            "sizeVariance": 0.3,
+                            "startColour": {
+                                "Vec3": {
+                                    "x": 0.22,
+                                    "y": 0.2,
+                                    "z": 0.19
+                                }
+                            },
+                            "endColour": {
+                                "Vec3": {
+                                    "x": 0.4,
+                                    "y": 0.39,
+                                    "z": 0.38
+                                }
+                            },
+                            "startAlpha": 0.75,
+                            "endAlpha": 0.0,
+                            "maxSpin": 30.0,
+                            "blend": "Alpha",
+                            "texture": {
+                                "AssetReference<Texture>": {
+                                    "m_AssetPath": "/engine_assets/textures/particle_puff.sass"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "ParticleEmitter": {
+                            "name": "Debris",
+                            "enabled": true,
+                            "looping": false,
+                            "startDelay": 0.0,
+                            "duration": 0.1,
+                            "spawnRate": 0.0,
+                            "burstCount": 30,
+                            "maxParticles": 128,
+                            "lifetimeMin": 0.6,
+                            "lifetimeMax": 1.3,
+                            "offset": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.75,
+                                    "z": 0.0
+                                }
+                            },
+                            "spawnRadius": 0.15,
+                            "direction": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "spreadAngle": 75.0,
+                            "speedMin": 6.0,
+                            "speedMax": 16.5,
+                            "gravity": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": -24.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "drag": 0.4,
+                            "startSize": 0.45,
+                            "endSize": 0.225,
+                            "sizeVariance": 0.3,
+                            "startColour": {
+                                "Vec3": {
+                                    "x": 0.18,
+                                    "y": 0.15,
+                                    "z": 0.12
+                                }
+                            },
+                            "endColour": {
+                                "Vec3": {
+                                    "x": 0.1,
+                                    "y": 0.09,
+                                    "z": 0.08
+                                }
+                            },
+                            "startAlpha": 1.0,
+                            "endAlpha": 0.6,
+                            "maxSpin": 60.0,
+                            "blend": "Alpha",
+                            "texture": {
+                                "AssetReference<Texture>": {
+                                    "m_AssetPath": "/engine_assets/textures/particle_soft.sass"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "ParticleEmitter": {
+                            "name": "Sparks",
+                            "enabled": true,
+                            "looping": false,
+                            "startDelay": 0.0,
+                            "duration": 0.1,
+                            "spawnRate": 0.0,
+                            "burstCount": 40,
+                            "maxParticles": 128,
+                            "lifetimeMin": 0.3,
+                            "lifetimeMax": 0.9,
+                            "offset": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.9,
+                                    "z": 0.0
+                                }
+                            },
+                            "spawnRadius": 0.15,
+                            "direction": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "spreadAngle": 180.0,
+                            "speedMin": 6.0,
+                            "speedMax": 18.0,
+                            "gravity": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": -15.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "drag": 1.0,
+                            "startSize": 0.33,
+                            "endSize": 0.075,
+                            "sizeVariance": 0.3,
+                            "startColour": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 0.85,
+                                    "z": 0.35
+                                }
+                            },
+                            "endColour": {
+                                "Vec3": {
+                                    "x": 1.0,
+                                    "y": 0.3,
+                                    "z": 0.02
+                                }
+                            },
+                            "startAlpha": 1.0,
+                            "endAlpha": 0.0,
+                            "maxSpin": 60.0,
+                            "blend": "Additive",
+                            "texture": {
+                                "AssetReference<Texture>": {
+                                    "m_AssetPath": "/engine_assets/textures/particle_soft.sass"
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            "m_SourcePath": "/source_assets/particles/tank_explosion.json"
+        }
+    }
+}

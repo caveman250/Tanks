@@ -8,13 +8,15 @@
 #include "engine/camera/ActiveCameraComponent.h"
 #include "engine/math/util/ViewportUtil.h"
 #include "engine/input/InputUtil.h"
+#include "engine/particles/util/ParticleUtil.h"
 
 namespace app
 {
     ecs::SystemDeclaration HealthSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
-               .WithComponent<const HealthComponent>();
+               .WithComponent<const HealthComponent>()
+               .WithComponent<const ecs::components::TransformComponent>();
     }
 
     void HealthSystem::OnUpdate(const ecs::QueryResults& results)
@@ -24,6 +26,8 @@ namespace app
             const auto& entities = updateData.GetEntities();
             const auto* healthComps = updateData.GetComponentArray<const HealthComponent>();
 
+            const auto* transforms = updateData.GetComponentArray<const ecs::components::TransformComponent>();
+
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 const auto& entity = entities[i];
@@ -31,7 +35,10 @@ namespace app
 
                 if (health.health <= 0)
                 {
-                    Application::Get()->GetWorld()->DestroyEntity(entity);
+                    auto* world = Application::Get()->GetWorld();
+                    const math::Vec3 position(transforms[i].worldTransform[3]);
+                    particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/tank_explosion.sass", position);
+                    world->DestroyEntity(entity);
                 }
             }
         });

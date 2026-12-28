@@ -12,6 +12,7 @@
 #include "components/HealthComponent.h"
 #include "components/BulletComponent.h"
 #include "engine/navigation/RecastNavMesh.h"
+#include "engine/particles/util/ParticleUtil.h"
 
 namespace app
 {
@@ -129,6 +130,8 @@ namespace app
                                 obb->onCollisionEnter.Subscribe([](ecs::Id bullet, ecs::Id other)
                                 {
                                     auto* world = Application::Get()->GetWorld();
+                                    const auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
+                                    particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/bullet_impact.sass", transform->pos);
                                     world->DestroyEntity(bullet);
                                     if (world->HasComponent<HealthComponent>(other))
                                     {
@@ -139,6 +142,7 @@ namespace app
                                 });
                             };
                             newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
+                            particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
                         }
                     }
                 }

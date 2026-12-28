@@ -11,6 +11,7 @@
 #include "engine/camera/ActiveCameraComponent.h"
 #include "engine/math/util/ViewportUtil.h"
 #include "engine/input/InputUtil.h"
+#include "engine/particles/util/ParticleUtil.h"
 #include "engine/geo/components/OBBColliderComponent.h"
 #include "PlayerTurretAim.h"
 #include "components/EnemyComponent.h"
@@ -129,10 +130,12 @@ namespace app
                                 worldState->alerts.emplace_back(Alert(transform->pos -  memory.hurtFromDir * 10, 20.f, 1.f));
                             }
 
+                            particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/bullet_impact.sass", transform->pos);
                             world->DestroyEntity(bullet);
                         });
                     };
                     newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
+                    particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
                     return true;
                 });
             }

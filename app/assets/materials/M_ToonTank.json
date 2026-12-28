@@ -2,6 +2,8 @@
     "structs": [
         {
             "Material": {
+                "m_ColorFormat": "String",
+                "m_DepthFormat": "String",
                 "m_FragShaders": "Array",
                 "m_RenderState": "Object",
                 "m_ShaderSettings": "Object",
@@ -20,6 +22,7 @@
                 "cullMode": "String",
                 "depthComp": "String",
                 "depthWrite": "bool",
+                "drawMode": "String",
                 "dstBlend": "String",
                 "lit": "bool",
                 "srcBlend": "String",
@@ -63,16 +66,6 @@
             }
         },
         {
-            "UniformValue<float>": {
-                "value": "Array"
-            }
-        },
-        {
-            "float": {
-                "val": "Float"
-            }
-        },
-        {
             "UniformValue<AssetReference<Texture>>": {
                 "value": "Array"
             }
@@ -80,6 +73,16 @@
         {
             "AssetReference<Texture>": {
                 "m_AssetPath": "String"
+            }
+        },
+        {
+            "UniformValue<float>": {
+                "value": "Array"
+            }
+        },
+        {
+            "float": {
+                "val": "Float"
             }
         }
     ],
@@ -125,7 +128,8 @@
                     "stencilFunc": "None",
                     "stencilReadMask": 0,
                     "lit": true,
-                    "cullMode": "Back"
+                    "cullMode": "Back",
+                    "drawMode": "Triangles"
                 }
             },
             "m_ShaderSettings": {
@@ -160,9 +164,9 @@
                                         "ShaderSettingDefinition<Vec4>": {
                                             "m_Value": {
                                                 "Vec4": {
-                                                    "x": 0.45,
-                                                    "y": 0.45,
-                                                    "z": 0.45,
+                                                    "x": 0.44999998807907104,
+                                                    "y": 0.44999998807907104,
+                                                    "z": 0.44999998807907104,
                                                     "w": 1.0
                                                 }
                                             }
@@ -181,15 +185,15 @@
                         "contents": [
                             {
                                 "Internal_MapItemString_Object": {
-                                    "key": "shininess",
+                                    "key": "MaskMap",
                                     "value": {
-                                        "UniformValue<float>": {
+                                        "UniformValue<AssetReference<Texture>>": {
                                             "value": {
-                                                "struct": "float",
+                                                "struct": "AssetReference<Texture>",
                                                 "contents": [
                                                     {
-                                                        "float": {
-                                                            "val": 1.0
+                                                        "AssetReference<Texture>": {
+                                                            "m_AssetPath": "/assets/textures/toon_tank_mask.sass"
                                                         }
                                                     }
                                                 ]
@@ -219,15 +223,15 @@
                             },
                             {
                                 "Internal_MapItemString_Object": {
-                                    "key": "MaskMap",
+                                    "key": "shininess",
                                     "value": {
-                                        "UniformValue<AssetReference<Texture>>": {
+                                        "UniformValue<float>": {
                                             "value": {
-                                                "struct": "AssetReference<Texture>",
+                                                "struct": "float",
                                                 "contents": [
                                                     {
-                                                        "AssetReference<Texture>": {
-                                                            "m_AssetPath": "/assets/textures/toon_tank_mask.sass"
+                                                        "float": {
+                                                            "val": 1.0
                                                         }
                                                     }
                                                 ]
@@ -240,6 +244,8 @@
                     }
                 }
             },
+            "m_ColorFormat": "BGRA8",
+            "m_DepthFormat": "Depth32",
             "m_SourcePath": "/source_assets/materials/M_ToonTank.json"
         }
     }

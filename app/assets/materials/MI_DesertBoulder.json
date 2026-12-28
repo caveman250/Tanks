@@ -24,16 +24,6 @@
             }
         },
         {
-            "UniformValue<float>": {
-                "value": "Array"
-            }
-        },
-        {
-            "float": {
-                "val": "Float"
-            }
-        },
-        {
             "UniformValue<AssetReference<Texture>>": {
                 "value": "Array"
             }
@@ -41,6 +31,16 @@
         {
             "AssetReference<Texture>": {
                 "m_AssetPath": "String"
+            }
+        },
+        {
+            "UniformValue<float>": {
+                "value": "Array"
+            }
+        },
+        {
+            "float": {
+                "val": "Float"
             }
         }
     ],
@@ -58,15 +58,15 @@
                         "contents": [
                             {
                                 "Internal_MapItemString_Object": {
-                                    "key": "shininess",
+                                    "key": "MaskMap",
                                     "value": {
-                                        "UniformValue<float>": {
+                                        "UniformValue<AssetReference<Texture>>": {
                                             "value": {
-                                                "struct": "float",
+                                                "struct": "AssetReference<Texture>",
                                                 "contents": [
                                                     {
-                                                        "float": {
-                                                            "val": 1.0
+                                                        "AssetReference<Texture>": {
+                                                            "m_AssetPath": "/assets/textures/desert_boulder_mask.sass"
                                                         }
                                                     }
                                                 ]
@@ -96,15 +96,15 @@
                             },
                             {
                                 "Internal_MapItemString_Object": {
-                                    "key": "MaskMap",
+                                    "key": "shininess",
                                     "value": {
-                                        "UniformValue<AssetReference<Texture>>": {
+                                        "UniformValue<float>": {
                                             "value": {
-                                                "struct": "AssetReference<Texture>",
+                                                "struct": "float",
                                                 "contents": [
                                                     {
-                                                        "AssetReference<Texture>": {
-                                                            "m_AssetPath": "/assets/textures/desert_boulder_mask.sass"
+                                                        "float": {
+                                                            "val": 1.0
                                                         }
                                                     }
                                                 ]

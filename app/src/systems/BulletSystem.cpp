@@ -1,5 +1,6 @@
 #include "BulletSystem.h"
 
+#include "engine/Application.h"
 #include "components/BulletComponent.h"
 #include "components/PlayerTurretComponent.h"
 #include "engine/ecs/components/TransformComponent.h"
@@ -24,13 +25,14 @@ namespace app
             const auto& entities = updateData.GetEntities();
             const auto* bullets = updateData.GetComponentArray<const BulletComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
+            float dt = Application::Get()->GetDeltaTime();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 auto& transform = transforms[i];
                 const auto& bullet = bullets[i];
 
-                transform.pos += bullet.velocity * 0.1f;
+                transform.pos += bullet.velocity * dt;
             }
         });
     }

@@ -108,7 +108,7 @@ namespace app
                     auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(), asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/bullet.sass"), &bulletPos, nullptr, nullptr, false);
                     std::function func = [forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
                     {
-                        bullet->velocity = forward;
+                        bullet->velocity = forward * 10.f;
 
                         obb->onCollisionEnter.Subscribe([](ecs::Id bullet, ecs::Id other)
                         {

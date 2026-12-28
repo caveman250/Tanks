@@ -119,7 +119,7 @@ namespace app
                             turret.hasFired = true;
 
                             const math::Vec3 forward = aim.worldForward;
-                            const math::Vec3 bulletPos = worldPos + forward * 2.f;
+                            const math::Vec3 bulletPos = worldPos + forward * 1.5f;
                             auto* world = Application::Get()->GetWorld();
                             auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(),
                                 asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/enemy_bullet.sass"),

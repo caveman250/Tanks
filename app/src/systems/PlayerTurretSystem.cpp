@@ -95,7 +95,7 @@ namespace app
                 }
 
                 transform.rot.y = aim->yawDegrees;
-                const math::Vec3 bulletPos = worldPos + aim->worldForward * 2.f;
+                const math::Vec3 bulletPos = worldPos + aim->worldForward * 1.5f;
                 input::InputUtil::ProcessMouseEvents(entity, input, [turret = &turrets[i], bulletPos, forward = aim->worldForward](const input::MouseEvent& mouseEvent)
                 {
                     if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)

@@ -118,7 +118,7 @@
                     },
                     {
                         "AssetReference<Shader>": {
-                            "m_AssetPath": "/assets/shaders.sass/new_graph_shader.sass"
+                            "m_AssetPath": "/assets/shaders/new_graph_shader.sass"
                         }
                     }
                 ]

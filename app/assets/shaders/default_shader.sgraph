@@ -2,6 +2,7 @@
     "structs": [
         {
             "ShaderGraph": {
+                "constants": "Array",
                 "links": "Array",
                 "nodes": "Array",
                 "stage": "String"
@@ -9,13 +10,14 @@
         },
         {
             "ShaderGraphNode": {
+                "function": "String",
                 "id": "Int32",
                 "kind": "String",
                 "name": "String",
                 "ports": "Array",
                 "position": "Object",
-                "value": "Object",
-                "function": "String"
+                "types": "Array",
+                "value": "Object"
             }
         },
         {
@@ -44,6 +46,13 @@
                 "toNode": "Int32",
                 "toPin": "String"
             }
+        },
+        {
+            "ShaderGraphConstant": {
+                "name": "String",
+                "type": "String",
+                "value": "String"
+            }
         }
     ],
     "root": {
@@ -58,8 +67,8 @@
                             "kind": "Entry",
                             "position": {
                                 "Vec2": {
-                                    "x": -487.0,
-                                    "y": -298.0
+                                    "x": 20.0,
+                                    "y": 20.0
                                 }
                             },
                             "name": "",
@@ -81,17 +90,149 @@
                                     }
                                 ]
                             },
+                            "types": {
+                                "struct": "std::string",
+                                "contents": [
+                                    {
+                                        "std::string": {
+                                            "val": "FragmentUV vec2"
+                                        }
+                                    }
+                                ]
+                            },
                             "function": ""
                         }
                     },
                     {
                         "ShaderGraphNode": {
                             "id": 2,
+                            "kind": "TextureSample",
+                            "position": {
+                                "Vec2": {
+                                    "x": 210.0,
+                                    "y": 20.0
+                                }
+                            },
+                            "name": "MaskMap",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": [
+                                    {
+                                        "std::string": {
+                                            "val": "sampler2D"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": ""
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": ""
+                                        }
+                                    }
+                                ]
+                            },
+                            "types": {
+                                "struct": "std::string",
+                                "contents": null
+                            },
+                            "function": ""
+                        }
+                    },
+                    {
+                        "ShaderGraphNode": {
+                            "id": 3,
+                            "kind": "Constant",
+                            "position": {
+                                "Vec2": {
+                                    "x": 210.0,
+                                    "y": 204.0
+                                }
+                            },
+                            "name": "vec3",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": null
+                            },
+                            "types": {
+                                "struct": "std::string",
+                                "contents": null
+                            },
+                            "function": ""
+                        }
+                    },
+                    {
+                        "ShaderGraphNode": {
+                            "id": 4,
+                            "kind": "TextureSample",
+                            "position": {
+                                "Vec2": {
+                                    "x": 210.0,
+                                    "y": 300.0
+                                }
+                            },
+                            "name": "Texture",
+                            "value": {
+                                "Vec4": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                }
+                            },
+                            "ports": {
+                                "struct": "std::string",
+                                "contents": [
+                                    {
+                                        "std::string": {
+                                            "val": "sampler2D"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": ""
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": ""
+                                        }
+                                    }
+                                ]
+                            },
+                            "types": {
+                                "struct": "std::string",
+                                "contents": null
+                            },
+                            "function": ""
+                        }
+                    },
+                    {
+                        "ShaderGraphNode": {
+                            "id": 5,
                             "kind": "Output",
                             "position": {
                                 "Vec2": {
-                                    "x": 420.0,
-                                    "y": 30.0
+                                    "x": 462.0,
+                                    "y": 20.0
                                 }
                             },
                             "name": "",
@@ -108,17 +249,7 @@
                                 "contents": [
                                     {
                                         "std::string": {
-                                            "val": "FragMetallic"
-                                        }
-                                    },
-                                    {
-                                        "std::string": {
-                                            "val": "FragSmoothness"
-                                        }
-                                    },
-                                    {
-                                        "std::string": {
-                                            "val": "FragOcclusion"
+                                            "val": "FragColor"
                                         }
                                     },
                                     {
@@ -128,88 +259,50 @@
                                     },
                                     {
                                         "std::string": {
-                                            "val": "FragColor"
+                                            "val": "FragMetallic"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragOcclusion"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragSmoothness"
                                         }
                                     }
                                 ]
                             },
-                            "function": ""
-                        }
-                    },
-                    {
-                        "ShaderGraphNode": {
-                            "id": 4,
-                            "kind": "TextureSample",
-                            "position": {
-                                "Vec2": {
-                                    "x": -227.0,
-                                    "y": -398.0
-                                }
-                            },
-                            "name": "MaskMap",
-                            "value": {
-                                "Vec4": {
-                                    "x": 0.0,
-                                    "y": 0.0,
-                                    "z": 0.0,
-                                    "w": 0.0
-                                }
-                            },
-                            "ports": {
+                            "types": {
                                 "struct": "std::string",
-                                "contents": null
-                            },
-                            "function": ""
-                        }
-                    },
-                    {
-                        "ShaderGraphNode": {
-                            "id": 6,
-                            "kind": "TextureSample",
-                            "position": {
-                                "Vec2": {
-                                    "x": -225.0,
-                                    "y": -191.0
-                                }
-                            },
-                            "name": "Texture",
-                            "value": {
-                                "Vec4": {
-                                    "x": 0.0,
-                                    "y": 0.0,
-                                    "z": 0.0,
-                                    "w": 0.0
-                                }
-                            },
-                            "ports": {
-                                "struct": "std::string",
-                                "contents": null
-                            },
-                            "function": ""
-                        }
-                    },
-                    {
-                        "ShaderGraphNode": {
-                            "id": 8,
-                            "kind": "Constant",
-                            "position": {
-                                "Vec2": {
-                                    "x": -216.0,
-                                    "y": 109.0
-                                }
-                            },
-                            "name": "vec3",
-                            "value": {
-                                "Vec4": {
-                                    "x": 0.0,
-                                    "y": 0.0,
-                                    "z": 0.0,
-                                    "w": 0.0
-                                }
-                            },
-                            "ports": {
-                                "struct": "std::string",
-                                "contents": null
+                                "contents": [
+                                    {
+                                        "std::string": {
+                                            "val": "FragColor vec4"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragEmission vec3"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragMetallic float"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragOcclusion float"
+                                        }
+                                    },
+                                    {
+                                        "std::string": {
+                                            "val": "FragSmoothness float"
+                                        }
+                                    }
+                                ]
                             },
                             "function": ""
                         }
@@ -223,8 +316,40 @@
                         "ShaderGraphLink": {
                             "fromNode": 1,
                             "fromPin": "FragmentUV",
-                            "toNode": 6,
+                            "toNode": 2,
                             "toPin": "uv"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 2,
+                            "fromPin": "r",
+                            "toNode": 5,
+                            "toPin": "FragMetallic"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 2,
+                            "fromPin": "b",
+                            "toNode": 5,
+                            "toPin": "FragSmoothness"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 2,
+                            "fromPin": "g",
+                            "toNode": 5,
+                            "toPin": "FragOcclusion"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 3,
+                            "fromPin": "value",
+                            "toNode": 5,
+                            "toPin": "FragEmission"
                         }
                     },
                     {
@@ -238,44 +363,16 @@
                     {
                         "ShaderGraphLink": {
                             "fromNode": 4,
-                            "fromPin": "r",
-                            "toNode": 2,
-                            "toPin": "FragMetallic"
-                        }
-                    },
-                    {
-                        "ShaderGraphLink": {
-                            "fromNode": 4,
-                            "fromPin": "g",
-                            "toNode": 2,
-                            "toPin": "FragOcclusion"
-                        }
-                    },
-                    {
-                        "ShaderGraphLink": {
-                            "fromNode": 4,
-                            "fromPin": "b",
-                            "toNode": 2,
-                            "toPin": "FragSmoothness"
-                        }
-                    },
-                    {
-                        "ShaderGraphLink": {
-                            "fromNode": 6,
                             "fromPin": "rgba",
-                            "toNode": 2,
+                            "toNode": 5,
                             "toPin": "FragColor"
-                        }
-                    },
-                    {
-                        "ShaderGraphLink": {
-                            "fromNode": 8,
-                            "fromPin": "value",
-                            "toNode": 2,
-                            "toPin": "FragEmission"
                         }
                     }
                 ]
+            },
+            "constants": {
+                "struct": "ShaderGraphConstant",
+                "contents": null
             }
         }
     }

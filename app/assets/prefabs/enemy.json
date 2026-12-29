@@ -3,6 +3,7 @@
         {
             "Prefab": {
                 "m_Entities": "Array",
+                "m_Outline": "Array",
                 "m_SourcePath": "String"
             }
         },
@@ -132,6 +133,16 @@
                 "fireInterval": "Float",
                 "rotateSpeed": "Float"
             }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
+            }
         }
     ],
     "root": {
@@ -196,12 +207,12 @@
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": "/assets/materials/M_ToonTankRed.sass"
+                                                "m_AssetPath": ""
                                             }
                                         },
                                         "materialInstanceAsset": {
                                             "AssetReference<MaterialInstance>": {
-                                                "m_AssetPath": ""
+                                                "m_AssetPath": "/assets/materials/MI_TankRed.sass"
                                             }
                                         },
                                         "renderLayer": 0,
@@ -231,7 +242,7 @@
                                                         "speed": 1.0,
                                                         "loop": true,
                                                         "playing": true,
-                                                        "time": 0.44200536608695984
+                                                        "time": 0.2423786073923111
                                                     }
                                                 }
                                             ]
@@ -295,12 +306,12 @@
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": "/assets/materials/M_ToonTankRed.sass"
+                                                "m_AssetPath": ""
                                             }
                                         },
                                         "materialInstanceAsset": {
                                             "AssetReference<MaterialInstance>": {
-                                                "m_AssetPath": ""
+                                                "m_AssetPath": "/assets/materials/MI_TankRed.sass"
                                             }
                                         },
                                         "renderLayer": 0,
@@ -324,7 +335,7 @@
                                                         "speed": 1.0,
                                                         "loop": true,
                                                         "playing": true,
-                                                        "time": 0.4340890944004059
+                                                        "time": 0.2344614565372467
                                                     }
                                                 }
                                             ]
@@ -364,6 +375,31 @@
                                     }
                                 }
                             ]
+                        }
+                    }
+                ]
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 1,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 0
                         }
                     }
                 ]

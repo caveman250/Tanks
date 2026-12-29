@@ -192,7 +192,7 @@
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": "/assets/materials/M_ToonTank.sass"
+                                                "m_AssetPath": "/assets/materials/M_Tank.sass"
                                             }
                                         },
                                         "materialInstanceAsset": {
@@ -291,7 +291,7 @@
                                         },
                                         "materialAsset": {
                                             "AssetReference<Material>": {
-                                                "m_AssetPath": "/assets/materials/M_ToonTank.sass"
+                                                "m_AssetPath": "/assets/materials/M_Tank.sass"
                                             }
                                         },
                                         "materialInstanceAsset": {

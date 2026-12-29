@@ -57,8 +57,8 @@
                             "kind": "Entry",
                             "position": {
                                 "Vec2": {
-                                    "x": -288.0,
-                                    "y": -14.0
+                                    "x": -761.0,
+                                    "y": -42.0
                                 }
                             },
                             "name": "",
@@ -93,8 +93,8 @@
                             "kind": "Output",
                             "position": {
                                 "Vec2": {
-                                    "x": 413.0,
-                                    "y": 55.0
+                                    "x": 432.0,
+                                    "y": 63.0
                                 }
                             },
                             "name": "",
@@ -120,18 +120,18 @@
                     },
                     {
                         "ShaderGraphNode": {
-                            "id": 3,
-                            "kind": "Constant",
+                            "id": 4,
+                            "kind": "Operator",
                             "position": {
                                 "Vec2": {
-                                    "x": -269.0,
-                                    "y": 223.0
+                                    "x": 37.0,
+                                    "y": 94.0
                                 }
                             },
-                            "name": "vec4",
+                            "name": "+",
                             "value": {
                                 "Vec4": {
-                                    "x": 1.0,
+                                    "x": 0.0,
                                     "y": 0.0,
                                     "z": 0.0,
                                     "w": 0.0
@@ -145,15 +145,15 @@
                     },
                     {
                         "ShaderGraphNode": {
-                            "id": 4,
-                            "kind": "Operator",
+                            "id": 5,
+                            "kind": "TextureSample",
                             "position": {
                                 "Vec2": {
-                                    "x": 38.0,
-                                    "y": 94.0
+                                    "x": -376.0,
+                                    "y": 247.0
                                 }
                             },
-                            "name": "+",
+                            "name": "Texture",
                             "value": {
                                 "Vec4": {
                                     "x": 0.0,
@@ -183,18 +183,26 @@
                     },
                     {
                         "ShaderGraphLink": {
-                            "fromNode": 3,
-                            "fromPin": "value",
-                            "toNode": 4,
-                            "toPin": "b"
-                        }
-                    },
-                    {
-                        "ShaderGraphLink": {
                             "fromNode": 4,
                             "fromPin": "result",
                             "toNode": 2,
                             "toPin": "FragColor"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 1,
+                            "fromPin": "FragmentUV",
+                            "toNode": 5,
+                            "toPin": "uv"
+                        }
+                    },
+                    {
+                        "ShaderGraphLink": {
+                            "fromNode": 5,
+                            "fromPin": "rgba",
+                            "toNode": 4,
+                            "toPin": "b"
                         }
                     }
                 ]

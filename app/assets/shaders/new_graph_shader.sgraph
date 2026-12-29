@@ -14,7 +14,8 @@
                 "name": "String",
                 "ports": "Array",
                 "position": "Object",
-                "value": "Object"
+                "value": "Object",
+                "function": "String"
             }
         },
         {
@@ -84,7 +85,8 @@
                                         }
                                     }
                                 ]
-                            }
+                            },
+                            "function": ""
                         }
                     },
                     {
@@ -115,7 +117,8 @@
                                         }
                                     }
                                 ]
-                            }
+                            },
+                            "function": ""
                         }
                     },
                     {
@@ -140,7 +143,8 @@
                             "ports": {
                                 "struct": "std::string",
                                 "contents": null
-                            }
+                            },
+                            "function": ""
                         }
                     },
                     {
@@ -165,7 +169,8 @@
                             "ports": {
                                 "struct": "std::string",
                                 "contents": null
-                            }
+                            },
+                            "function": ""
                         }
                     }
                 ]

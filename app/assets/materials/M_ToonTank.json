@@ -43,11 +43,6 @@
             }
         },
         {
-            "ShaderSettingDefinition<int32_t>": {
-                "m_Value": "Int32"
-            }
-        },
-        {
             "ShaderSettingDefinition<Vec4>": {
                 "m_Value": "Object"
             }
@@ -58,6 +53,11 @@
                 "x": "Float",
                 "y": "Float",
                 "z": "Float"
+            }
+        },
+        {
+            "ShaderSettingDefinition<int32_t>": {
+                "m_Value": "Int32"
             }
         },
         {
@@ -115,6 +115,11 @@
                         "AssetReference<Shader>": {
                             "m_AssetPath": "/engine_assets/shaders/lighting.sass"
                         }
+                    },
+                    {
+                        "AssetReference<Shader>": {
+                            "m_AssetPath": "/assets/shaders/new_graph_shader.sass"
+                        }
                     }
                 ]
             },
@@ -139,10 +144,17 @@
                         "contents": [
                             {
                                 "Internal_MapItemString_Object": {
-                                    "key": "numPointLights",
+                                    "key": "ambientStr",
                                     "value": {
-                                        "ShaderSettingDefinition<int32_t>": {
-                                            "m_Value": 3
+                                        "ShaderSettingDefinition<Vec4>": {
+                                            "m_Value": {
+                                                "Vec4": {
+                                                    "x": 0.44999998807907104,
+                                                    "y": 0.44999998807907104,
+                                                    "z": 0.44999998807907104,
+                                                    "w": 1.0
+                                                }
+                                            }
                                         }
                                     }
                                 }
@@ -159,17 +171,10 @@
                             },
                             {
                                 "Internal_MapItemString_Object": {
-                                    "key": "ambientStr",
+                                    "key": "numPointLights",
                                     "value": {
-                                        "ShaderSettingDefinition<Vec4>": {
-                                            "m_Value": {
-                                                "Vec4": {
-                                                    "x": 0.44999998807907104,
-                                                    "y": 0.44999998807907104,
-                                                    "z": 0.44999998807907104,
-                                                    "w": 1.0
-                                                }
-                                            }
+                                        "ShaderSettingDefinition<int32_t>": {
+                                            "m_Value": 3
                                         }
                                     }
                                 }

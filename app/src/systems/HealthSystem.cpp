@@ -1,6 +1,7 @@
 #include "HealthSystem.h"
 #include "engine/net/singleton_components/NetworkSessionComponent.h"
 #include "engine/net/util/NetworkUtil.h"
+#include "engine/net/util/SimulationUtil.h"
 
 #include "components/BulletComponent.h"
 #include "components/HealthComponent.h"
@@ -25,13 +26,13 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
-            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>()))
+            auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
+            if (!se::net::util::NetworkUtil::HasAuthority(session))
             {
                 return;
             }
 
             const auto& entities = updateData.GetEntities();
-            auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
             const auto* healthComps = updateData.GetComponentArray<const HealthComponent>();
 
             const auto* transforms = updateData.GetComponentArray<const ecs::components::TransformComponent>();
@@ -45,7 +46,8 @@ namespace app
                 {
                     auto* world = Application::Get()->GetWorld();
                     const math::Vec3 position(transforms[i].worldTransform[3]);
-                    se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/tank_explosion.sass", position);
+                    se::net::util::SimulationUtil::SpawnEffect(session, entity, "/assets/particles/tank_explosion.sass", position,
+                                                               math::Vec3(0.f, 0.f, 1.f));
                     world->DestroyEntity(entity);
                 }
             }

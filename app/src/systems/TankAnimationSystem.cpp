@@ -43,6 +43,27 @@ namespace app
         return std::nullopt;
     }
 
+    static constexpr float PredictedDamageMemory = 3.f;
+
+    static bool TakeUnseenDamage(HealthComponent& health, const float dt)
+    {
+        health.predictedDamageAge += dt;
+        if (health.predictedDamageAge > PredictedDamageMemory)
+        {
+            health.predictedDamage = 0.f;
+        }
+
+        const float drop = health.animatedHealth - health.health;
+        health.animatedHealth = health.health;
+        if (drop <= 0.f)
+        {
+            return false;
+        }
+        const float seen = std::min(drop, health.predictedDamage);
+        health.predictedDamage -= seen;
+        return drop > seen;
+    }
+
     static void UpdateBodyAnimation(ecs::components::AnimatorComponent& body, const std::optional<float>& driveSpeed)
     {
         const auto& clip = driveSpeed ? DriveClip : IdleClip;
@@ -116,8 +137,8 @@ namespace app
 
                     // The authority plays the damage clip where the damage is dealt.
                     auto& health = healthComps[i];
-                    const bool damaged = !se::net::util::NetworkUtil::HasAuthority(session) && health.health < health.animatedHealth;
-                    health.animatedHealth = health.health;
+                    const bool unseen = TakeUnseenDamage(health, updateData.GetDeltaTime());
+                    const bool damaged = unseen && !se::net::util::NetworkUtil::HasAuthority(session);
                     if (damaged)
                     {
                         animation::util::Play(body, util::DamageLayer, util::DamageClip, false, animation::AnimationBlendMode::Additive);

@@ -11,5 +11,6 @@ namespace app
 
         static ecs::SystemDeclaration GetSystemDeclaration();
         void OnUpdate(const ecs::QueryResults& results) override;
+        void OnSimulate(const ecs::QueryResults& results) override;
     };
 }

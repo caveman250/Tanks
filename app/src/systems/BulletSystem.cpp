@@ -25,22 +25,21 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
-            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
-            {
-                return;
-            }
-
             const auto& entities = updateData.GetEntities();
             const auto* bullets = updateData.GetComponentArray<const BulletComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
-            float dt = Application::Get()->GetDeltaTime();
+            const float dt = updateData.GetDeltaTime();
+            const auto* session = updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 auto& transform = transforms[i];
                 const auto& bullet = bullets[i];
 
-                transform.pos += bullet.velocity * dt;
+                if (se::net::util::NetworkUtil::HasAuthority(session, updateData, entities[i]))
+                {
+                    transform.pos += bullet.velocity * dt;
+                }
             }
         });
     }

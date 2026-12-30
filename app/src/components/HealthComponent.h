@@ -12,5 +12,7 @@ namespace app
         float health = 100;
 
         float animatedHealth = 100;
+        float predictedDamage = 0;
+        float predictedDamageAge = 0;
     };
 }

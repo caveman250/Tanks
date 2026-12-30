@@ -14,22 +14,23 @@ namespace app
             .WithComponent<ecs::components::TransformComponent>();
     }
 
-    void PlayerMovementSystem::OnUpdate(const ecs::QueryResults& results)
+    void PlayerMovementSystem::OnSimulate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
-            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
-            {
-                return;
-            }
-
-            float dt = Application::Get()->GetDeltaTime();
+            const auto* session = updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>();
+            const float dt = updateData.GetDeltaTime();
             const auto& entities = updateData.GetEntities();
             const auto* players = updateData.GetComponentArray<const PlayerComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
+                if (!se::net::util::NetworkUtil::HasAuthority(session, updateData, entities[i]))
+                {
+                    continue;
+                }
+
                 const auto& player = players[i];
                 auto& transform = transforms[i];
 

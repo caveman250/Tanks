@@ -33,7 +33,8 @@
                 "collisionChannel": "Object",
                 "dynamic": "bool",
                 "extents": "Object",
-                "onCollisionEnter": "Object"
+                "onCollisionEnter": "Object",
+                "pushable": "bool"
             }
         },
         {
@@ -183,6 +184,7 @@
                                             }
                                         },
                                         "dynamic": true,
+                                        "pushable": true,
                                         "onCollisionEnter": {
                                             "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {

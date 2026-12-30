@@ -4,20 +4,28 @@
             "ShaderGraph": {
                 "constants": "Array",
                 "links": "Array",
+                "locals": "Array",
                 "nodes": "Array",
-                "stage": "String"
+                "settings": "Array",
+                "stage": "String",
+                "uniforms": "Array"
             }
         },
         {
             "ShaderGraphNode": {
+                "elseHeight": "Float",
                 "function": "String",
+                "height": "Float",
                 "id": "Int32",
                 "kind": "String",
                 "name": "String",
+                "parent": "Int32",
                 "ports": "Array",
                 "position": "Object",
+                "section": "String",
                 "types": "Array",
-                "value": "Object"
+                "value": "Object",
+                "width": "Float"
             }
         },
         {
@@ -53,6 +61,25 @@
                 "type": "String",
                 "value": "String"
             }
+        },
+        {
+            "ShaderGraphLocal": {
+                "function": "String",
+                "id": "Int32",
+                "name": "String",
+                "parent": "Int32",
+                "section": "String",
+                "type": "String",
+                "value": "String"
+            }
+        },
+        {
+            "ShaderGraphDeclaration": {
+                "flags": "String",
+                "name": "String",
+                "size": "String",
+                "type": "String"
+            }
         }
     ],
     "root": {
@@ -67,8 +94,8 @@
                             "kind": "Entry",
                             "position": {
                                 "Vec2": {
-                                    "x": 20.0,
-                                    "y": 20.0
+                                    "x": -63.0,
+                                    "y": 94.0
                                 }
                             },
                             "name": "",
@@ -100,7 +127,12 @@
                                     }
                                 ]
                             },
-                            "function": ""
+                            "function": "",
+                            "parent": 0,
+                            "section": "",
+                            "width": 0.0,
+                            "height": 0.0,
+                            "elseHeight": 0.0
                         }
                     },
                     {
@@ -109,8 +141,8 @@
                             "kind": "TextureSample",
                             "position": {
                                 "Vec2": {
-                                    "x": 210.0,
-                                    "y": 20.0
+                                    "x": 201.5,
+                                    "y": 187.5
                                 }
                             },
                             "name": "MaskMap",
@@ -146,7 +178,12 @@
                                 "struct": "std::string",
                                 "contents": null
                             },
-                            "function": ""
+                            "function": "",
+                            "parent": 0,
+                            "section": "",
+                            "width": 0.0,
+                            "height": 0.0,
+                            "elseHeight": 0.0
                         }
                     },
                     {
@@ -155,8 +192,8 @@
                             "kind": "Constant",
                             "position": {
                                 "Vec2": {
-                                    "x": 210.0,
-                                    "y": 204.0
+                                    "x": 213.0,
+                                    "y": 105.0
                                 }
                             },
                             "name": "vec3",
@@ -176,7 +213,12 @@
                                 "struct": "std::string",
                                 "contents": null
                             },
-                            "function": ""
+                            "function": "",
+                            "parent": 0,
+                            "section": "",
+                            "width": 0.0,
+                            "height": 0.0,
+                            "elseHeight": 0.0
                         }
                     },
                     {
@@ -185,8 +227,8 @@
                             "kind": "TextureSample",
                             "position": {
                                 "Vec2": {
-                                    "x": 210.0,
-                                    "y": 300.0
+                                    "x": 206.0,
+                                    "y": -65.5
                                 }
                             },
                             "name": "Texture",
@@ -222,7 +264,12 @@
                                 "struct": "std::string",
                                 "contents": null
                             },
-                            "function": ""
+                            "function": "",
+                            "parent": 0,
+                            "section": "",
+                            "width": 0.0,
+                            "height": 0.0,
+                            "elseHeight": 0.0
                         }
                     },
                     {
@@ -231,8 +278,8 @@
                             "kind": "Output",
                             "position": {
                                 "Vec2": {
-                                    "x": 462.0,
-                                    "y": 20.0
+                                    "x": 573.5,
+                                    "y": 77.0
                                 }
                             },
                             "name": "",
@@ -304,7 +351,12 @@
                                     }
                                 ]
                             },
-                            "function": ""
+                            "function": "",
+                            "parent": 0,
+                            "section": "",
+                            "width": 0.0,
+                            "height": 0.0,
+                            "elseHeight": 0.0
                         }
                     }
                 ]
@@ -372,6 +424,18 @@
             },
             "constants": {
                 "struct": "ShaderGraphConstant",
+                "contents": null
+            },
+            "locals": {
+                "struct": "ShaderGraphLocal",
+                "contents": null
+            },
+            "uniforms": {
+                "struct": "ShaderGraphDeclaration",
+                "contents": null
+            },
+            "settings": {
+                "struct": "ShaderGraphDeclaration",
                 "contents": null
             }
         }

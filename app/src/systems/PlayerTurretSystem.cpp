@@ -1,4 +1,6 @@
 #include "PlayerTurretSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "util/TankAnimationUtil.h"
 
@@ -11,7 +13,6 @@
 #include "engine/camera/ActiveCameraComponent.h"
 #include "engine/math/util/ViewportUtil.h"
 #include "engine/input/InputUtil.h"
-#include "engine/particles/util/ParticleUtil.h"
 #include "engine/geo/components/OBBColliderComponent.h"
 #include "PlayerTurretAim.h"
 #include "components/EnemyComponent.h"
@@ -22,10 +23,107 @@ namespace app
     ecs::SystemDeclaration PlayerTurretSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<PlayerTurretComponent>()
                .WithComponent<ecs::components::TransformComponent>()
                .WithSingletonComponent<input::InputComponent>()
                .WithSingletonComponent<const camera::ActiveCameraComponent>();
+    }
+
+    static void SpawnBullet(se::net::singleton_components::NetworkSessionComponent* session, const math::Vec3& position, const math::Vec3& forward)
+    {
+        auto* world = Application::Get()->GetWorld();
+        auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(), asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/bullet.sass"), &position, nullptr, nullptr, false);
+        std::function func = [session, forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
+        {
+            bullet->velocity = forward * 10.f;
+
+            obb->onCollisionEnter.Subscribe([session](ecs::Id bullet, ecs::Id other)
+            {
+                auto* world = Application::Get()->GetWorld();
+                auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
+                if (world->HasComponent<HealthComponent>(other))
+                {
+                    auto* health = world->GetComponent<HealthComponent>(other);
+                    health->health -= 20;
+                    util::PlayDamageAnim(other);
+                }
+
+                if (world->HasComponent<EnemyComponent>(other))
+                {
+                    auto* worldState = world->GetSingletonComponent<EnemyWorldStateComponent>();
+                    auto& memory = worldState->enemyMemory[other];
+                    memory.hurtFromDir = -transform->worldTransform[2];
+                    worldState->alerts.emplace_back(Alert(transform->pos -  memory.hurtFromDir * 10, 20.f, 1.f));
+                }
+
+                se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/bullet_impact.sass", transform->pos);
+                world->DestroyEntity(bullet);
+            });
+        };
+        newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
+        se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/muzzle_smoke.sass", position, forward);
+    }
+
+    static void FireRequestedShots(se::net::singleton_components::NetworkSessionComponent* session,
+                                   const ecs::components::TransformComponent& transform,
+                                   PlayerTurretComponent& turret,
+                                   const math::Vec3& worldPos,
+                                   const math::Mat4& parentWorldTransform)
+    {
+        if (turret.spawnedFireCount == turret.fireCount)
+        {
+            return;
+        }
+        turret.spawnedFireCount = turret.fireCount;
+
+        const float yaw = math::Radians(transform.rot.y);
+        const math::Vec3 forward = math::Normalized(math::Vec3(parentWorldTransform * math::Vec4(std::sin(yaw), 0.f, std::cos(yaw), 0.f)));
+        SpawnBullet(session, worldPos + forward * 1.5f, forward);
+    }
+
+    static void AimAndFire(const ecs::Id& entity,
+                           ecs::components::TransformComponent& transform,
+                           PlayerTurretComponent& turret,
+                           input::InputComponent* input,
+                           const camera::ActiveCameraComponent* camera,
+                           const math::Vec3& worldPos,
+                           const math::Mat4& parentWorldTransform,
+                           const math::IntVec2& viewportSize)
+    {
+#if SPARK_EDITOR
+        if (!editor::util::PosWithinViewport(input->mouseX, input->mouseY))
+        {
+            return;
+        }
+        const math::Vec2 mousePos(editor::util::ScreenSpaceToGameViewportSpace(input->mouseX, input->mouseY));
+#else
+        const math::Vec2 mousePos(static_cast<float>(input->mouseX), static_cast<float>(input->mouseY));
+#endif
+        const math::Vec3 rayDirection = math::util::ScreenRay(
+            mousePos,
+            camera->pos,
+            camera->view,
+            camera->proj,
+            math::Vec4(0.f, 0.f, static_cast<float>(viewportSize.x), static_cast<float>(viewportSize.y)));
+        const auto aim = util::CalculatePlayerTurretAim(geo::Ray{ camera->pos, rayDirection }, worldPos, parentWorldTransform);
+        if (!aim)
+        {
+            return;
+        }
+
+        transform.rot.y = aim->yawDegrees;
+        turret.aimYaw = aim->yawDegrees;
+        input::InputUtil::ProcessMouseEvents(entity, input, [&turret](const input::MouseEvent& mouseEvent)
+        {
+            if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)
+            {
+                return false;
+            }
+
+            ++turret.fireCount;
+            return true;
+        });
     }
 
     void PlayerTurretSystem::OnUpdate(const ecs::QueryResults& results)
@@ -38,11 +136,7 @@ namespace app
             auto* input = updateData.GetSingletonComponent<input::InputComponent>();
             const auto* camera = updateData.GetSingletonComponent<const camera::ActiveCameraComponent>();
             const auto viewportSize = Application::Get()->GetGameViewportSize();
-
-            if (viewportSize.x <= 0 || viewportSize.y <= 0)
-            {
-                return;
-            }
+            auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
@@ -73,71 +167,20 @@ namespace app
                     continue;
                 }
 
-#if SPARK_EDITOR
-                if (!editor::util::PosWithinViewport(input->mouseX, input->mouseY))
+                const bool ownedLocally = se::net::util::NetworkUtil::IsLocallyOwned(session, entity);
+                if (!ownedLocally)
                 {
-                    continue;
+                    transform.rot.y = turrets[i].aimYaw;
                 }
-                const math::Vec2 mousePos(editor::util::ScreenSpaceToGameViewportSpace(input->mouseX, input->mouseY));
-#else
-                const math::Vec2 mousePos(static_cast<float>(input->mouseX), static_cast<float>(input->mouseY));
-#endif
-                const math::Vec3 rayDirection = math::util::ScreenRay(
-                    mousePos,
-                    camera->pos,
-                    camera->view,
-                    camera->proj,
-                    math::Vec4(0.f, 0.f, static_cast<float>(viewportSize.x), static_cast<float>(viewportSize.y)));
-                const auto aim = util::CalculatePlayerTurretAim(geo::Ray{ camera->pos, rayDirection }, worldPos, parentWorldTransform);
-                if (!aim)
+                else if (viewportSize.x > 0 && viewportSize.y > 0)
                 {
-                    continue;
+                    AimAndFire(entity, transform, turrets[i], input, camera, worldPos, parentWorldTransform, viewportSize);
                 }
 
-                transform.rot.y = aim->yawDegrees;
-                const math::Vec3 bulletPos = worldPos + aim->worldForward * 1.5f;
-                input::InputUtil::ProcessMouseEvents(entity, input, [turret = &turrets[i], bulletPos, forward = aim->worldForward](const input::MouseEvent& mouseEvent)
+                if (se::net::util::NetworkUtil::HasAuthority(session))
                 {
-                    if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)
-                    {
-                        return false;
-                    }
-
-                    turret->hasFired = true;
-
-                    auto* world = Application::Get()->GetWorld();
-                    auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(), asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/bullet.sass"), &bulletPos, nullptr, nullptr, false);
-                    std::function func = [forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
-                    {
-                        bullet->velocity = forward * 10.f;
-
-                        obb->onCollisionEnter.Subscribe([](ecs::Id bullet, ecs::Id other)
-                        {
-                            auto* world = Application::Get()->GetWorld();
-                            auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
-                            if (world->HasComponent<HealthComponent>(other))
-                            {
-                                auto* health = world->GetComponent<HealthComponent>(other);
-                                health->health -= 20;
-                                util::PlayDamageAnim(other);
-                            }
-
-                            if (world->HasComponent<EnemyComponent>(other))
-                            {
-                                auto* worldState = world->GetSingletonComponent<EnemyWorldStateComponent>();
-                                auto& memory = worldState->enemyMemory[other];
-                                memory.hurtFromDir = -transform->worldTransform[2];
-                                worldState->alerts.emplace_back(Alert(transform->pos -  memory.hurtFromDir * 10, 20.f, 1.f));
-                            }
-
-                            particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/bullet_impact.sass", transform->pos);
-                            world->DestroyEntity(bullet);
-                        });
-                    };
-                    newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
-                    particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
-                    return true;
-                });
+                    FireRequestedShots(session, transform, turrets[i], worldPos, parentWorldTransform);
+                }
             }
         });
     }

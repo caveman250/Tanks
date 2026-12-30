@@ -1,4 +1,6 @@
 #include "BulletSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "engine/Application.h"
 #include "components/BulletComponent.h"
@@ -14,6 +16,7 @@ namespace app
     ecs::SystemDeclaration BulletSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<const BulletComponent>()
                .WithComponent<ecs::components::TransformComponent>();
     }
@@ -22,6 +25,11 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
+            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
+            {
+                return;
+            }
+
             const auto& entities = updateData.GetEntities();
             const auto* bullets = updateData.GetComponentArray<const BulletComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();

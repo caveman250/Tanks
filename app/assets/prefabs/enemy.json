@@ -154,7 +154,7 @@
                         "PrefabEntity": {
                             "entity": 1,
                             "name": "Root",
-                            "flags": 2,
+                            "flags": 6,
                             "children": {
                                 "struct": "uint64_t",
                                 "contents": [

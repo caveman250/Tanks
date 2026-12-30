@@ -1,4 +1,6 @@
 #include "EnemyTurretSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "EnemyMovementSystem.h"
 #include "util/TankAnimationUtil.h"
@@ -12,13 +14,13 @@
 #include "components/HealthComponent.h"
 #include "components/BulletComponent.h"
 #include "engine/navigation/RecastNavMesh.h"
-#include "engine/particles/util/ParticleUtil.h"
 
 namespace app
 {
     ecs::SystemDeclaration EnemyTurretSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<EnemyTurretComponent>()
                .WithComponent<ecs::components::TransformComponent>()
                .WithSingletonComponent<EnemyWorldStateComponent>()
@@ -72,7 +74,13 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
+            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>()))
+            {
+                return;
+            }
+
             auto* world = Application::Get()->GetWorld();
+            auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
             const auto& entities = updateData.GetEntities();
             auto* turrets = updateData.GetComponentArray<EnemyTurretComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
@@ -98,7 +106,7 @@ namespace app
 
                 const auto worldPos = ecs::util::BuildWorldPosition(transform, parentWorldTransform);
                 auto& memory = worldState->enemyMemory[world->GetParent(entity)];
-                const math::Vec3 targetPos = memory.hasLOS ? worldState->playerPos : memory.lastPlayerPos;
+                const math::Vec3 targetPos = memory.hasLOS ? memory.targetPos : memory.lastPlayerPos;
                 const math::Vec3 previousWorldForward(transform.worldTransform[2]);
                 const auto aim = CalculateAim(previousWorldForward, targetPos - worldPos, parentWorldTransform, turret.rotateSpeed);
 
@@ -116,7 +124,7 @@ namespace app
                         if (turret.fireTimer >= turret.fireInterval)
                         {
                             turret.fireTimer = 0.f;
-                            turret.hasFired = true;
+                            ++turret.fireCount;
 
                             const math::Vec3 forward = aim.worldForward;
                             const math::Vec3 bulletPos = worldPos + forward * 1.5f;
@@ -124,14 +132,14 @@ namespace app
                             auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(),
                                 asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/enemy_bullet.sass"),
                                 &bulletPos, nullptr, nullptr, false);
-                            std::function func = [forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
+                            std::function func = [session, forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
                             {
                                 bullet->velocity = forward * 10.f;
-                                obb->onCollisionEnter.Subscribe([](ecs::Id bullet, ecs::Id other)
+                                obb->onCollisionEnter.Subscribe([session](ecs::Id bullet, ecs::Id other)
                                 {
                                     auto* world = Application::Get()->GetWorld();
                                     const auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
-                                    particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/bullet_impact.sass", transform->pos);
+                                    se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/bullet_impact.sass", transform->pos);
                                     world->DestroyEntity(bullet);
                                     if (world->HasComponent<HealthComponent>(other))
                                     {
@@ -142,7 +150,7 @@ namespace app
                                 });
                             };
                             newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
-                            particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
+                            se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
                         }
                     }
                 }

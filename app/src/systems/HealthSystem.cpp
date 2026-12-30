@@ -1,4 +1,6 @@
 #include "HealthSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "components/BulletComponent.h"
 #include "components/HealthComponent.h"
@@ -8,13 +10,13 @@
 #include "engine/camera/ActiveCameraComponent.h"
 #include "engine/math/util/ViewportUtil.h"
 #include "engine/input/InputUtil.h"
-#include "engine/particles/util/ParticleUtil.h"
 
 namespace app
 {
     ecs::SystemDeclaration HealthSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<const HealthComponent>()
                .WithComponent<const ecs::components::TransformComponent>();
     }
@@ -23,7 +25,13 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
+            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>()))
+            {
+                return;
+            }
+
             const auto& entities = updateData.GetEntities();
+            auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
             const auto* healthComps = updateData.GetComponentArray<const HealthComponent>();
 
             const auto* transforms = updateData.GetComponentArray<const ecs::components::TransformComponent>();
@@ -37,7 +45,7 @@ namespace app
                 {
                     auto* world = Application::Get()->GetWorld();
                     const math::Vec3 position(transforms[i].worldTransform[3]);
-                    particles::util::SpawnParticleSystem(world->GetDefaultScene(), "/assets/particles/tank_explosion.sass", position);
+                    se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/tank_explosion.sass", position);
                     world->DestroyEntity(entity);
                 }
             }

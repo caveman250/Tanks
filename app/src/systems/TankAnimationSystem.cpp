@@ -1,4 +1,6 @@
 #include "TankAnimationSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "EnemyMovementSystem.h"
 #include "EnemyTurretSystem.h"
@@ -53,7 +55,9 @@ namespace app
 
     static void UpdateTurretAnimation(ecs::components::AnimatorComponent& turret,
                                       ecs::components::AnimatorComponent& body,
-                                      bool& hasFired)
+                                      const uint32_t fireCount,
+                                      uint32_t& animatedFireCount,
+                                      const bool damaged)
     {
         if (turret.layers.size() <= BaseLayer)
         {
@@ -61,9 +65,14 @@ namespace app
         }
         turret.layers[BaseLayer] = body.layers[BaseLayer];
 
-        if (hasFired)
+        if (damaged)
         {
-            hasFired = false;
+            animation::util::Play(turret, util::DamageLayer, util::DamageClip, false, animation::AnimationBlendMode::Additive);
+        }
+
+        if (animatedFireCount != fireCount)
+        {
+            animatedFireCount = fireCount;
             animation::util::Play(body, ShootLayer, ShootClip, false, animation::AnimationBlendMode::Additive);
             animation::util::Play(turret, ShootLayer, ShootClip, false, animation::AnimationBlendMode::Additive);
         }
@@ -72,8 +81,9 @@ namespace app
     ecs::SystemDeclaration TankAnimationSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<ecs::components::AnimatorComponent>()
-               .WithComponent<const HealthComponent>()
+               .WithComponent<HealthComponent>()
                .WithVariantComponent<PlayerComponent, EnemyComponent>(ecs::ComponentMutability::Immutable)
                .WithHeirachyQuery<PlayerTurretComponent>()
                .WithHeirachyQuery<EnemyTurretComponent>()
@@ -89,6 +99,8 @@ namespace app
         {
             const auto& entities = updateData.GetEntities();
             auto* animators = updateData.GetComponentArray<ecs::components::AnimatorComponent>();
+            auto* healthComps = updateData.GetComponentArray<HealthComponent>();
+            const auto* session = updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>();
 
             const auto turretQuery = ecs::HeirachyQueryDeclaration()
                 .WithComponent<ecs::components::AnimatorComponent>()
@@ -102,12 +114,21 @@ namespace app
                     const auto driveSpeed = GetDriveSpeed(drivers[i]);
                     UpdateBodyAnimation(body, driveSpeed);
 
-                    RunChildQuery(entities[i], turretQuery, [&body](const ecs::SystemUpdateData& childData)
+                    // The authority plays the damage clip where the damage is dealt.
+                    auto& health = healthComps[i];
+                    const bool damaged = !se::net::util::NetworkUtil::HasAuthority(session) && health.health < health.animatedHealth;
+                    health.animatedHealth = health.health;
+                    if (damaged)
+                    {
+                        animation::util::Play(body, util::DamageLayer, util::DamageClip, false, animation::AnimationBlendMode::Additive);
+                    }
+
+                    RunChildQuery(entities[i], turretQuery, [&body, damaged](const ecs::SystemUpdateData& childData)
                     {
                         auto* turret = childData.GetComponentArray<ecs::components::AnimatorComponent>();
-                        std::visit([turret, &body](auto* gun)
+                        std::visit([turret, &body, damaged](auto* gun)
                         {
-                            UpdateTurretAnimation(*turret, body, gun->hasFired);
+                            UpdateTurretAnimation(*turret, body, gun->fireCount, gun->animatedFireCount, damaged);
                         }, childData.GetVariantComponentArray<PlayerTurretComponent, EnemyTurretComponent>());
                         return false;
                     });

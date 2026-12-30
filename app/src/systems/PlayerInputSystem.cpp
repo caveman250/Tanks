@@ -1,4 +1,6 @@
 #include "PlayerInputSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 #include "components/PlayerComponent.h"
 #include "engine/ecs/components/TransformComponent.h"
 #include "engine/input/InputComponent.h"
@@ -9,6 +11,7 @@ namespace app
     ecs::SystemDeclaration PlayerInputSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
             .WithComponent<PlayerComponent>()
             .WithSingletonComponent<input::InputComponent>();
     }
@@ -20,11 +23,16 @@ namespace app
             const auto& entities = updateData.GetEntities();
             auto* players = updateData.GetComponentArray<PlayerComponent>();
             auto* input = updateData.GetSingletonComponent<input::InputComponent>();
+            const auto* session = updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 const auto& entity = entities[i];
                 auto& player = players[i];
+                if (!se::net::util::NetworkUtil::IsLocallyOwned(session, entity))
+                {
+                    continue;
+                }
 
                 input::InputUtil::ProcessKeyEvents(entity, input, [&player](const input::KeyEvent& ev)
                 {

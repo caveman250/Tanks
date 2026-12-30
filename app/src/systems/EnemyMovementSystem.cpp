@@ -1,4 +1,6 @@
 #include "EnemyMovementSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "EnemyWorldStateSystem.h"
 #include "engine/ecs/components/TransformComponent.h"
@@ -14,6 +16,7 @@ namespace app
     ecs::SystemDeclaration EnemyMovementSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<EnemyComponent>()
                .WithComponent<ecs::components::TransformComponent>()
                .WithComponent<const geo::components::OBBColliderComponent>()
@@ -27,6 +30,11 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
+            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
+            {
+                return;
+            }
+
             const auto& entities = updateData.GetEntities();
             auto* enemies = updateData.GetComponentArray<EnemyComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
@@ -47,12 +55,17 @@ namespace app
                 auto& transform = transforms[i];
                 enemy.isMoving = false;
                 const auto collider = collision->colliders.find(entities[i]);
-                if (collider == collision->colliders.end()) continue;
+                if (collider == collision->colliders.end() || worldState->players.empty()) continue;
 
                 auto& memory = worldState->enemyMemory[entity];
 
                 const math::Vec3 enemyPos(collider->second.worldTransform[3]);
-                math::Vec3 playerPos =  worldState->playerPos;
+                const auto target = std::ranges::min_element(worldState->players, {}, [&enemyPos](const PlayerTarget& player)
+                {
+                    return math::MagnitudeSquared(player.pos - enemyPos);
+                });
+                const math::Vec3 playerPos = target->pos;
+                memory.targetPos = playerPos;
 
                 memory.hasLOS = false;
 
@@ -69,7 +82,7 @@ namespace app
                 const auto currentHeading = math::DirToYawDegrees(transform.worldTransform[2]);
                 if (std::abs(math::SignedDeltaDegrees(targetHeading, currentHeading)) < 90.f)
                 {
-                    memory.hasLOS = geo::util::HasLineOfSight(enemyPos, worldState->playerOBB, collision, { playerChannel, enemyChannel });
+                    memory.hasLOS = geo::util::HasLineOfSight(enemyPos, target->obb, collision, { playerChannel, enemyChannel });
                 }
 
                 if (!memory.hasLOS)

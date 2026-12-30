@@ -1,4 +1,6 @@
 #include "EnemyWorldStateSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 
 #include "PlayerMovementSystem.h"
 #include "components/PlayerTurretComponent.h"
@@ -23,6 +25,7 @@ namespace app
     ecs::SystemDeclaration EnemyWorldStateSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
                .WithComponent<const PlayerComponent>()
                .WithComponent<const geo::components::OBBColliderComponent>()
                .WithSingletonComponent<EnemyWorldStateComponent>()
@@ -32,7 +35,14 @@ namespace app
 
     void EnemyWorldStateSystem::OnUpdate(const ecs::QueryResults& results)
     {
+        if (!se::net::util::NetworkUtil::HasAuthority(results.updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
+        {
+            return;
+        }
+
         auto* worldState = results.updateData.GetSingletonComponent<EnemyWorldStateComponent>();
+
+        worldState->players.clear();
 
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
@@ -45,12 +55,7 @@ namespace app
                 const auto record = collision->colliders.find(entities[i]);
                 if (record == collision->colliders.end()) continue;
 
-                if (worldState->playerId == ecs::InvalidEntity)
-                {
-                    worldState->playerId = entities[i];
-                }
-                worldState->playerPos = math::Vec3(record->second.worldTransform[3]);
-                worldState->playerOBB = record->second.obb;
+                worldState->players.push_back({ math::Vec3(record->second.worldTransform[3]), record->second.obb });
             }
         });
 

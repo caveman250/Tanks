@@ -1,6 +1,7 @@
 #pragma once
 
 #include "engine/Application.h"
+#include "engine/net/NetworkTypes.h"
 
 namespace se::render
 {
@@ -21,5 +22,10 @@ namespace app
         void Init() override;
 
         void CreateInitialSingletonComponents() override;
+        void Shutdown() override;
+
+    private:
+        void StartNetworking();
+        void SpawnPlayer(se::net::PeerId peer);
     };
 }

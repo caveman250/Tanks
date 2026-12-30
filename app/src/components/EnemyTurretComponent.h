@@ -7,7 +7,10 @@ namespace app
     {
         SPARK_COMPONENT()
 
-        bool hasFired = false;
+        SPARK_MEMBER(Replicated)
+        uint32_t fireCount = 0;
+
+        uint32_t animatedFireCount = 0;
 
         float fireTimer = 0.f;
         float worldY = 0.f;

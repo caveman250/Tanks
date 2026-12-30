@@ -11,8 +11,10 @@ namespace app
         SPARK_MEMBER(Serialized)
         float moveSpeed = 5.f;
 
+        SPARK_MEMBER(Replicated)
+        bool isMoving = false;
+
         std::deque<se::math::Vec3> path;
         float repathThresholdSq = 4.f;
-        bool isMoving = false;
     };
 }

@@ -19,17 +19,22 @@ namespace app
     {
         math::Vec3 lastTargetPos = { 0.f, 0.f, 0.f };
         math::Vec3 lastPlayerPos = { 0.f, 0.f, 0.f };
+        math::Vec3 targetPos = { 0.f, 0.f, 0.f };
         bool hasLOS = false;
         math::Vec3 hurtFromDir = { };
+    };
+
+    struct PlayerTarget
+    {
+        math::Vec3 pos = {};
+        geo::OBB obb = {};
     };
 
     struct EnemyWorldStateComponent : se::ecs::Component
     {
         SPARK_SINGLETON_COMPONENT()
 
-        math::Vec3 playerPos = {};
-        geo::OBB playerOBB = {};
-        ecs::Id playerId = ecs::InvalidEntity;
+        std::vector<PlayerTarget> players = {};
         std::unordered_map<ecs::Id, EnemyMemory> enemyMemory = {};
         std::vector<Alert> alerts = {};
     };

@@ -8,7 +8,9 @@ namespace app
     {
         SPARK_COMPONENT()
 
-        SPARK_MEMBER(Serialized)
+        SPARK_MEMBER(Serialized, Replicated)
         float health = 100;
+
+        float animatedHealth = 100;
     };
 }

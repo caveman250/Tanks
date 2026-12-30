@@ -7,6 +7,13 @@ namespace app
     {
         SPARK_COMPONENT()
 
-        bool hasFired = false;
+        SPARK_MEMBER(Replicated, OwnerAuthority)
+        float aimYaw = 0.f;
+
+        SPARK_MEMBER(Replicated, OwnerAuthority)
+        uint32_t fireCount = 0;
+
+        uint32_t spawnedFireCount = 0;
+        uint32_t animatedFireCount = 0;
     };
 }

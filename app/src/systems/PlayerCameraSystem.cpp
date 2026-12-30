@@ -1,4 +1,6 @@
 #include "PlayerCameraSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 #include "components/PlayerComponent.h"
 #include "engine/camera/ActiveCameraComponent.h"
 #include "engine/ecs/components/TransformComponent.h"
@@ -11,6 +13,7 @@ namespace app
     ecs::SystemDeclaration PlayerCameraSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
             .WithComponent<const PlayerComponent>()
             .WithComponent<ecs::components::TransformComponent>()
             .WithSingletonComponent<camera::ActiveCameraComponent>();
@@ -24,10 +27,15 @@ namespace app
             const auto& entities = updateData.GetEntities();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
             auto* camera = updateData.GetSingletonComponent<camera::ActiveCameraComponent>();
+            const auto* session = updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>();
 
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 auto& transform = transforms[i];
+                if (!se::net::util::NetworkUtil::IsLocallyOwned(session, entities[i]))
+                {
+                    continue;
+                }
 
                 camera->pos.x = transform.pos.x + (CameraHeight - transform.pos.y) * std::tan(math::Radians(CameraTiltDegrees));
                 camera->pos.y = CameraHeight;

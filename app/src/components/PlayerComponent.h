@@ -10,9 +10,16 @@ namespace app
         SPARK_MEMBER(Serialized)
         float moveSpeed = 5.f;
 
+        SPARK_MEMBER(Replicated, OwnerAuthority)
         bool isMovingUp = false;
+
+        SPARK_MEMBER(Replicated, OwnerAuthority)
         bool isMovingDown = false;
+
+        SPARK_MEMBER(Replicated, OwnerAuthority)
         bool isMovingLeft = false;
+
+        SPARK_MEMBER(Replicated, OwnerAuthority)
         bool isMovingRight = false;
     };
 }

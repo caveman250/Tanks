@@ -1,4 +1,6 @@
 #include "PlayerMovementSystem.h"
+#include "engine/net/singleton_components/NetworkSessionComponent.h"
+#include "engine/net/util/NetworkUtil.h"
 #include "components/PlayerComponent.h"
 #include "engine/ecs/components/TransformComponent.h"
 
@@ -7,6 +9,7 @@ namespace app
     ecs::SystemDeclaration PlayerMovementSystem::GetSystemDeclaration()
     {
         return ecs::SystemDeclaration()
+               .WithSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()
             .WithComponent<const PlayerComponent>()
             .WithComponent<ecs::components::TransformComponent>();
     }
@@ -15,6 +18,11 @@ namespace app
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
+            if (!se::net::util::NetworkUtil::HasAuthority(updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
+            {
+                return;
+            }
+
             float dt = Application::Get()->GetDeltaTime();
             const auto& entities = updateData.GetEntities();
             const auto* players = updateData.GetComponentArray<const PlayerComponent>();

@@ -22,10 +22,8 @@ namespace app
         void Init() override;
 
         void CreateInitialSingletonComponents() override;
-        void Shutdown() override;
 
-    private:
-        void StartNetworking();
-        void SpawnPlayer(se::net::PeerId peer);
+    protected:
+        void OnPeerConnected(se::net::PeerId peer) override;
     };
 }

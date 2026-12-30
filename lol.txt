@@ -1,0 +1,773 @@
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\maya.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ntdll.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\kernel32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\KernelBase.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\shlwapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ucrtbase.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ws2_32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\rpcrt4.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\user32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\win32u.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\gdi32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\gdi32full.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcp_win.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\shell32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSMayaBridge.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\HWRenderMaya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\SharedUI.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Subdiv.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\SubdivEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Shared.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ole32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\combase.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\advapi32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcrt.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\sechost.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wintrust.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\crypt32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Poly.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\PolyEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\RenderModel.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DataModel.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\3dGraphics.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AnimEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ExtensionLayer.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DependEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Image.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\rpcrt4_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\CommandEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Foundation.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Widgets.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Gui.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AppVersion.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Core.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\oleaut32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\gdi32full_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcp140.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\vcomp140.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\version.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\vcruntime140_1.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\vcruntime140.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\shell32_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSRender.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ImageUI.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\KinSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Manips.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Modifiers.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSATILIntegration.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSGraphics.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\RenderSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\UrchinSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\opengl32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSDevices.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DynSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DeformSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ModelSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AnimSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Nurbs.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ufe_7.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DependCommand.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenCLUtilities.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSObjects.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\HWGL.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\HWFoundation.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenImageIOMaya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenImageIO_UtilMaya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\adskIMF.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6OpenGL.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\NurbsEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\EvaluationManager.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Profiler.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Base.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\awnSolver.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\tbb12.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\tbbmalloc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\glu32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\HWRender.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AG.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ADSKAssetBrowserLib.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\opentimelineio.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6WebEngineWidgets.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\PolySlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6UiTools.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6SvgWidgets.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\python313.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6WebEngineCore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\comdlg32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\SHCore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\setupapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\imm32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6WebChannel.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\SubdivGeom.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenAL32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\fbxassets.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winmm.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\GeometryEngine.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\awCache.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\avcodec-61.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\avformat-61.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\avutil-59.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\swscale-8.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Network.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\MetaData.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mpr.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\combase_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\ole32_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\advapi32_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\crypt32_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\osdGPU.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\osdCPU.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\glew32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\MN2.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\MN2Operations.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Geom.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\clew.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\mimalloc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Ptex.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenColorIOMaya_2_5.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\HWDirectX.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Gestura.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Quick.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\awGR.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AutoCam.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\awMarkingMenus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\cer.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\synHub.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Svg.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\swresample-5.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenEXR-3_4-maya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvfw32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\avifil32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\zlib1.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\libxml2.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AdClmHub_3.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AdskLicensingSDK_10.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dwmapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\uxtheme.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcp140_1.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\d3d11.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dxgi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\D3D12.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DWrite.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcp140_2.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\userenv.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\authz.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\netapi32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\oleaut32_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\pcre.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\NurbsSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\weightXML.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Tesselation.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\GeometryDefn.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenEXRCore-3_4-maya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Iex-3_4-maya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcp140_atomic_wait.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Imath-3_2-maya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wsock32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6QuickWidgets.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6PrintSupport.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\mmsdk.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\imagehlp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\GeometryAlg.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ReForm17.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6OpenGLWidgets.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\bcrypt.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.9711_none_3e07b8b0e334e825\comctl32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dbghelp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winspool.drv'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\cfgmgr32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\IPHLPAPI.DLL'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wtsapi32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\powrprof.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ncrypt.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winhttp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\secur32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\pdh.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\propsys.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\urlmon.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\d3d9.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\bthprops.cpl'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\hid.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winusb.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Positioning.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Qml.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dhcpcsvc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\awBoost_filesystem-vc143-mt-x64-1_88.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\iff.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\libssl-3-x64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\libcrypto-3-x64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dnsapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\mpr_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\d3dcompiler_47.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Imath-3_2.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\MeshValidator.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\WrapperWacom.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6QmlMeta.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6QmlModels.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mswsock.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\IlmThread-3_4-maya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msacm32.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\uxtheme_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\DWrite_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\authz_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Translators.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\openjph.0.24.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\tsplines14.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\bcrypt_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\winspool_hotpatch.drv'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\sspicli.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\ncrypt_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\winhttp_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\pdh_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\propsys_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\iertutil.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\windows.storage.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\winusb_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\dhcpcsvc_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dsparse.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\dnsapi_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6QmlWorkerScript.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\cryptbase.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DXCore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\srvcli.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\netutils.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\iertutil_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\Windows.Storage_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\BluetoothApis.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\devobj.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 61564 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\umpdc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\bcryptprimitives.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\bcryptprimitives_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msasn1.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\nsi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ntasn1.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\shfolder.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msctf.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\msctf_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\profapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\p9np.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\drprov.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ntlanman.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\davclnt.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\cryptsp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\rsaenh.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\rsaenh_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\gpapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\cryptnet.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winnsi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Common Files\Autodesk\AdpDesktopSDK\bin\AdpSDKCore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ntmarta.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Common Files\Autodesk\AdpDesktopSDK\bin\AdpIPC.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\kernel.appcore.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 1908 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\NapiNSP.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winrnr.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\nlansp_c.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wshbth.dll'. Symbol loading disabled by Include/Exclude setting.
+onecore\net\netprofiles\service\src\nsp\dll\namespaceserviceprovider.cpp(607)\nlansp_c.dll!00007FFED35DF18C: (caller: 00007FFF16E2E6D7) LogHr(1) tid(c9a8) 8007277C No such service is known. The service cannot be found in the specified name space.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\clbcatq.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\wbemprox.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbemcomn.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wbemcomn_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\wbemsvc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\fastprox.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\fastprox_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\amsi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ScriptControl64_21510.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbem\wbemsvc.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\fastprox_hotpatch.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbem\fastprox.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wbemcomn_hotpatch.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbemcomn.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbem\wbemprox.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\wbemprox.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbemcomn.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wbemcomn_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\wbemsvc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\fastprox.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\fastprox_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbem\wbemsvc.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\fastprox_hotpatch.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbem\fastprox.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wbemcomn_hotpatch.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbemcomn.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\wbem\wbemprox.dll'
+The thread 65704 has exited with code 0 (0x0).
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFF020.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\Windows.StateRepositoryCore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvoglv64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wldp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wldp_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\drvstore.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 56912 has exited with code 0 (0x0).
+The thread 2456 has exited with code 0 (0x0).
+The thread 62568 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvgpucomp64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\nvspcap64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\psapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\psapi.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winsta.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\winsta_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\platforms\qwindows.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\UIAutomationCore.dll'. Symbol loading disabled by Include/Exclude setting.
+qt.qpa.window: SetProcessDpiAwarenessContext() failed: The operation completed successfully.
+Qt's default DPI awareness context is DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2. If you know what you are doing, you can overwrite this default using qt.conf (https://doc.qt.io/qt-6/highdpi.html#configuring-windows).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ResourcePolicyClient.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\ResourcePolicyClient.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\directxdatabasehelper.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 12648 has exited with code 0 (0x0).
+The thread 62764 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\nvapi64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvapi64_impl.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dcomp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\Microsoft.Internal.WarpPal.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 21632 has exited with code 0 (0x0).
+The thread 52788 has exited with code 0 (0x0).
+The thread 31532 has exited with code 0 (0x0).
+The thread 68228 has exited with code 0 (0x0).
+The thread 14792 has exited with code 0 (0x0).
+The thread 64704 has exited with code 0 (0x0).
+The thread 68024 has exited with code 0 (0x0).
+The thread 57580 has exited with code 0 (0x0).
+The thread 35308 has exited with code 0 (0x0).
+The thread 48852 has exited with code 0 (0x0).
+The thread 1848 has exited with code 0 (0x0).
+The thread 63288 has exited with code 0 (0x0).
+The thread 68568 has exited with code 0 (0x0).
+The thread 59212 has exited with code 0 (0x0).
+The thread 9944 has exited with code 0 (0x0).
+The thread 67936 has exited with code 0 (0x0).
+The thread 'NVFBCAsyncThread' (54528) has exited with code 0 (0x0).
+The thread 61636 has exited with code 0 (0x0).
+The thread 68012 has exited with code 0 (0x0).
+The thread 54144 has exited with code 0 (0x0).
+The thread 64072 has exited with code 0 (0x0).
+The thread 24628 has exited with code 0 (0x0).
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\styles\qmodernwindowsstyle.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\styles\AdskStyle.dll'. Symbol loading disabled by Include/Exclude setting.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: Poco::NotFoundException at memory location 0x00000025FB9FE9A0.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DeviceSettingsProvider.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\msi_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\msi_hotpatch.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\msi.dll'
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\DeviceSettingsProvider.dll'
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: Poco::FileNotFoundException at memory location 0x00000025FB9FDE70.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: Poco::FileNotFoundException at memory location 0x00000025FB9FE830.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\IconCodecService.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\WindowsCodecs.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\WindowsCodecs_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qgif.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qicns.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qico.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qjpeg.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qpdf.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Pdf.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qsvg.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qtga.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qtiff.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qwbmp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\imageformats\qwebp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvd3dumx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ResourcePolicyClient.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 32896 has exited with code 0 (0x0).
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\ResourcePolicyClient.dll'
+onecore\windows\directx\database\helperlibrary\lib\directxdatabasehelper.cpp(969)\directxdatabasehelper.dll!00007FFF08E2288F: (caller: 00007FFF08E2200D) ReturnNt(1) tid(10290) C00000BB The request is not supported.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvd3dumx.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvd3dumx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvd3dumx.dll'
+The thread 30348 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DataExchange.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\twinapi.appcore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\TextInputFramework.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\CoreMessaging.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\CoreUIComponents.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\WinTypes.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\virtdisk.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\ntshrui.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\cscapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\Windows.System.Launcher.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\Windows.System.Launcher.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\apphelp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\networkexplorer.dll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(1) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(2) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(3) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\Windows.System.Launcher.dll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(4) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(5) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(6) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(7) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(8) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(9) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(10) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(11) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(12) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(13) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(14) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(15) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(16) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(17) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(18) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(19) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\python3.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\python3.dll'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\python3.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_wmi.pyd'. Symbol loading disabled by Include/Exclude setting.
+The thread 55948 has exited with code 0 (0x0).
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: nlohmann::json_abi_v3_12_0::detail::parse_error at memory location 0x0000002586FFEF50.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenMaya.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AdskIdentitySDK.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\api\_OpenMaya_py2.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\_OpenMaya.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\_OpenMayaRender.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenMayaRender.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DynUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_bz2.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_lzma.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_queue.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_hashlib.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_socket.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\select.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_ssl.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\api\_OpenMayaRender_py2.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\_OpenMayaMPx.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenMayaAnim.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenMayaFX.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OpenMayaUI.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ModelUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AnimUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\_OpenMayaUI.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\_OpenMayaAnim.pyd'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(20) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\api\_OpenMayaUI_py2.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\shiboken6\Shiboken.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\shiboken6\shiboken6.abi3.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\PySide6\QtWidgets.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\PySide6\pyside6.abi3.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\PySide6\QtGui.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\PySide6\QtCore.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_uuid.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\RenderUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ExplorerSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\UIComponents.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ToolClipsSDbin.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\WrapperWMPOINTER.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\NurbsUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\PolyUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\DeformUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\KinUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ProjectSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\SubdivUI.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\UrchinUISlice.dll'. Symbol loading disabled by Include/Exclude setting.
+Warning: Setting a new default format with a different version or profile after the global shared context is created may cause issues with context sharing.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\cg.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\cgGL.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSIOIntegration.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSDeviceOGL4.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\wbemprox.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbemcomn.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wbemcomn_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\wbemsvc.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wbem\fastprox.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\fastprox_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\OGSLangHandlerWin.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\usp10.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mlang.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\OpenCL.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvopencl64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvdxgdmal64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvobjectloader64.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\JasperSlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plugins\accessible\MayaAccessibility.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\GPUBuiltInDeformer.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\deformerEvaluator.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\cacheEvaluator.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\psapi.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\AnimCTESlice.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dsound.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\RESAMPLEDMO.DLL'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\winmmbase.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msdmo.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\motionMaker.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\onnxruntime.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\PySide6\QtSvg.pyd'. Symbol loading disabled by Include/Exclude setting.
+The thread 56352 has exited with code 0 (0x0).
+The thread 30512 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\TextShaping.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\TextShaping_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Users\jawood\AppData\Roaming\Python\Python313\site-packages\charset_normalizer\md.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Users\jawood\AppData\Roaming\Python\Python313\site-packages\charset_normalizer\md__mypyc.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\unicodedata.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_asyncio.pyd'. Symbol loading disabled by Include/Exclude setting.
+The thread 33580 has exited with code 0 (0x0).
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\DLLs\_overlapped.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\multidict\_multidict.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\yarl\_quoting_c.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\propcache\_helpers_c.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\aiohttp\_http_writer.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\aiohttp\_http_parser.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\aiohttp\_websocket\mask.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\aiohttp\_websocket\reader_c.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\ApplicationPlugins\MayaFlow\Contents\python-external-313\frozenlist\_frozenlist.cp313-win_amd64.pyd'. Module was built without symbols.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\opentimelineio\_opentime.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\opentime.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\opentimelineio\_otio.pyd'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 46772 has exited with code 0 (0x0).
+The thread 62752 has exited with code 0 (0x0).
+The thread 65208 has exited with code 0 (0x0).
+The thread 60488 has exited with code 0 (0x0).
+The thread 43236 has exited with code 0 (0x0).
+The thread 55372 has exited with code 0 (0x0).
+The thread 32452 has exited with code 0 (0x0).
+The thread 28060 has exited with code 0 (0x0).
+The thread 53092 has exited with code 0 (0x0).
+The thread 59436 has exited with code 0 (0x0).
+The thread 26612 has exited with code 0 (0x0).
+The thread 14012 has exited with code 0 (0x0).
+The thread 32420 has exited with code 0 (0x0).
+The thread 62136 has exited with code 0 (0x0).
+The thread 65716 has exited with code 0 (0x0).
+The thread 61676 has exited with code 0 (0x0).
+The thread 61712 has exited with code 0 (0x0).
+The thread 65968 has exited with code 0 (0x0).
+The thread 26992 has exited with code 0 (0x0).
+The thread 50116 has exited with code 0 (0x0).
+The thread 63880 has exited with code 0 (0x0).
+The thread 44552 has exited with code 0 (0x0).
+The thread 13740 has exited with code 0 (0x0).
+The thread 67268 has exited with code 0 (0x0).
+The thread 61704 has exited with code 0 (0x0).
+The thread 8624 has exited with code 0 (0x0).
+The thread 60828 has exited with code 0 (0x0).
+The thread 55216 has exited with code 0 (0x0).
+The thread 62240 has exited with code 0 (0x0).
+The thread 44796 has exited with code 0 (0x0).
+The thread 33324 has exited with code 0 (0x0).
+The thread 44536 has exited with code 0 (0x0).
+The thread 68420 has exited with code 0 (0x0).
+The thread 56460 has exited with code 0 (0x0).
+The thread 4304 has exited with code 0 (0x0).
+The thread 66492 has exited with code 0 (0x0).
+The thread 48620 has exited with code 0 (0x0).
+The thread 63476 has exited with code 0 (0x0).
+The thread 17348 has exited with code 0 (0x0).
+The thread 39916 has exited with code 0 (0x0).
+The thread 66520 has exited with code 0 (0x0).
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'
+'maya.exe' (Win32): Unloaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mf.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mfplat.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\RTWorkQ.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\dhcpcsvc6.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\Windows.UI.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mscms.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\mscms_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\MMDevAPI.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\MMDevAPI_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvldumdx.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\Display.NvContainer\NvMessageBus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\NvMemMapStoragex.dll'. Symbol loading disabled by Include/Exclude setting.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: CacheOverflowException at memory location 0x00000025FB9FDC80.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_cc526ccc3287f5cd\nvwgf2umx.dll'. Symbol loading disabled by Include/Exclude setting.
+The thread 24268 has exited with code 0 (0x0).
+The thread 56628 has exited with code 0 (0x0).
+onecoreuap\windows\frameworkudk\warppal.cpp(783)\Microsoft.Internal.WarpPal.dll!00007FFF0B37EFBC: (caller: 00007FFF0C0D8E2A) ReturnHr(1) tid(e388) 80004002 No such interface supported
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: CacheOverflowException at memory location 0x00000025FB9FDC80.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: CacheOverflowException at memory location 0x00000025FB9FDC80.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: CacheOverflowException at memory location 0x00000025FB9FDC80.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\Windows.Media.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\Windows.Media_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\rasadhlp.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\bin\QtWebEngineProcess.exe'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\ufe\PyUfe.cp313-win_amd64.pyd'. Symbol loading disabled by Include/Exclude setting.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: pybind11::stop_iteration at memory location 0x00000025FB9F93B8.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: pybind11::stop_iteration at memory location 0x00000025FB9F6E20.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: pybind11::stop_iteration at memory location 0x00000025FB9F93B8.
+Exception thrown at 0x00007FFF1633408A in maya.exe: Microsoft C++ exception: pybind11::stop_iteration at memory location 0x00000025FB9F6E20.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\modelingToolkit.mll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(21) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(22) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(23) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(24) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(25) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(26) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(27) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(28) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(29) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(30) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\camd\plug-ins\invertShape.mll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(31) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\mayaHIK.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\Qt6Xml.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\retargeterNodes.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\curveWarp.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\hairPhysicalShader.mll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(32) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\plug-ins\ATFPlugin.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATFPluginCore.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\atf_dwg_toolkit.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\atf_processor.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\atf_api.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\atf_processor_extension_data.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\atf_pmi3da_extension_data.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMBASE232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\xerces-ad-c_3.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCSTR232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMKERN232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMIMPORT232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMBOOL232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMDEFM232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMDATAX232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMINTR232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMHEAL232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMTOPT232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMSASM232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\wininet.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\atf_asm_interface.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\acdb26.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\acpal.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\AcGeomentObj.dbx'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\mfc140u.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMLAW232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMLAW232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCT232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMLAW232.dll'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMBLND232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMLOPT232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMRBI232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMGA232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMEULR232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMNPCH232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMOPER232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMRBASE232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMFCT232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMSKIN232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMAHL232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMAHL232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMAHL232.dll'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMREM232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMOFST232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMREM232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMREM232.dll'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMSHL232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMFREC232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMUFLD232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMSWP232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMSBOOL232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMLOP232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\wininet_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\AcDs.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\acge26.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft.windows.gdiplus_6595b64144ccf1df_1.1.26100.9711_none_6ef2ab963dc761f3\GdiPlus.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Windows\System32\msvcp140_codecvt_ids.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCOVR232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCOVR232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCOVR232.dll'
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCOVR232.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Unloaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\ATF\bin\ATF\ASMCOVR232.dll'
+'maya.exe' (Win32): Loaded 'C:\Windows\WinSxS\amd64_microsoft-windows-hotpatches_31bf3856ad364e35_10.0.26100.10191_none_8de66c84df106923\1\gdiplus_hotpatch.dll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(33) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(34) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(35) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(36) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(37) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(38) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(39) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(40) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\fbx\plug-ins\fbxmaya.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\libfbxsdk-adsk.dll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(41) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\ikSpringSolver.mll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(42) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(43) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(44) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(45) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(46) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(47) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(48) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(49) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(50) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(51) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(52) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(53) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\plug-ins\sweep\plug-ins\sweep.mll'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(54) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\lookdevKit.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\plug-ins\Type.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\freetype-6.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\bin\ftgl.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Maya2027\Python\Lib\site-packages\maya\api\_OpenMayaAnim_py2.pyd'. Symbol loading disabled by Include/Exclude setting.
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(55) tid(10290) 80004005 Unspecified error
+shell\shlwapi\propbagadv.cpp(266)\SHLWAPI.dll!00007FFF16FABB0D: (caller: 00007FFF16F908C4) LogHr(56) tid(10290) 80004005 Unspecified error
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\plug-ins\bifrostGraph.mll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\BifrostGraphUtils_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\BifrostMayaHostData_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\InputByPath_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\BIFData_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\BifrostObject_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\BifrostGeometry_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): Loaded 'C:\Program Files\Autodesk\Bifrost\Maya2027\3.1.0.8\bifrost\bin\BifrostGraphCreator_3_1_0.dll'. Symbol loading disabled by Include/Exclude setting.
+'maya.exe' (Win32): 

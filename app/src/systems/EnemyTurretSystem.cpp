@@ -123,34 +123,34 @@ namespace app
                         turret.fireTimer += Application::Get()->GetDeltaTime();
                         if (turret.fireTimer >= turret.fireInterval)
                         {
-                            turret.fireTimer = 0.f;
-                            ++turret.fireCount;
-
-                            const math::Vec3 forward = aim.worldForward;
-                            const math::Vec3 bulletPos = worldPos + forward * 1.5f;
-                            auto* world = Application::Get()->GetWorld();
-                            auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(),
-                                asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/enemy_bullet.sass"),
-                                &bulletPos, nullptr, nullptr, false);
-                            std::function func = [session, forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
-                            {
-                                bullet->velocity = forward * 10.f;
-                                obb->onCollisionEnter.Subscribe([session](ecs::Id bullet, ecs::Id other)
-                                {
-                                    auto* world = Application::Get()->GetWorld();
-                                    const auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
-                                    se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/bullet_impact.sass", transform->pos);
-                                    world->DestroyEntity(bullet);
-                                    if (world->HasComponent<HealthComponent>(other))
-                                    {
-                                        auto* health = world->GetComponent<HealthComponent>(other);
-                                        health->health -= 20;
-                                        util::PlayDamageAnim(other);
-                                    }
-                                });
-                            };
-                            newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
-                            se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
+                            // turret.fireTimer = 0.f;
+                            // ++turret.fireCount;
+                            //
+                            // const math::Vec3 forward = aim.worldForward;
+                            // const math::Vec3 bulletPos = worldPos + forward * 1.5f;
+                            // auto* world = Application::Get()->GetWorld();
+                            // auto newPrefab = world->InstantiatePrefab(world->GetDefaultScene(),
+                            //     asset::AssetManager::Get()->GetAsset<ecs::Prefab>("/assets/prefabs/enemy_bullet.sass"),
+                            //     &bulletPos, nullptr, nullptr, false);
+                            // std::function func = [session, forward](const ecs::Id&, BulletComponent* bullet, geo::components::OBBColliderComponent* obb)
+                            // {
+                            //     bullet->velocity = forward * 10.f;
+                            //     obb->onCollisionEnter.Subscribe([session](ecs::Id bullet, ecs::Id other)
+                            //     {
+                            //         auto* world = Application::Get()->GetWorld();
+                            //         const auto* transform = world->GetComponent<ecs::components::TransformComponent>(bullet);
+                            //         se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/bullet_impact.sass", transform->pos);
+                            //         world->DestroyEntity(bullet);
+                            //         if (world->HasComponent<HealthComponent>(other))
+                            //         {
+                            //             auto* health = world->GetComponent<HealthComponent>(other);
+                            //             health->health -= 20;
+                            //             util::PlayDamageAnim(other);
+                            //         }
+                            //     });
+                            // };
+                            // newPrefab.ForEachEntity<BulletComponent, geo::components::OBBColliderComponent>(func);
+                            // se::net::util::NetworkUtil::SpawnParticleSystem(session, *world, "/assets/particles/muzzle_smoke.sass", bulletPos, forward);
                         }
                     }
                 }

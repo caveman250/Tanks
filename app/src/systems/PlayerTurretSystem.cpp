@@ -149,16 +149,25 @@ namespace app
 
         transform.rot.y = aim->yawDegrees;
         turret.aimYaw = aim->yawDegrees;
-        input::InputUtil::ProcessMouseEvents(entity, input, [&turret](const input::MouseEvent& mouseEvent)
-        {
-            if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)
-            {
-                return false;
-            }
 
-            ++turret.fireCount;
-            return true;
-        });
+        if (turret.fireCooldown <= 0.f)
+        {
+            input::InputUtil::ProcessMouseEvents(entity, input, [&turret](const input::MouseEvent& mouseEvent)
+            {
+                if (mouseEvent.button != input::MouseButton::Left || mouseEvent.state != input::KeyState::Down)
+                {
+                    return false;
+                }
+
+                ++turret.fireCount;
+                turret.fireCooldown = turret.fireRate;
+                return true;
+            });
+        }
+        else
+        {
+            turret.fireCooldown -= Application::Get()->GetDeltaTime();
+        }
     }
 
     void PlayerTurretSystem::OnUpdate(const ecs::QueryResults& results)

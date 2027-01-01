@@ -34,7 +34,7 @@ namespace app
                 break;
             }
         }
-        position.z += 3.f;
+        position.z += 3.f * static_cast<float>(peer);
 
         const auto prefab = se::asset::AssetManager::Get()->GetAsset<se::ecs::Prefab>(PlayerPrefab);
         const auto entity = m_World.InstantiatePrefab(m_World.GetDefaultScene(), prefab, &position).GetEntity();

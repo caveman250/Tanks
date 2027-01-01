@@ -1,0 +1,735 @@
+{
+    "structs": [
+        {
+            "SceneSaveData": {
+                "m_EditorCameraPos": "Object",
+                "m_EditorCameraRot": "Object",
+                "m_Entities": "Array",
+                "m_Outline": "Array",
+                "m_Prefabs": "Array",
+                "m_SourcePath": "String"
+            }
+        },
+        {
+            "SceneEntityData": {
+                "children": "Array",
+                "components": "PolymorphicArray",
+                "entity": "Uint64",
+                "flags": "Int32",
+                "name": "String"
+            }
+        },
+        {
+            "uint64_t": {
+                "val": "Uint64"
+            }
+        },
+        {
+            "Internal_ArrayItem": {
+                "offset": "Uint32",
+                "valid": "bool"
+            }
+        },
+        {
+            "MouseInputComponent": {
+                "buttonMask": "Int32",
+                "receivesScrollEvents": "bool",
+                "stateMask": "Int32"
+            }
+        },
+        {
+            "WidgetComponent": {
+                "updateEnabled": "bool",
+                "visibility": "String"
+            }
+        },
+        {
+            "RectTransformComponent": {
+                "anchors": "Object",
+                "maxAspectRatio": "Float",
+                "maxHeight": "Float",
+                "maxWidth": "Float",
+                "maxX": "Float",
+                "maxY": "Float",
+                "minAspectRatio": "Float",
+                "minHeight": "Float",
+                "minWidth": "Float",
+                "minX": "Float",
+                "minY": "Float"
+            }
+        },
+        {
+            "Anchors": {
+                "bottom": "Float",
+                "left": "Float",
+                "right": "Float",
+                "top": "Float"
+            }
+        },
+        {
+            "ImageComponent": {
+                "texture": "Object"
+            }
+        },
+        {
+            "AssetReference<Texture>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "ButtonComponent": {
+                "hoveredImage": "Object",
+                "image": "Object",
+                "onDoubleClick": "Object",
+                "onPressed": "Object",
+                "pressedImage": "Object"
+            }
+        },
+        {
+            "Signal<se::input::MouseButton>": {
+                "m_RegisteredHandles": "Array"
+            }
+        },
+        {
+            "SignalHandle": {
+                "functionName": "String",
+                "systemName": "String"
+            }
+        },
+        {
+            "ParentComponent": null
+        },
+        {
+            "RootComponent": null
+        },
+        {
+            "TextComponent": {
+                "alignment": "String",
+                "font": "Object",
+                "fontSize": "Int32",
+                "text": "String",
+                "textColour": "Object",
+                "wrap": "String"
+            }
+        },
+        {
+            "AssetReference<Font>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "Vec3": {
+                "x": "Float",
+                "y": "Float",
+                "z": "Float"
+            }
+        },
+        {
+            "KeyInputComponent": null
+        },
+        {
+            "EditableTextComponent": {
+                "alignment": "String",
+                "font": "Object",
+                "fontSize": "Int32",
+                "text": "String",
+                "textColour": "Object",
+                "wrap": "String"
+            }
+        },
+        {
+            "ScenePrefabData": {
+                "anchors": "Object",
+                "hasRect": "bool",
+                "maxX": "Float",
+                "maxY": "Float",
+                "minX": "Float",
+                "minY": "Float",
+                "pos": "Object",
+                "prefab": "Object",
+                "rot": "Object",
+                "scale": "Object"
+            }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
+            }
+        }
+    ],
+    "root": {
+        "SceneSaveData": {
+            "m_Entities": {
+                "struct": "SceneEntityData",
+                "contents": [
+                    {
+                        "SceneEntityData": {
+                            "entity": 0,
+                            "name": "Host Button",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 1
+                                        }
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "MouseInputComponent": {
+                                        "buttonMask": -1,
+                                        "stateMask": 3,
+                                        "receivesScrollEvents": false
+                                    }
+                                },
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 0.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 333.3445129394531,
+                                        "minY": 180.5,
+                                        "maxX": 718.6881103515625,
+                                        "maxY": 312.5,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "ImageComponent": {
+                                        "texture": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": ""
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "ButtonComponent": {
+                                        "image": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button.sass"
+                                            }
+                                        },
+                                        "pressedImage": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button_pressed.sass"
+                                            }
+                                        },
+                                        "hoveredImage": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button_hovered.sass"
+                                            }
+                                        },
+                                        "onPressed": {
+                                            "Signal<se::input::MouseButton>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": [
+                                                        {
+                                                            "SignalHandle": {
+                                                                "systemName": "MainMenuSystem",
+                                                                "functionName": "OnHostPressed"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        },
+                                        "onDoubleClick": {
+                                            "Signal<se::input::MouseButton>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": null
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "ParentComponent": null
+                                },
+                                {
+                                    "RootComponent": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 1,
+                            "name": "Text",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "TextComponent": {
+                                        "font": {
+                                            "AssetReference<Font>": {
+                                                "m_AssetPath": "/engine_assets/fonts/CascadiaCode.sass"
+                                            }
+                                        },
+                                        "fontSize": 80,
+                                        "text": "Host",
+                                        "textColour": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "alignment": "Center",
+                                        "wrap": "Word"
+                                    }
+                                },
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 1.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 0.0,
+                                        "minY": 25.0,
+                                        "maxX": 0.0,
+                                        "maxY": 101.5,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 2,
+                            "name": "Text Entry",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "KeyInputComponent": null
+                                },
+                                {
+                                    "MouseInputComponent": {
+                                        "buttonMask": -1,
+                                        "stateMask": 3,
+                                        "receivesScrollEvents": false
+                                    }
+                                },
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 1.0,
+                                                "top": 0.0,
+                                                "bottom": 1.0
+                                            }
+                                        },
+                                        "minX": 15.49277400970459,
+                                        "minY": 8.5,
+                                        "maxX": 12.993939399719238,
+                                        "maxY": -10.5,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "EditableTextComponent": {
+                                        "font": {
+                                            "AssetReference<Font>": {
+                                                "m_AssetPath": "/engine_assets/fonts/CascadiaCode.sass"
+                                            }
+                                        },
+                                        "fontSize": 20,
+                                        "text": "https://katerandjason.com",
+                                        "textColour": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "alignment": "Left",
+                                        "wrap": "None"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 3,
+                            "name": "Text Entry Background",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 2
+                                        }
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 0.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 202.4055938720703,
+                                        "minY": 382.0,
+                                        "maxX": 860.1221313476563,
+                                        "maxY": 414.0,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "ImageComponent": {
+                                        "texture": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button.sass"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "ParentComponent": null
+                                },
+                                {
+                                    "RootComponent": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 4,
+                            "name": "Join Button",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 5
+                                        }
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "MouseInputComponent": {
+                                        "buttonMask": -1,
+                                        "stateMask": 3,
+                                        "receivesScrollEvents": false
+                                    }
+                                },
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 0.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 337.3426513671875,
+                                        "minY": 420.0,
+                                        "maxX": 722.6862182617188,
+                                        "maxY": 552.0,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "ImageComponent": {
+                                        "texture": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": ""
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "ButtonComponent": {
+                                        "image": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button.sass"
+                                            }
+                                        },
+                                        "pressedImage": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button_pressed.sass"
+                                            }
+                                        },
+                                        "hoveredImage": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/main_menu/menu_button_hovered.sass"
+                                            }
+                                        },
+                                        "onPressed": {
+                                            "Signal<se::input::MouseButton>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": [
+                                                        {
+                                                            "SignalHandle": {
+                                                                "systemName": "MainMenuSystem",
+                                                                "functionName": "OnJoinPressed"
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        },
+                                        "onDoubleClick": {
+                                            "Signal<se::input::MouseButton>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": null
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "ParentComponent": null
+                                },
+                                {
+                                    "RootComponent": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SceneEntityData": {
+                            "entity": 5,
+                            "name": "Text",
+                            "flags": 0,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "TextComponent": {
+                                        "font": {
+                                            "AssetReference<Font>": {
+                                                "m_AssetPath": "/engine_assets/fonts/CascadiaCode.sass"
+                                            }
+                                        },
+                                        "fontSize": 80,
+                                        "text": "Join",
+                                        "textColour": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "alignment": "Center",
+                                        "wrap": "Word"
+                                    }
+                                },
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 1.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 0.0,
+                                        "minY": 25.0,
+                                        "maxX": 0.0,
+                                        "maxY": 101.5,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "m_Prefabs": {
+                "struct": "ScenePrefabData",
+                "contents": null
+            },
+            "m_EditorCameraPos": {
+                "Vec3": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            },
+            "m_EditorCameraRot": {
+                "Vec3": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 1,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 0
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 3,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 2,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 2
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 4,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 5,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 4
+                        }
+                    }
+                ]
+            },
+            "m_SourcePath": ""
+        }
+    }
+}

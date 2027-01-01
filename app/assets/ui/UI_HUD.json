@@ -387,7 +387,7 @@
                                 },
                                 {
                                     "WidgetComponent": {
-                                        "visibility": "Visible",
+                                        "visibility": "Hidden",
                                         "updateEnabled": true
                                     }
                                 },

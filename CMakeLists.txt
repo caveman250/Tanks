@@ -10,6 +10,7 @@ include(CTest)
 
 option(USE_EDITOR "" OFF)
 option(DIST_BUILD "" OFF)
+option(PACKAGE_BUILD "" OFF)
 
 set_property(GLOBAL PROPERTY USE_FOLDERS ON)
 
@@ -23,8 +24,19 @@ function(message)
     endif()
 endfunction()
 
-add_compile_definitions(APP_DIR="${CMAKE_CURRENT_SOURCE_DIR}/app")
-add_compile_definitions(ENGINE_DIR="${CMAKE_CURRENT_SOURCE_DIR}/spark/engine")
+if (PACKAGE_BUILD)
+    add_compile_definitions(APP_DIR="app")
+    add_compile_definitions(ENGINE_DIR="spark/engine")
+    add_compile_definitions(SPARK_PACKAGED=1)
+else ()
+    add_compile_definitions(APP_DIR="${CMAKE_CURRENT_SOURCE_DIR}/app")
+    add_compile_definitions(ENGINE_DIR="${CMAKE_CURRENT_SOURCE_DIR}/spark/engine")
+endif ()
+
+add_compile_definitions(SPARK_GAME_TARGET="Tanks")
+add_compile_definitions(SPARK_CMAKE_COMMAND="${CMAKE_COMMAND}")
+add_compile_definitions(SPARK_CMAKE_GENERATOR="${CMAKE_GENERATOR}")
+add_compile_definitions(SPARK_CMAKE_MAKE_PROGRAM="${CMAKE_MAKE_PROGRAM}")
 
 include(ExternalTools)
 

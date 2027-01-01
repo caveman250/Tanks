@@ -6,6 +6,7 @@
 #include "engine/ecs/components/TransformComponent.h"
 #include "engine/net/singleton_components/NetworkSessionComponent.h"
 #include "engine/net/util/NetworkUtil.h"
+#include "singleton_components/LocalPlayerStatsComponent.h"
 
 namespace app
 {
@@ -49,5 +50,6 @@ namespace app
         Application::CreateInitialSingletonComponents();
 
         m_World.AddSingletonComponent<EnemyWorldStateComponent>();
+        m_World.AddSingletonComponent<LocalPlayerStatsComponent>();
     }
 }

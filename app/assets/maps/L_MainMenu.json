@@ -200,16 +200,16 @@
                                     "RectTransformComponent": {
                                         "anchors": {
                                             "Anchors": {
-                                                "left": 0.0,
-                                                "right": 0.0,
-                                                "top": 0.0,
-                                                "bottom": 0.0
+                                                "left": 0.3004136383533478,
+                                                "right": 0.6483970880508423,
+                                                "top": 0.2706146836280823,
+                                                "bottom": 0.4685157537460327
                                             }
                                         },
-                                        "minX": 333.3445129394531,
-                                        "minY": 180.5,
-                                        "maxX": 718.6881103515625,
-                                        "maxY": 312.5,
+                                        "minX": 0.0,
+                                        "minY": 0.0,
+                                        "maxX": 0.0,
+                                        "maxY": 0.0,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
                                         "minWidth": 0.0,
@@ -436,16 +436,16 @@
                                     "RectTransformComponent": {
                                         "anchors": {
                                             "Anchors": {
-                                                "left": 0.0,
-                                                "right": 0.0,
-                                                "top": 0.0,
-                                                "bottom": 0.0
+                                                "left": 0.18132854998111725,
+                                                "right": 0.7719928026199341,
+                                                "top": 0.5727136731147766,
+                                                "bottom": 0.6206896901130676
                                             }
                                         },
-                                        "minX": 202.4055938720703,
-                                        "minY": 382.0,
-                                        "maxX": 860.1221313476563,
-                                        "maxY": 414.0,
+                                        "minX": 0.0,
+                                        "minY": 0.0,
+                                        "maxX": 0.0,
+                                        "maxY": 0.0,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
                                         "minWidth": 0.0,
@@ -505,16 +505,16 @@
                                     "RectTransformComponent": {
                                         "anchors": {
                                             "Anchors": {
-                                                "left": 0.0,
-                                                "right": 0.0,
-                                                "top": 0.0,
-                                                "bottom": 0.0
+                                                "left": 0.3025134801864624,
+                                                "right": 0.6485637426376343,
+                                                "top": 0.6296851634979248,
+                                                "bottom": 0.8275862336158752
                                             }
                                         },
-                                        "minX": 337.3426513671875,
-                                        "minY": 420.0,
-                                        "maxX": 722.6862182617188,
-                                        "maxY": 552.0,
+                                        "minX": 0.0,
+                                        "minY": 0.0,
+                                        "maxX": 0.0,
+                                        "maxY": 0.0,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
                                         "minWidth": 0.0,

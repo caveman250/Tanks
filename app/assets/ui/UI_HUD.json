@@ -213,7 +213,7 @@
                                         },
                                         "minX": 0.0,
                                         "minY": 0.0,
-                                        "maxX": 318.97064208984375,
+                                        "maxX": 247.47064208984375,
                                         "maxY": 102.5,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
@@ -255,7 +255,7 @@
                                                 "m_AssetPath": "/engine_assets/fonts/CascadiaCode.sass"
                                             }
                                         },
-                                        "fontSize": 100,
+                                        "fontSize": 70,
                                         "text": "100",
                                         "textColour": {
                                             "Vec3": {
@@ -284,10 +284,10 @@
                                                 "bottom": 0.0
                                             }
                                         },
-                                        "minX": 99.45359802246094,
-                                        "minY": 4.5,
-                                        "maxX": 280.602294921875,
-                                        "maxY": 85.0,
+                                        "minX": 94.95359802246094,
+                                        "minY": 18.5,
+                                        "maxX": 216.602294921875,
+                                        "maxY": 79.5,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
                                         "minWidth": 0.0,
@@ -328,10 +328,10 @@
                                                 "bottom": 0.0
                                             }
                                         },
-                                        "minX": 17.491840362548828,
-                                        "minY": 13.0,
-                                        "maxX": 92.0,
-                                        "maxY": 92.0,
+                                        "minX": 23.491840362548828,
+                                        "minY": 27.5,
+                                        "maxX": 74.0,
+                                        "maxY": 75.5,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
                                         "minWidth": 0.0,

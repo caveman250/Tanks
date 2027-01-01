@@ -80,7 +80,6 @@ namespace app
             }
 
             auto* world = Application::Get()->GetWorld();
-            auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
             const auto& entities = updateData.GetEntities();
             auto* turrets = updateData.GetComponentArray<EnemyTurretComponent>();
             auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();

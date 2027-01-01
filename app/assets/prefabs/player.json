@@ -3,6 +3,7 @@
         {
             "Prefab": {
                 "m_Entities": "Array",
+                "m_Outline": "Array",
                 "m_SourcePath": "String"
             }
         },
@@ -32,7 +33,8 @@
                 "collisionChannel": "Object",
                 "dynamic": "bool",
                 "extents": "Object",
-                "onCollisionEnter": "Object"
+                "onCollisionEnter": "Object",
+                "pushable": "bool"
             }
         },
         {
@@ -59,6 +61,20 @@
             }
         },
         {
+            "SkinnedMeshComponent": {
+                "materialAsset": "Object",
+                "materialInstanceAsset": "Object",
+                "model": "Object",
+                "renderLayer": "Int32",
+                "visible": "bool"
+            }
+        },
+        {
+            "AssetReference<SkinnedModel>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
             "AssetReference<Material>": {
                 "m_AssetPath": "String"
             }
@@ -73,40 +89,6 @@
         },
         {
             "RootComponent": null
-        },
-        {
-            "TransformComponent": {
-                "pos": "Object",
-                "rot": "Object",
-                "scale": "Object"
-            }
-        },
-        {
-            "PlayerComponent": {
-                "moveSpeed": "Float"
-            }
-        },
-        {
-            "HealthComponent": {
-                "health": "Float"
-            }
-        },
-        {
-            "PlayerTurretComponent": null
-        },
-        {
-            "SkinnedMeshComponent": {
-                "materialAsset": "Object",
-                "materialInstanceAsset": "Object",
-                "model": "Object",
-                "renderLayer": "Int32",
-                "visible": "bool"
-            }
-        },
-        {
-            "AssetReference<SkinnedModel>": {
-                "m_AssetPath": "String"
-            }
         },
         {
             "AnimatorComponent": {
@@ -127,6 +109,43 @@
         {
             "AnimationClipName": {
                 "name": "String"
+            }
+        },
+        {
+            "TransformComponent": {
+                "pos": "Object",
+                "rot": "Object",
+                "scale": "Object"
+            }
+        },
+        {
+            "PlayerComponent": {
+                "moveSpeed": "Float"
+            }
+        },
+        {
+            "HealthComponent": {
+                "health": "Float"
+            }
+        },
+        {
+            "PlayerTurretComponent": {
+                "bulletPrefab": "Object"
+            }
+        },
+        {
+            "AssetReference<Prefab>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
             }
         }
     ],
@@ -168,6 +187,7 @@
                                             }
                                         },
                                         "dynamic": true,
+                                        "pushable": false,
                                         "onCollisionEnter": {
                                             "Signal<Id, Id>": {
                                                 "m_RegisteredHandles": {
@@ -205,6 +225,12 @@
                                     }
                                 },
                                 {
+                                    "ParentComponent": null
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
                                     "AnimatorComponent": {
                                         "layers": {
                                             "struct": "AnimationLayer",
@@ -221,18 +247,12 @@
                                                         "speed": 1.0,
                                                         "loop": true,
                                                         "playing": true,
-                                                        "time": 0.0
+                                                        "time": 0.3500373661518097
                                                     }
                                                 }
                                             ]
                                         }
                                     }
-                                },
-                                {
-                                    "ParentComponent": null
-                                },
-                                {
-                                    "RootComponent": null
                                 },
                                 {
                                     "TransformComponent": {
@@ -320,7 +340,7 @@
                                                         "speed": 1.0,
                                                         "loop": true,
                                                         "playing": true,
-                                                        "time": 0.0
+                                                        "time": 0.3500373661518097
                                                     }
                                                 }
                                             ]
@@ -353,9 +373,40 @@
                                     }
                                 },
                                 {
-                                    "PlayerTurretComponent": null
+                                    "PlayerTurretComponent": {
+                                        "bulletPrefab": {
+                                            "AssetReference<Prefab>": {
+                                                "m_AssetPath": "/assets/prefabs/bullet.sass"
+                                            }
+                                        }
+                                    }
                                 }
                             ]
+                        }
+                    }
+                ]
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 1,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 0
                         }
                     }
                 ]

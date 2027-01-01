@@ -89,13 +89,14 @@ namespace app
     static void FireShot(se::net::singleton_components::NetworkSessionComponent* session,
                          const ecs::SystemUpdateData& updateData,
                          const ecs::components::TransformComponent& transform,
-                         const math::Mat4& parentWorldTransform)
+                         const math::Mat4& parentWorldTransform,
+                         const asset::AssetReference<ecs::Prefab>& bulletPrefab)
     {
         const float yaw = math::Radians(transform.rot.y);
         const math::Vec3 forward = math::Normalized(math::Vec3(parentWorldTransform * math::Vec4(std::sin(yaw), 0.f, std::cos(yaw), 0.f)));
         const math::Vec3 position = ecs::util::BuildWorldPosition(transform, parentWorldTransform) + forward * 1.5f;
 
-        auto bullet = se::net::util::SimulationUtil::SpawnPredicted(session, updateData, "/assets/prefabs/bullet.sass", position);
+        auto bullet = se::net::util::SimulationUtil::SpawnPredicted(session, updateData, bulletPrefab, position);
         if (!bullet)
         {
             return;
@@ -231,7 +232,7 @@ namespace app
                 if (!updateData.IsReplay() && parentReady && turret.spawnedFireCount != turret.fireCount)
                 {
                     turret.spawnedFireCount = turret.fireCount;
-                    FireShot(session, updateData, transform, transform.parent ? transform.parent->worldTransform : math::Mat4(1.f));
+                    FireShot(session, updateData, transform, transform.parent ? transform.parent->worldTransform : math::Mat4(1.f), turret.bulletPrefab);
                 }
             }
         });

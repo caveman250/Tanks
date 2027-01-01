@@ -1,0 +1,244 @@
+{
+    "structs": [
+        {
+            "Prefab": {
+                "m_Entities": "Array",
+                "m_Outline": "Array",
+                "m_SourcePath": "String"
+            }
+        },
+        {
+            "PrefabEntity": {
+                "children": "Array",
+                "components": "PolymorphicArray",
+                "entity": "Uint64",
+                "flags": "Int32",
+                "name": "String"
+            }
+        },
+        {
+            "uint64_t": {
+                "val": "Uint64"
+            }
+        },
+        {
+            "Internal_ArrayItem": {
+                "offset": "Uint32",
+                "valid": "bool"
+            }
+        },
+        {
+            "OBBColliderComponent": {
+                "center": "Object",
+                "collisionChannel": "Object",
+                "dynamic": "bool",
+                "extents": "Object",
+                "onCollisionEnter": "Object",
+                "pushable": "bool"
+            }
+        },
+        {
+            "Vec3": {
+                "x": "Float",
+                "y": "Float",
+                "z": "Float"
+            }
+        },
+        {
+            "Signal<Id, Id>": {
+                "m_RegisteredHandles": "Array"
+            }
+        },
+        {
+            "SignalHandle": {
+                "functionName": "String",
+                "systemName": "String"
+            }
+        },
+        {
+            "CollisionChannel": {
+                "channel": "String"
+            }
+        },
+        {
+            "MeshComponent": {
+                "materialAsset": "Object",
+                "materialInstanceAsset": "Object",
+                "model": "Object",
+                "renderLayer": "Int32",
+                "visible": "bool"
+            }
+        },
+        {
+            "AssetReference<Model>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AssetReference<Material>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AssetReference<MaterialInstance>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "RootComponent": null
+        },
+        {
+            "TransformComponent": {
+                "pos": "Object",
+                "rot": "Object",
+                "scale": "Object"
+            }
+        },
+        {
+            "BulletComponent": {
+                "velocity": "Object"
+            }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
+            }
+        }
+    ],
+    "root": {
+        "Prefab": {
+            "m_Entities": {
+                "struct": "PrefabEntity",
+                "contents": [
+                    {
+                        "PrefabEntity": {
+                            "entity": 1,
+                            "name": "Root",
+                            "flags": 6,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        },
+                                        "dynamic": true,
+                                        "pushable": false,
+                                        "onCollisionEnter": {
+                                            "Signal<Id, Id>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": null
+                                                }
+                                            }
+                                        },
+                                        "collisionChannel": {
+                                            "CollisionChannel": {
+                                                "channel": "BulletTeam4"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "MeshComponent": {
+                                        "model": {
+                                            "AssetReference<Model>": {
+                                                "m_AssetPath": "/assets/models/sphere.sass"
+                                            }
+                                        },
+                                        "materialAsset": {
+                                            "AssetReference<Material>": {
+                                                "m_AssetPath": ""
+                                            }
+                                        },
+                                        "materialInstanceAsset": {
+                                            "AssetReference<MaterialInstance>": {
+                                                "m_AssetPath": "/assets/materials/MI_Bullet.sass"
+                                            }
+                                        },
+                                        "renderLayer": 0,
+                                        "visible": true
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.26604723930358887,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 0.25,
+                                                "y": 0.25,
+                                                "z": 0.25
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "BulletComponent": {
+                                        "velocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    }
+                ]
+            },
+            "m_SourcePath": "/source_assets/prefabs/bullet_team3.json"
+        }
+    }
+}

@@ -1,0 +1,417 @@
+{
+    "structs": [
+        {
+            "Prefab": {
+                "m_Entities": "Array",
+                "m_Outline": "Array",
+                "m_SourcePath": "String"
+            }
+        },
+        {
+            "PrefabEntity": {
+                "children": "Array",
+                "components": "PolymorphicArray",
+                "entity": "Uint64",
+                "flags": "Int32",
+                "name": "String"
+            }
+        },
+        {
+            "uint64_t": {
+                "val": "Uint64"
+            }
+        },
+        {
+            "Internal_ArrayItem": {
+                "offset": "Uint32",
+                "valid": "bool"
+            }
+        },
+        {
+            "OBBColliderComponent": {
+                "center": "Object",
+                "collisionChannel": "Object",
+                "dynamic": "bool",
+                "extents": "Object",
+                "onCollisionEnter": "Object",
+                "pushable": "bool"
+            }
+        },
+        {
+            "Vec3": {
+                "x": "Float",
+                "y": "Float",
+                "z": "Float"
+            }
+        },
+        {
+            "Signal<Id, Id>": {
+                "m_RegisteredHandles": "Array"
+            }
+        },
+        {
+            "SignalHandle": {
+                "functionName": "String",
+                "systemName": "String"
+            }
+        },
+        {
+            "CollisionChannel": {
+                "channel": "String"
+            }
+        },
+        {
+            "SkinnedMeshComponent": {
+                "materialAsset": "Object",
+                "materialInstanceAsset": "Object",
+                "model": "Object",
+                "renderLayer": "Int32",
+                "visible": "bool"
+            }
+        },
+        {
+            "AssetReference<SkinnedModel>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AssetReference<Material>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AssetReference<MaterialInstance>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "ParentComponent": null
+        },
+        {
+            "RootComponent": null
+        },
+        {
+            "AnimatorComponent": {
+                "layers": "Array"
+            }
+        },
+        {
+            "AnimationLayer": {
+                "blendMode": "String",
+                "clip": "Object",
+                "loop": "bool",
+                "playing": "bool",
+                "speed": "Float",
+                "time": "Float",
+                "weight": "Float"
+            }
+        },
+        {
+            "AnimationClipName": {
+                "name": "String"
+            }
+        },
+        {
+            "TransformComponent": {
+                "pos": "Object",
+                "rot": "Object",
+                "scale": "Object"
+            }
+        },
+        {
+            "PlayerComponent": {
+                "moveSpeed": "Float"
+            }
+        },
+        {
+            "HealthComponent": {
+                "health": "Float"
+            }
+        },
+        {
+            "PlayerTurretComponent": {
+                "bulletPrefab": "Object"
+            }
+        },
+        {
+            "AssetReference<Prefab>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
+            }
+        }
+    ],
+    "root": {
+        "Prefab": {
+            "m_Entities": {
+                "struct": "PrefabEntity",
+                "contents": [
+                    {
+                        "PrefabEntity": {
+                            "entity": 1,
+                            "name": "Root",
+                            "flags": 6,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 2
+                                        }
+                                    }
+                                ]
+                            },
+                            "components": [
+                                {
+                                    "OBBColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.5,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "extents": {
+                                            "Vec3": {
+                                                "x": 1.600000023841858,
+                                                "y": 0.8999999761581421,
+                                                "z": 2.0
+                                            }
+                                        },
+                                        "dynamic": true,
+                                        "pushable": false,
+                                        "onCollisionEnter": {
+                                            "Signal<Id, Id>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": null
+                                                }
+                                            }
+                                        },
+                                        "collisionChannel": {
+                                            "CollisionChannel": {
+                                                "channel": "PlayerTeam2"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "SkinnedMeshComponent": {
+                                        "model": {
+                                            "AssetReference<SkinnedModel>": {
+                                                "m_AssetPath": "/assets/models/toon_tank.sass"
+                                            }
+                                        },
+                                        "materialAsset": {
+                                            "AssetReference<Material>": {
+                                                "m_AssetPath": ""
+                                            }
+                                        },
+                                        "materialInstanceAsset": {
+                                            "AssetReference<MaterialInstance>": {
+                                                "m_AssetPath": "/assets/materials/MI_TankGreen.sass"
+                                            }
+                                        },
+                                        "renderLayer": 0,
+                                        "visible": true
+                                    }
+                                },
+                                {
+                                    "ParentComponent": null
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "AnimatorComponent": {
+                                        "layers": {
+                                            "struct": "AnimationLayer",
+                                            "contents": [
+                                                {
+                                                    "AnimationLayer": {
+                                                        "clip": {
+                                                            "AnimationClipName": {
+                                                                "name": "Idle"
+                                                            }
+                                                        },
+                                                        "blendMode": "Override",
+                                                        "weight": 1.0,
+                                                        "speed": 1.0,
+                                                        "loop": true,
+                                                        "playing": true,
+                                                        "time": 0.6929196119308472
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": 2.706869125366211,
+                                                "y": 0.4228099584579468,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "PlayerComponent": {
+                                        "moveSpeed": 5.0
+                                    }
+                                },
+                                {
+                                    "HealthComponent": {
+                                        "health": 100.0
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "PrefabEntity": {
+                            "entity": 2,
+                            "name": "Turret",
+                            "flags": 2,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "SkinnedMeshComponent": {
+                                        "model": {
+                                            "AssetReference<SkinnedModel>": {
+                                                "m_AssetPath": "/assets/models/toon_turret.sass"
+                                            }
+                                        },
+                                        "materialAsset": {
+                                            "AssetReference<Material>": {
+                                                "m_AssetPath": ""
+                                            }
+                                        },
+                                        "materialInstanceAsset": {
+                                            "AssetReference<MaterialInstance>": {
+                                                "m_AssetPath": "/assets/materials/MI_TankGreen.sass"
+                                            }
+                                        },
+                                        "renderLayer": 0,
+                                        "visible": true
+                                    }
+                                },
+                                {
+                                    "AnimatorComponent": {
+                                        "layers": {
+                                            "struct": "AnimationLayer",
+                                            "contents": [
+                                                {
+                                                    "AnimationLayer": {
+                                                        "clip": {
+                                                            "AnimationClipName": {
+                                                                "name": "Idle"
+                                                            }
+                                                        },
+                                                        "blendMode": "Override",
+                                                        "weight": 1.0,
+                                                        "speed": 1.0,
+                                                        "loop": true,
+                                                        "playing": true,
+                                                        "time": 0.6929196119308472
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    }
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.980594277381897,
+                                                "z": -0.4399999976158142
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "PlayerTurretComponent": {
+                                        "bulletPrefab": {
+                                            "AssetReference<Prefab>": {
+                                                "m_AssetPath": "/assets/prefabs/bullet_team1.sass"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 1,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 0
+                        }
+                    }
+                ]
+            },
+            "m_SourcePath": "/source_assets/prefabs/player_team1.json"
+        }
+    }
+}

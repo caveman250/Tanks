@@ -123,46 +123,13 @@
             }
         },
         {
-            "WidgetComponent": {
-                "updateEnabled": "bool",
-                "visibility": "String"
-            }
-        },
-        {
-            "RectTransformComponent": {
+            "ScenePrefabData": {
                 "anchors": "Object",
-                "maxAspectRatio": "Float",
-                "maxHeight": "Float",
-                "maxWidth": "Float",
+                "hasRect": "bool",
                 "maxX": "Float",
                 "maxY": "Float",
-                "minAspectRatio": "Float",
-                "minHeight": "Float",
-                "minWidth": "Float",
                 "minX": "Float",
-                "minY": "Float"
-            }
-        },
-        {
-            "Anchors": {
-                "bottom": "Float",
-                "left": "Float",
-                "right": "Float",
-                "top": "Float"
-            }
-        },
-        {
-            "ImageComponent": {
-                "texture": "Object"
-            }
-        },
-        {
-            "AssetReference<Texture>": {
-                "m_AssetPath": "String"
-            }
-        },
-        {
-            "ScenePrefabData": {
+                "minY": "Float",
                 "pos": "Object",
                 "prefab": "Object",
                 "rot": "Object",
@@ -172,6 +139,14 @@
         {
             "AssetReference<Prefab>": {
                 "m_AssetPath": "String"
+            }
+        },
+        {
+            "Anchors": {
+                "bottom": "Float",
+                "left": "Float",
+                "right": "Float",
+                "top": "Float"
             }
         },
         {
@@ -357,6 +332,11 @@
                                 "contents": [
                                     {
                                         "uint64_t": {
+                                            "val": 13
+                                        }
+                                    },
+                                    {
+                                        "uint64_t": {
                                             "val": 14
                                         }
                                     },
@@ -397,7 +377,7 @@
                                     },
                                     {
                                         "uint64_t": {
-                                            "val": 22
+                                            "val": 241
                                         }
                                     },
                                     {
@@ -418,11 +398,6 @@
                                     {
                                         "uint64_t": {
                                             "val": 245
-                                        }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 246
                                         }
                                     }
                                 ]
@@ -505,6 +480,11 @@
                                 "contents": [
                                     {
                                         "uint64_t": {
+                                            "val": 22
+                                        }
+                                    },
+                                    {
+                                        "uint64_t": {
                                             "val": 23
                                         }
                                     },
@@ -535,7 +515,7 @@
                                     },
                                     {
                                         "uint64_t": {
-                                            "val": 29
+                                            "val": 246
                                         }
                                     },
                                     {
@@ -556,11 +536,6 @@
                                     {
                                         "uint64_t": {
                                             "val": 250
-                                        }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 251
                                         }
                                     }
                                 ]
@@ -643,6 +618,11 @@
                                 "contents": [
                                     {
                                         "uint64_t": {
+                                            "val": 29
+                                        }
+                                    },
+                                    {
+                                        "uint64_t": {
                                             "val": 30
                                         }
                                     },
@@ -673,7 +653,7 @@
                                     },
                                     {
                                         "uint64_t": {
-                                            "val": 36
+                                            "val": 251
                                         }
                                     },
                                     {
@@ -694,11 +674,6 @@
                                     {
                                         "uint64_t": {
                                             "val": 255
-                                        }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 256
                                         }
                                     }
                                 ]
@@ -779,6 +754,11 @@
                             "children": {
                                 "struct": "uint64_t",
                                 "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 36
+                                        }
+                                    },
                                     {
                                         "uint64_t": {
                                             "val": 37
@@ -863,11 +843,6 @@
                                         "uint64_t": {
                                             "val": 53
                                         }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 54
-                                        }
                                     }
                                 ]
                             },
@@ -947,6 +922,11 @@
                             "children": {
                                 "struct": "uint64_t",
                                 "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 54
+                                        }
+                                    },
                                     {
                                         "uint64_t": {
                                             "val": 55
@@ -1031,11 +1011,6 @@
                                         "uint64_t": {
                                             "val": 71
                                         }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 72
-                                        }
                                     }
                                 ]
                             },
@@ -1117,6 +1092,11 @@
                                 "contents": [
                                     {
                                         "uint64_t": {
+                                            "val": 72
+                                        }
+                                    },
+                                    {
+                                        "uint64_t": {
                                             "val": 73
                                         }
                                     },
@@ -1188,11 +1168,6 @@
                                     {
                                         "uint64_t": {
                                             "val": 87
-                                        }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 88
                                         }
                                     }
                                 ]
@@ -1275,6 +1250,11 @@
                                 "contents": [
                                     {
                                         "uint64_t": {
+                                            "val": 88
+                                        }
+                                    },
+                                    {
+                                        "uint64_t": {
                                             "val": 89
                                         }
                                     },
@@ -1346,11 +1326,6 @@
                                     {
                                         "uint64_t": {
                                             "val": 103
-                                        }
-                                    },
-                                    {
-                                        "uint64_t": {
-                                            "val": 104
                                         }
                                     }
                                 ]
@@ -1660,59 +1635,6 @@
                     {
                         "SceneEntityData": {
                             "entity": 13,
-                            "name": "New Entity",
-                            "flags": 0,
-                            "children": {
-                                "struct": "uint64_t",
-                                "contents": null
-                            },
-                            "components": [
-                                {
-                                    "WidgetComponent": {
-                                        "visibility": "Visible",
-                                        "updateEnabled": true
-                                    }
-                                },
-                                {
-                                    "RectTransformComponent": {
-                                        "anchors": {
-                                            "Anchors": {
-                                                "left": 0.0,
-                                                "right": 0.0,
-                                                "top": 0.0,
-                                                "bottom": 0.0
-                                            }
-                                        },
-                                        "minX": 20.0,
-                                        "minY": 20.0,
-                                        "maxX": 100.0,
-                                        "maxY": 100.0,
-                                        "minAspectRatio": 0.0,
-                                        "maxAspectRatio": 0.0,
-                                        "minWidth": 0.0,
-                                        "minHeight": 0.0,
-                                        "maxWidth": 0.0,
-                                        "maxHeight": 0.0
-                                    }
-                                },
-                                {
-                                    "ImageComponent": {
-                                        "texture": {
-                                            "AssetReference<Texture>": {
-                                                "m_AssetPath": "/engine_assets/textures/default_file.sass"
-                                            }
-                                        }
-                                    }
-                                },
-                                {
-                                    "RootComponent": null
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "SceneEntityData": {
-                            "entity": 14,
                             "name": "mesa 0",
                             "flags": 0,
                             "children": {
@@ -1771,7 +1693,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 15,
+                            "entity": 14,
                             "name": "mesa 1",
                             "flags": 0,
                             "children": {
@@ -1830,7 +1752,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 16,
+                            "entity": 15,
                             "name": "mesa 2",
                             "flags": 0,
                             "children": {
@@ -1889,7 +1811,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 17,
+                            "entity": 16,
                             "name": "mesa 3",
                             "flags": 0,
                             "children": {
@@ -1948,7 +1870,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 18,
+                            "entity": 17,
                             "name": "boulder 4",
                             "flags": 0,
                             "children": {
@@ -2007,7 +1929,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 19,
+                            "entity": 18,
                             "name": "boulder 5",
                             "flags": 0,
                             "children": {
@@ -2066,7 +1988,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 20,
+                            "entity": 19,
                             "name": "boulder 6",
                             "flags": 0,
                             "children": {
@@ -2125,7 +2047,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 21,
+                            "entity": 20,
                             "name": "boulder 7",
                             "flags": 0,
                             "children": {
@@ -2184,7 +2106,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 22,
+                            "entity": 21,
                             "name": "spire 8",
                             "flags": 0,
                             "children": {
@@ -2243,7 +2165,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 23,
+                            "entity": 22,
                             "name": "mesa 9",
                             "flags": 0,
                             "children": {
@@ -2302,7 +2224,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 24,
+                            "entity": 23,
                             "name": "mesa 10",
                             "flags": 0,
                             "children": {
@@ -2361,7 +2283,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 25,
+                            "entity": 24,
                             "name": "boulder 11",
                             "flags": 0,
                             "children": {
@@ -2420,7 +2342,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 26,
+                            "entity": 25,
                             "name": "boulder 12",
                             "flags": 0,
                             "children": {
@@ -2479,7 +2401,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 27,
+                            "entity": 26,
                             "name": "boulder 13",
                             "flags": 0,
                             "children": {
@@ -2538,7 +2460,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 28,
+                            "entity": 27,
                             "name": "boulder 14",
                             "flags": 0,
                             "children": {
@@ -2597,7 +2519,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 29,
+                            "entity": 28,
                             "name": "spire 15",
                             "flags": 0,
                             "children": {
@@ -2656,7 +2578,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 30,
+                            "entity": 29,
                             "name": "mesa 16",
                             "flags": 0,
                             "children": {
@@ -2715,7 +2637,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 31,
+                            "entity": 30,
                             "name": "mesa 17",
                             "flags": 0,
                             "children": {
@@ -2774,7 +2696,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 32,
+                            "entity": 31,
                             "name": "boulder 18",
                             "flags": 0,
                             "children": {
@@ -2833,7 +2755,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 33,
+                            "entity": 32,
                             "name": "boulder 19",
                             "flags": 0,
                             "children": {
@@ -2892,7 +2814,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 34,
+                            "entity": 33,
                             "name": "boulder 20",
                             "flags": 0,
                             "children": {
@@ -2951,7 +2873,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 35,
+                            "entity": 34,
                             "name": "boulder 21",
                             "flags": 0,
                             "children": {
@@ -3010,7 +2932,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 36,
+                            "entity": 35,
                             "name": "spire 22",
                             "flags": 0,
                             "children": {
@@ -3069,7 +2991,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 37,
+                            "entity": 36,
                             "name": "slab 23",
                             "flags": 0,
                             "children": {
@@ -3128,7 +3050,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 38,
+                            "entity": 37,
                             "name": "boulder 24",
                             "flags": 0,
                             "children": {
@@ -3187,7 +3109,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 39,
+                            "entity": 38,
                             "name": "slab 25",
                             "flags": 0,
                             "children": {
@@ -3246,7 +3168,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 40,
+                            "entity": 39,
                             "name": "boulder 26",
                             "flags": 0,
                             "children": {
@@ -3305,7 +3227,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 41,
+                            "entity": 40,
                             "name": "boulder 27",
                             "flags": 0,
                             "children": {
@@ -3364,7 +3286,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 42,
+                            "entity": 41,
                             "name": "mesa 28",
                             "flags": 0,
                             "children": {
@@ -3423,7 +3345,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 43,
+                            "entity": 42,
                             "name": "slab 29",
                             "flags": 0,
                             "children": {
@@ -3482,7 +3404,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 44,
+                            "entity": 43,
                             "name": "spire 30",
                             "flags": 0,
                             "children": {
@@ -3541,7 +3463,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 45,
+                            "entity": 44,
                             "name": "spire 31",
                             "flags": 0,
                             "children": {
@@ -3600,7 +3522,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 46,
+                            "entity": 45,
                             "name": "boulder 32",
                             "flags": 0,
                             "children": {
@@ -3659,7 +3581,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 47,
+                            "entity": 46,
                             "name": "slab 33",
                             "flags": 0,
                             "children": {
@@ -3718,7 +3640,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 48,
+                            "entity": 47,
                             "name": "boulder 34",
                             "flags": 0,
                             "children": {
@@ -3777,7 +3699,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 49,
+                            "entity": 48,
                             "name": "mesa 35",
                             "flags": 0,
                             "children": {
@@ -3836,7 +3758,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 50,
+                            "entity": 49,
                             "name": "spire 36",
                             "flags": 0,
                             "children": {
@@ -3895,7 +3817,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 51,
+                            "entity": 50,
                             "name": "boulder 37",
                             "flags": 0,
                             "children": {
@@ -3954,7 +3876,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 52,
+                            "entity": 51,
                             "name": "mesa 38",
                             "flags": 0,
                             "children": {
@@ -4013,7 +3935,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 53,
+                            "entity": 52,
                             "name": "slab 39",
                             "flags": 0,
                             "children": {
@@ -4072,7 +3994,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 54,
+                            "entity": 53,
                             "name": "spire 40",
                             "flags": 0,
                             "children": {
@@ -4131,7 +4053,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 55,
+                            "entity": 54,
                             "name": "slab 41",
                             "flags": 0,
                             "children": {
@@ -4190,7 +4112,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 56,
+                            "entity": 55,
                             "name": "boulder 42",
                             "flags": 0,
                             "children": {
@@ -4249,7 +4171,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 57,
+                            "entity": 56,
                             "name": "mesa 43",
                             "flags": 0,
                             "children": {
@@ -4308,7 +4230,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 58,
+                            "entity": 57,
                             "name": "boulder 44",
                             "flags": 0,
                             "children": {
@@ -4367,7 +4289,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 59,
+                            "entity": 58,
                             "name": "mesa 45",
                             "flags": 0,
                             "children": {
@@ -4426,7 +4348,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 60,
+                            "entity": 59,
                             "name": "boulder 46",
                             "flags": 0,
                             "children": {
@@ -4485,7 +4407,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 61,
+                            "entity": 60,
                             "name": "slab 47",
                             "flags": 0,
                             "children": {
@@ -4544,7 +4466,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 62,
+                            "entity": 61,
                             "name": "spire 48",
                             "flags": 0,
                             "children": {
@@ -4603,7 +4525,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 63,
+                            "entity": 62,
                             "name": "spire 49",
                             "flags": 0,
                             "children": {
@@ -4662,7 +4584,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 64,
+                            "entity": 63,
                             "name": "slab 50",
                             "flags": 0,
                             "children": {
@@ -4721,7 +4643,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 65,
+                            "entity": 64,
                             "name": "spire 51",
                             "flags": 0,
                             "children": {
@@ -4780,7 +4702,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 66,
+                            "entity": 65,
                             "name": "slab 52",
                             "flags": 0,
                             "children": {
@@ -4839,7 +4761,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 67,
+                            "entity": 66,
                             "name": "boulder 53",
                             "flags": 0,
                             "children": {
@@ -4898,7 +4820,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 68,
+                            "entity": 67,
                             "name": "boulder 54",
                             "flags": 0,
                             "children": {
@@ -4957,7 +4879,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 69,
+                            "entity": 68,
                             "name": "slab 55",
                             "flags": 0,
                             "children": {
@@ -5016,7 +4938,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 70,
+                            "entity": 69,
                             "name": "boulder 56",
                             "flags": 0,
                             "children": {
@@ -5075,7 +4997,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 71,
+                            "entity": 70,
                             "name": "spire 57",
                             "flags": 0,
                             "children": {
@@ -5134,7 +5056,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 72,
+                            "entity": 71,
                             "name": "boulder 58",
                             "flags": 0,
                             "children": {
@@ -5193,7 +5115,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 73,
+                            "entity": 72,
                             "name": "mesa 59",
                             "flags": 0,
                             "children": {
@@ -5252,7 +5174,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 74,
+                            "entity": 73,
                             "name": "boulder 60",
                             "flags": 0,
                             "children": {
@@ -5311,7 +5233,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 75,
+                            "entity": 74,
                             "name": "spire 61",
                             "flags": 0,
                             "children": {
@@ -5370,7 +5292,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 76,
+                            "entity": 75,
                             "name": "spire 62",
                             "flags": 0,
                             "children": {
@@ -5429,7 +5351,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 77,
+                            "entity": 76,
                             "name": "mesa 63",
                             "flags": 0,
                             "children": {
@@ -5488,7 +5410,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 78,
+                            "entity": 77,
                             "name": "boulder 64",
                             "flags": 0,
                             "children": {
@@ -5547,7 +5469,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 79,
+                            "entity": 78,
                             "name": "mesa 65",
                             "flags": 0,
                             "children": {
@@ -5606,7 +5528,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 80,
+                            "entity": 79,
                             "name": "boulder 66",
                             "flags": 0,
                             "children": {
@@ -5665,7 +5587,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 81,
+                            "entity": 80,
                             "name": "slab 67",
                             "flags": 0,
                             "children": {
@@ -5724,7 +5646,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 82,
+                            "entity": 81,
                             "name": "boulder 68",
                             "flags": 0,
                             "children": {
@@ -5783,7 +5705,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 83,
+                            "entity": 82,
                             "name": "slab 69",
                             "flags": 0,
                             "children": {
@@ -5842,7 +5764,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 84,
+                            "entity": 83,
                             "name": "boulder 70",
                             "flags": 0,
                             "children": {
@@ -5901,7 +5823,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 85,
+                            "entity": 84,
                             "name": "mesa 71",
                             "flags": 0,
                             "children": {
@@ -5960,7 +5882,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 86,
+                            "entity": 85,
                             "name": "spire 72",
                             "flags": 0,
                             "children": {
@@ -6019,7 +5941,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 87,
+                            "entity": 86,
                             "name": "boulder 73",
                             "flags": 0,
                             "children": {
@@ -6078,7 +6000,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 88,
+                            "entity": 87,
                             "name": "boulder 74",
                             "flags": 0,
                             "children": {
@@ -6137,7 +6059,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 89,
+                            "entity": 88,
                             "name": "boulder 75",
                             "flags": 0,
                             "children": {
@@ -6196,7 +6118,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 90,
+                            "entity": 89,
                             "name": "boulder 76",
                             "flags": 0,
                             "children": {
@@ -6255,7 +6177,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 91,
+                            "entity": 90,
                             "name": "boulder 77",
                             "flags": 0,
                             "children": {
@@ -6314,7 +6236,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 92,
+                            "entity": 91,
                             "name": "boulder 78",
                             "flags": 0,
                             "children": {
@@ -6373,7 +6295,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 93,
+                            "entity": 92,
                             "name": "boulder 79",
                             "flags": 0,
                             "children": {
@@ -6432,7 +6354,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 94,
+                            "entity": 93,
                             "name": "slab 80",
                             "flags": 0,
                             "children": {
@@ -6491,7 +6413,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 95,
+                            "entity": 94,
                             "name": "spire 81",
                             "flags": 0,
                             "children": {
@@ -6550,7 +6472,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 96,
+                            "entity": 95,
                             "name": "mesa 82",
                             "flags": 0,
                             "children": {
@@ -6609,7 +6531,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 97,
+                            "entity": 96,
                             "name": "boulder 83",
                             "flags": 0,
                             "children": {
@@ -6668,7 +6590,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 98,
+                            "entity": 97,
                             "name": "boulder 84",
                             "flags": 0,
                             "children": {
@@ -6727,7 +6649,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 99,
+                            "entity": 98,
                             "name": "spire 85",
                             "flags": 0,
                             "children": {
@@ -6786,7 +6708,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 100,
+                            "entity": 99,
                             "name": "slab 86",
                             "flags": 0,
                             "children": {
@@ -6845,7 +6767,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 101,
+                            "entity": 100,
                             "name": "slab 87",
                             "flags": 0,
                             "children": {
@@ -6904,7 +6826,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 102,
+                            "entity": 101,
                             "name": "boulder 88",
                             "flags": 0,
                             "children": {
@@ -6963,7 +6885,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 103,
+                            "entity": 102,
                             "name": "mesa 89",
                             "flags": 0,
                             "children": {
@@ -7022,7 +6944,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 104,
+                            "entity": 103,
                             "name": "mesa 90",
                             "flags": 0,
                             "children": {
@@ -7081,7 +7003,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 105,
+                            "entity": 104,
                             "name": "spire 91",
                             "flags": 0,
                             "children": {
@@ -7143,7 +7065,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 106,
+                            "entity": 105,
                             "name": "spire 92",
                             "flags": 0,
                             "children": {
@@ -7205,7 +7127,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 107,
+                            "entity": 106,
                             "name": "spire 93",
                             "flags": 0,
                             "children": {
@@ -7267,7 +7189,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 108,
+                            "entity": 107,
                             "name": "spire 94",
                             "flags": 0,
                             "children": {
@@ -7329,7 +7251,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 109,
+                            "entity": 108,
                             "name": "slab 95",
                             "flags": 0,
                             "children": {
@@ -7391,7 +7313,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 110,
+                            "entity": 109,
                             "name": "boulder 96",
                             "flags": 0,
                             "children": {
@@ -7453,7 +7375,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 111,
+                            "entity": 110,
                             "name": "mesa 97",
                             "flags": 0,
                             "children": {
@@ -7515,7 +7437,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 112,
+                            "entity": 111,
                             "name": "mesa 98",
                             "flags": 0,
                             "children": {
@@ -7577,7 +7499,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 113,
+                            "entity": 112,
                             "name": "mesa 99",
                             "flags": 0,
                             "children": {
@@ -7639,7 +7561,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 114,
+                            "entity": 113,
                             "name": "boulder 100",
                             "flags": 0,
                             "children": {
@@ -7701,7 +7623,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 115,
+                            "entity": 114,
                             "name": "mesa 101",
                             "flags": 0,
                             "children": {
@@ -7763,7 +7685,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 116,
+                            "entity": 115,
                             "name": "mesa 102",
                             "flags": 0,
                             "children": {
@@ -7825,7 +7747,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 117,
+                            "entity": 116,
                             "name": "slab 103",
                             "flags": 0,
                             "children": {
@@ -7887,7 +7809,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 118,
+                            "entity": 117,
                             "name": "spire 104",
                             "flags": 0,
                             "children": {
@@ -7949,7 +7871,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 119,
+                            "entity": 118,
                             "name": "mesa 105",
                             "flags": 0,
                             "children": {
@@ -8011,7 +7933,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 120,
+                            "entity": 119,
                             "name": "mesa 106",
                             "flags": 0,
                             "children": {
@@ -8073,7 +7995,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 121,
+                            "entity": 120,
                             "name": "boulder 107",
                             "flags": 0,
                             "children": {
@@ -8135,7 +8057,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 122,
+                            "entity": 121,
                             "name": "slab 108",
                             "flags": 0,
                             "children": {
@@ -8197,7 +8119,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 123,
+                            "entity": 122,
                             "name": "boulder 109",
                             "flags": 0,
                             "children": {
@@ -8259,7 +8181,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 124,
+                            "entity": 123,
                             "name": "boulder 110",
                             "flags": 0,
                             "children": {
@@ -8321,7 +8243,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 125,
+                            "entity": 124,
                             "name": "mesa 111",
                             "flags": 0,
                             "children": {
@@ -8383,7 +8305,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 126,
+                            "entity": 125,
                             "name": "mesa 112",
                             "flags": 0,
                             "children": {
@@ -8445,7 +8367,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 127,
+                            "entity": 126,
                             "name": "mesa 113",
                             "flags": 0,
                             "children": {
@@ -8507,7 +8429,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 128,
+                            "entity": 127,
                             "name": "boulder 114",
                             "flags": 0,
                             "children": {
@@ -8569,7 +8491,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 129,
+                            "entity": 128,
                             "name": "mesa 115",
                             "flags": 0,
                             "children": {
@@ -8631,7 +8553,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 130,
+                            "entity": 129,
                             "name": "mesa 116",
                             "flags": 0,
                             "children": {
@@ -8693,7 +8615,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 131,
+                            "entity": 130,
                             "name": "cactus 117",
                             "flags": 0,
                             "children": {
@@ -8755,7 +8677,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 132,
+                            "entity": 131,
                             "name": "cactus 118",
                             "flags": 0,
                             "children": {
@@ -8817,7 +8739,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 133,
+                            "entity": 132,
                             "name": "cactus 119",
                             "flags": 0,
                             "children": {
@@ -8879,7 +8801,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 134,
+                            "entity": 133,
                             "name": "cactus 120",
                             "flags": 0,
                             "children": {
@@ -8941,7 +8863,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 135,
+                            "entity": 134,
                             "name": "cactus 121",
                             "flags": 0,
                             "children": {
@@ -9003,7 +8925,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 136,
+                            "entity": 135,
                             "name": "cactus 122",
                             "flags": 0,
                             "children": {
@@ -9065,7 +8987,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 137,
+                            "entity": 136,
                             "name": "cactus 123",
                             "flags": 0,
                             "children": {
@@ -9127,7 +9049,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 138,
+                            "entity": 137,
                             "name": "cactus 124",
                             "flags": 0,
                             "children": {
@@ -9189,7 +9111,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 139,
+                            "entity": 138,
                             "name": "cactus 125",
                             "flags": 0,
                             "children": {
@@ -9251,7 +9173,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 140,
+                            "entity": 139,
                             "name": "cactus 126",
                             "flags": 0,
                             "children": {
@@ -9313,7 +9235,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 141,
+                            "entity": 140,
                             "name": "cactus 127",
                             "flags": 0,
                             "children": {
@@ -9375,7 +9297,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 142,
+                            "entity": 141,
                             "name": "cactus 128",
                             "flags": 0,
                             "children": {
@@ -9437,7 +9359,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 143,
+                            "entity": 142,
                             "name": "cactus 129",
                             "flags": 0,
                             "children": {
@@ -9499,7 +9421,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 144,
+                            "entity": 143,
                             "name": "cactus 130",
                             "flags": 0,
                             "children": {
@@ -9561,7 +9483,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 145,
+                            "entity": 144,
                             "name": "cactus 131",
                             "flags": 0,
                             "children": {
@@ -9623,7 +9545,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 146,
+                            "entity": 145,
                             "name": "cactus 132",
                             "flags": 0,
                             "children": {
@@ -9685,7 +9607,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 147,
+                            "entity": 146,
                             "name": "cactus 133",
                             "flags": 0,
                             "children": {
@@ -9747,7 +9669,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 148,
+                            "entity": 147,
                             "name": "cactus 134",
                             "flags": 0,
                             "children": {
@@ -9809,7 +9731,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 149,
+                            "entity": 148,
                             "name": "cactus 135",
                             "flags": 0,
                             "children": {
@@ -9871,7 +9793,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 150,
+                            "entity": 149,
                             "name": "cactus 136",
                             "flags": 0,
                             "children": {
@@ -9933,7 +9855,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 151,
+                            "entity": 150,
                             "name": "cactus 137",
                             "flags": 0,
                             "children": {
@@ -9995,7 +9917,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 152,
+                            "entity": 151,
                             "name": "cactus 138",
                             "flags": 0,
                             "children": {
@@ -10057,7 +9979,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 153,
+                            "entity": 152,
                             "name": "cactus 139",
                             "flags": 0,
                             "children": {
@@ -10119,7 +10041,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 154,
+                            "entity": 153,
                             "name": "cactus 140",
                             "flags": 0,
                             "children": {
@@ -10181,7 +10103,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 155,
+                            "entity": 154,
                             "name": "cactus 141",
                             "flags": 0,
                             "children": {
@@ -10243,7 +10165,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 156,
+                            "entity": 155,
                             "name": "cactus 142",
                             "flags": 0,
                             "children": {
@@ -10305,7 +10227,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 157,
+                            "entity": 156,
                             "name": "cactus 143",
                             "flags": 0,
                             "children": {
@@ -10367,7 +10289,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 158,
+                            "entity": 157,
                             "name": "cactus 144",
                             "flags": 0,
                             "children": {
@@ -10429,7 +10351,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 159,
+                            "entity": 158,
                             "name": "cactus 145",
                             "flags": 0,
                             "children": {
@@ -10491,7 +10413,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 160,
+                            "entity": 159,
                             "name": "cactus 146",
                             "flags": 0,
                             "children": {
@@ -10553,7 +10475,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 161,
+                            "entity": 160,
                             "name": "cactus 147",
                             "flags": 0,
                             "children": {
@@ -10615,7 +10537,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 162,
+                            "entity": 161,
                             "name": "cactus 148",
                             "flags": 0,
                             "children": {
@@ -10677,7 +10599,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 163,
+                            "entity": 162,
                             "name": "cactus 149",
                             "flags": 0,
                             "children": {
@@ -10739,7 +10661,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 164,
+                            "entity": 163,
                             "name": "cactus 150",
                             "flags": 0,
                             "children": {
@@ -10801,7 +10723,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 165,
+                            "entity": 164,
                             "name": "cactus 151",
                             "flags": 0,
                             "children": {
@@ -10863,7 +10785,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 166,
+                            "entity": 165,
                             "name": "cactus 152",
                             "flags": 0,
                             "children": {
@@ -10925,7 +10847,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 167,
+                            "entity": 166,
                             "name": "grass 153",
                             "flags": 0,
                             "children": {
@@ -10987,7 +10909,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 168,
+                            "entity": 167,
                             "name": "grass 154",
                             "flags": 0,
                             "children": {
@@ -11049,7 +10971,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 169,
+                            "entity": 168,
                             "name": "grass 155",
                             "flags": 0,
                             "children": {
@@ -11111,7 +11033,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 170,
+                            "entity": 169,
                             "name": "grass 156",
                             "flags": 0,
                             "children": {
@@ -11173,7 +11095,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 171,
+                            "entity": 170,
                             "name": "grass 157",
                             "flags": 0,
                             "children": {
@@ -11235,7 +11157,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 172,
+                            "entity": 171,
                             "name": "grass 158",
                             "flags": 0,
                             "children": {
@@ -11297,7 +11219,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 173,
+                            "entity": 172,
                             "name": "grass 159",
                             "flags": 0,
                             "children": {
@@ -11359,7 +11281,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 174,
+                            "entity": 173,
                             "name": "grass 160",
                             "flags": 0,
                             "children": {
@@ -11421,7 +11343,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 175,
+                            "entity": 174,
                             "name": "grass 161",
                             "flags": 0,
                             "children": {
@@ -11483,7 +11405,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 176,
+                            "entity": 175,
                             "name": "grass 162",
                             "flags": 0,
                             "children": {
@@ -11545,7 +11467,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 177,
+                            "entity": 176,
                             "name": "grass 163",
                             "flags": 0,
                             "children": {
@@ -11607,7 +11529,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 178,
+                            "entity": 177,
                             "name": "grass 164",
                             "flags": 0,
                             "children": {
@@ -11669,7 +11591,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 179,
+                            "entity": 178,
                             "name": "grass 165",
                             "flags": 0,
                             "children": {
@@ -11731,7 +11653,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 180,
+                            "entity": 179,
                             "name": "grass 166",
                             "flags": 0,
                             "children": {
@@ -11793,7 +11715,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 181,
+                            "entity": 180,
                             "name": "grass 167",
                             "flags": 0,
                             "children": {
@@ -11855,7 +11777,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 182,
+                            "entity": 181,
                             "name": "grass 168",
                             "flags": 0,
                             "children": {
@@ -11917,7 +11839,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 183,
+                            "entity": 182,
                             "name": "grass 169",
                             "flags": 0,
                             "children": {
@@ -11979,7 +11901,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 184,
+                            "entity": 183,
                             "name": "grass 170",
                             "flags": 0,
                             "children": {
@@ -12041,7 +11963,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 185,
+                            "entity": 184,
                             "name": "grass 171",
                             "flags": 0,
                             "children": {
@@ -12103,7 +12025,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 186,
+                            "entity": 185,
                             "name": "grass 172",
                             "flags": 0,
                             "children": {
@@ -12165,7 +12087,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 187,
+                            "entity": 186,
                             "name": "grass 173",
                             "flags": 0,
                             "children": {
@@ -12227,7 +12149,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 188,
+                            "entity": 187,
                             "name": "grass 174",
                             "flags": 0,
                             "children": {
@@ -12289,7 +12211,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 189,
+                            "entity": 188,
                             "name": "grass 175",
                             "flags": 0,
                             "children": {
@@ -12351,7 +12273,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 190,
+                            "entity": 189,
                             "name": "grass 176",
                             "flags": 0,
                             "children": {
@@ -12413,7 +12335,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 191,
+                            "entity": 190,
                             "name": "grass 177",
                             "flags": 0,
                             "children": {
@@ -12475,7 +12397,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 192,
+                            "entity": 191,
                             "name": "grass 178",
                             "flags": 0,
                             "children": {
@@ -12537,7 +12459,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 193,
+                            "entity": 192,
                             "name": "grass 179",
                             "flags": 0,
                             "children": {
@@ -12599,7 +12521,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 194,
+                            "entity": 193,
                             "name": "grass 180",
                             "flags": 0,
                             "children": {
@@ -12661,7 +12583,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 195,
+                            "entity": 194,
                             "name": "grass 181",
                             "flags": 0,
                             "children": {
@@ -12723,7 +12645,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 196,
+                            "entity": 195,
                             "name": "grass 182",
                             "flags": 0,
                             "children": {
@@ -12785,7 +12707,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 197,
+                            "entity": 196,
                             "name": "grass 183",
                             "flags": 0,
                             "children": {
@@ -12847,7 +12769,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 198,
+                            "entity": 197,
                             "name": "grass 184",
                             "flags": 0,
                             "children": {
@@ -12909,7 +12831,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 199,
+                            "entity": 198,
                             "name": "grass 185",
                             "flags": 0,
                             "children": {
@@ -12971,7 +12893,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 200,
+                            "entity": 199,
                             "name": "grass 186",
                             "flags": 0,
                             "children": {
@@ -13033,7 +12955,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 201,
+                            "entity": 200,
                             "name": "grass 187",
                             "flags": 0,
                             "children": {
@@ -13095,7 +13017,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 202,
+                            "entity": 201,
                             "name": "grass 188",
                             "flags": 0,
                             "children": {
@@ -13157,7 +13079,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 203,
+                            "entity": 202,
                             "name": "grass 189",
                             "flags": 0,
                             "children": {
@@ -13219,7 +13141,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 204,
+                            "entity": 203,
                             "name": "grass 190",
                             "flags": 0,
                             "children": {
@@ -13281,7 +13203,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 205,
+                            "entity": 204,
                             "name": "grass 191",
                             "flags": 0,
                             "children": {
@@ -13343,7 +13265,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 206,
+                            "entity": 205,
                             "name": "grass 192",
                             "flags": 0,
                             "children": {
@@ -13405,7 +13327,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 207,
+                            "entity": 206,
                             "name": "grass 193",
                             "flags": 0,
                             "children": {
@@ -13467,7 +13389,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 208,
+                            "entity": 207,
                             "name": "grass 194",
                             "flags": 0,
                             "children": {
@@ -13529,7 +13451,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 209,
+                            "entity": 208,
                             "name": "grass 195",
                             "flags": 0,
                             "children": {
@@ -13591,7 +13513,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 210,
+                            "entity": 209,
                             "name": "grass 196",
                             "flags": 0,
                             "children": {
@@ -13653,7 +13575,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 211,
+                            "entity": 210,
                             "name": "grass 197",
                             "flags": 0,
                             "children": {
@@ -13715,7 +13637,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 212,
+                            "entity": 211,
                             "name": "grass 198",
                             "flags": 0,
                             "children": {
@@ -13777,7 +13699,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 213,
+                            "entity": 212,
                             "name": "grass 199",
                             "flags": 0,
                             "children": {
@@ -13839,7 +13761,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 214,
+                            "entity": 213,
                             "name": "grass 200",
                             "flags": 0,
                             "children": {
@@ -13901,7 +13823,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 215,
+                            "entity": 214,
                             "name": "grass 201",
                             "flags": 0,
                             "children": {
@@ -13963,7 +13885,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 216,
+                            "entity": 215,
                             "name": "grass 202",
                             "flags": 0,
                             "children": {
@@ -14025,7 +13947,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 217,
+                            "entity": 216,
                             "name": "grass 203",
                             "flags": 0,
                             "children": {
@@ -14087,7 +14009,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 218,
+                            "entity": 217,
                             "name": "grass 204",
                             "flags": 0,
                             "children": {
@@ -14149,7 +14071,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 219,
+                            "entity": 218,
                             "name": "grass 205",
                             "flags": 0,
                             "children": {
@@ -14211,7 +14133,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 220,
+                            "entity": 219,
                             "name": "grass 206",
                             "flags": 0,
                             "children": {
@@ -14273,7 +14195,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 221,
+                            "entity": 220,
                             "name": "grass 207",
                             "flags": 0,
                             "children": {
@@ -14335,7 +14257,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 222,
+                            "entity": 221,
                             "name": "grass 208",
                             "flags": 0,
                             "children": {
@@ -14397,7 +14319,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 223,
+                            "entity": 222,
                             "name": "grass 209",
                             "flags": 0,
                             "children": {
@@ -14459,7 +14381,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 224,
+                            "entity": 223,
                             "name": "grass 210",
                             "flags": 0,
                             "children": {
@@ -14521,7 +14443,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 225,
+                            "entity": 224,
                             "name": "grass 211",
                             "flags": 0,
                             "children": {
@@ -14583,7 +14505,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 226,
+                            "entity": 225,
                             "name": "grass 212",
                             "flags": 0,
                             "children": {
@@ -14645,7 +14567,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 227,
+                            "entity": 226,
                             "name": "grass 213",
                             "flags": 0,
                             "children": {
@@ -14707,7 +14629,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 228,
+                            "entity": 227,
                             "name": "grass 214",
                             "flags": 0,
                             "children": {
@@ -14769,7 +14691,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 229,
+                            "entity": 228,
                             "name": "grass 215",
                             "flags": 0,
                             "children": {
@@ -14831,7 +14753,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 230,
+                            "entity": 229,
                             "name": "grass 216",
                             "flags": 0,
                             "children": {
@@ -14893,7 +14815,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 231,
+                            "entity": 230,
                             "name": "grass 217",
                             "flags": 0,
                             "children": {
@@ -14955,7 +14877,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 232,
+                            "entity": 231,
                             "name": "grass 218",
                             "flags": 0,
                             "children": {
@@ -15017,7 +14939,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 233,
+                            "entity": 232,
                             "name": "grass 219",
                             "flags": 0,
                             "children": {
@@ -15079,7 +15001,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 234,
+                            "entity": 233,
                             "name": "grass 220",
                             "flags": 0,
                             "children": {
@@ -15141,7 +15063,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 235,
+                            "entity": 234,
                             "name": "grass 221",
                             "flags": 0,
                             "children": {
@@ -15203,7 +15125,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 236,
+                            "entity": 235,
                             "name": "grass 222",
                             "flags": 0,
                             "children": {
@@ -15265,7 +15187,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 237,
+                            "entity": 236,
                             "name": "grass 223",
                             "flags": 0,
                             "children": {
@@ -15327,7 +15249,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 238,
+                            "entity": 237,
                             "name": "grass 224",
                             "flags": 0,
                             "children": {
@@ -15389,7 +15311,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 239,
+                            "entity": 238,
                             "name": "grass 225",
                             "flags": 0,
                             "children": {
@@ -15451,7 +15373,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 240,
+                            "entity": 239,
                             "name": "grass 226",
                             "flags": 0,
                             "children": {
@@ -15513,7 +15435,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 241,
+                            "entity": 240,
                             "name": "grass 227",
                             "flags": 0,
                             "children": {
@@ -15575,7 +15497,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 242,
+                            "entity": 241,
                             "name": "boulder 228",
                             "flags": 0,
                             "children": {
@@ -15634,7 +15556,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 243,
+                            "entity": 242,
                             "name": "boulder 229",
                             "flags": 0,
                             "children": {
@@ -15693,7 +15615,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 244,
+                            "entity": 243,
                             "name": "boulder 230",
                             "flags": 0,
                             "children": {
@@ -15752,7 +15674,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 245,
+                            "entity": 244,
                             "name": "boulder 231",
                             "flags": 0,
                             "children": {
@@ -15811,7 +15733,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 246,
+                            "entity": 245,
                             "name": "boulder 232",
                             "flags": 0,
                             "children": {
@@ -15870,7 +15792,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 247,
+                            "entity": 246,
                             "name": "boulder 233",
                             "flags": 0,
                             "children": {
@@ -15929,7 +15851,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 248,
+                            "entity": 247,
                             "name": "boulder 234",
                             "flags": 0,
                             "children": {
@@ -15988,7 +15910,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 249,
+                            "entity": 248,
                             "name": "boulder 235",
                             "flags": 0,
                             "children": {
@@ -16047,7 +15969,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 250,
+                            "entity": 249,
                             "name": "boulder 236",
                             "flags": 0,
                             "children": {
@@ -16106,7 +16028,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 251,
+                            "entity": 250,
                             "name": "boulder 237",
                             "flags": 0,
                             "children": {
@@ -16165,7 +16087,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 252,
+                            "entity": 251,
                             "name": "boulder 238",
                             "flags": 0,
                             "children": {
@@ -16224,7 +16146,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 253,
+                            "entity": 252,
                             "name": "boulder 239",
                             "flags": 0,
                             "children": {
@@ -16283,7 +16205,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 254,
+                            "entity": 253,
                             "name": "boulder 240",
                             "flags": 0,
                             "children": {
@@ -16342,7 +16264,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 255,
+                            "entity": 254,
                             "name": "boulder 241",
                             "flags": 0,
                             "children": {
@@ -16401,7 +16323,7 @@
                     },
                     {
                         "SceneEntityData": {
-                            "entity": 256,
+                            "entity": 255,
                             "name": "boulder 242",
                             "flags": 0,
                             "children": {
@@ -16490,7 +16412,63 @@
                                     "y": 1.0,
                                     "z": 1.0
                                 }
-                            }
+                            },
+                            "hasRect": false,
+                            "anchors": {
+                                "Anchors": {
+                                    "left": 0.0,
+                                    "right": 0.0,
+                                    "top": 0.0,
+                                    "bottom": 0.0
+                                }
+                            },
+                            "minX": 0.0,
+                            "minY": 0.0,
+                            "maxX": 0.0,
+                            "maxY": 0.0
+                        }
+                    },
+                    {
+                        "ScenePrefabData": {
+                            "prefab": {
+                                "AssetReference<Prefab>": {
+                                    "m_AssetPath": "/assets/ui/UI_HUD.sass"
+                                }
+                            },
+                            "pos": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "rot": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "scale": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "hasRect": true,
+                            "anchors": {
+                                "Anchors": {
+                                    "left": 0.0,
+                                    "right": 1.0,
+                                    "top": 0.0,
+                                    "bottom": 1.0
+                                }
+                            },
+                            "minX": 0.0,
+                            "minY": 0.0,
+                            "maxX": 0.0,
+                            "maxY": 0.0
                         }
                     }
                 ]
@@ -16534,6 +16512,16 @@
                     },
                     {
                         "SceneOutlineItem": {
+                            "entity": 1,
+                            "isPrefab": true,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
                             "entity": 0,
                             "isPrefab": false,
                             "isFolder": true,
@@ -16549,7 +16537,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": true,
-                            "parent": 2
+                            "parent": 3
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 36,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 4
                         }
                     },
                     {
@@ -16559,7 +16557,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16569,7 +16567,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16579,7 +16577,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16589,7 +16587,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16599,7 +16597,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16609,7 +16607,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16619,7 +16617,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16629,7 +16627,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16639,7 +16637,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16649,7 +16647,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16659,7 +16657,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16669,7 +16667,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16679,7 +16677,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16689,7 +16687,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16699,7 +16697,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16709,7 +16707,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
+                            "parent": 4
                         }
                     },
                     {
@@ -16719,6 +16717,16 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
+                            "parent": 4
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 6,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": true,
                             "parent": 3
                         }
                     },
@@ -16729,17 +16737,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 3
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 6,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": true,
-                            "parent": 2
+                            "parent": 23
                         }
                     },
                     {
@@ -16749,7 +16747,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16759,7 +16757,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16769,7 +16767,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16779,7 +16777,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16789,7 +16787,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16799,7 +16797,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16809,7 +16807,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16819,7 +16817,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16829,7 +16827,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16839,7 +16837,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16849,7 +16847,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16859,7 +16857,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16869,7 +16867,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16879,7 +16877,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16889,7 +16887,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16899,7 +16897,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16909,17 +16907,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 22
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 72,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 22
+                            "parent": 23
                         }
                     },
                     {
@@ -16929,7 +16917,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": true,
-                            "parent": 2
+                            "parent": 3
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 72,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 42
                         }
                     },
                     {
@@ -16939,7 +16937,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -16949,7 +16947,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -16959,7 +16957,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -16969,7 +16967,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -16979,7 +16977,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -16989,7 +16987,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -16999,7 +16997,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17009,7 +17007,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17019,7 +17017,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17029,7 +17027,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17039,7 +17037,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17049,7 +17047,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17059,7 +17057,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17069,7 +17067,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17079,17 +17077,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 41
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 88,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 41
+                            "parent": 42
                         }
                     },
                     {
@@ -17099,7 +17087,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": true,
-                            "parent": 2
+                            "parent": 3
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 88,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 59
                         }
                     },
                     {
@@ -17109,7 +17107,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17119,7 +17117,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17129,7 +17127,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17139,7 +17137,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17149,7 +17147,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17159,7 +17157,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17169,7 +17167,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17179,7 +17177,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17189,7 +17187,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17199,7 +17197,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17209,7 +17207,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17219,7 +17217,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17229,7 +17227,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17239,7 +17237,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17249,17 +17247,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 58
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 104,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 58
+                            "parent": 59
                         }
                     },
                     {
@@ -17269,7 +17257,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": true,
-                            "parent": 2
+                            "parent": 3
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 13,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 76
                         }
                     },
                     {
@@ -17279,7 +17277,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17289,7 +17287,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17299,7 +17297,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17309,7 +17307,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17319,7 +17317,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17329,7 +17327,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17339,7 +17337,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17349,17 +17347,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
                         "SceneOutlineItem": {
-                            "entity": 22,
+                            "entity": 241,
                             "isPrefab": false,
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17369,7 +17367,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17379,7 +17377,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17389,7 +17387,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17399,17 +17397,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 75
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 246,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 75
+                            "parent": 76
                         }
                     },
                     {
@@ -17419,7 +17407,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": true,
-                            "parent": 2
+                            "parent": 3
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 22,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 91
                         }
                     },
                     {
@@ -17429,7 +17427,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17439,7 +17437,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17449,7 +17447,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17459,7 +17457,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17469,7 +17467,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17479,17 +17477,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
                         "SceneOutlineItem": {
-                            "entity": 29,
+                            "entity": 246,
                             "isPrefab": false,
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17499,7 +17497,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17509,7 +17507,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17519,7 +17517,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17529,17 +17527,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 90
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 251,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 90
+                            "parent": 91
                         }
                     },
                     {
@@ -17549,7 +17537,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": true,
-                            "parent": 2
+                            "parent": 3
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 29,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 104
                         }
                     },
                     {
@@ -17559,7 +17557,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17569,7 +17567,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17579,7 +17577,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17589,7 +17587,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17599,7 +17597,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17609,17 +17607,17 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
                         "SceneOutlineItem": {
-                            "entity": 36,
+                            "entity": 251,
                             "isPrefab": false,
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17629,7 +17627,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17639,7 +17637,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17649,7 +17647,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17659,17 +17657,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 103
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 256,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 103
+                            "parent": 104
                         }
                     },
                     {
@@ -17684,12 +17672,22 @@
                     },
                     {
                         "SceneOutlineItem": {
+                            "entity": 104,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 117
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
                             "entity": 105,
                             "isPrefab": false,
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17699,7 +17697,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17709,7 +17707,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17719,7 +17717,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17729,7 +17727,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17739,7 +17737,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17749,7 +17747,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17759,7 +17757,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17769,7 +17767,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17779,7 +17777,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17789,7 +17787,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17799,7 +17797,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17809,7 +17807,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17819,7 +17817,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17829,7 +17827,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17839,7 +17837,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17849,7 +17847,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17859,7 +17857,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17869,7 +17867,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17879,7 +17877,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17889,7 +17887,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17899,7 +17897,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17909,7 +17907,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17919,7 +17917,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17929,7 +17927,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17939,7 +17937,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17949,7 +17947,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17959,7 +17957,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17969,7 +17967,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17979,7 +17977,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17989,7 +17987,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -17999,7 +17997,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18009,7 +18007,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18019,7 +18017,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18029,7 +18027,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18039,7 +18037,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18049,7 +18047,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18059,7 +18057,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18069,7 +18067,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18079,7 +18077,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18089,7 +18087,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18099,7 +18097,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18109,7 +18107,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18119,7 +18117,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18129,7 +18127,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18139,7 +18137,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18149,7 +18147,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18159,7 +18157,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18169,7 +18167,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18179,7 +18177,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18189,7 +18187,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18199,7 +18197,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18209,7 +18207,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18219,7 +18217,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18229,7 +18227,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18239,7 +18237,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18249,7 +18247,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18259,7 +18257,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18269,7 +18267,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18279,7 +18277,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18289,7 +18287,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18299,7 +18297,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18309,7 +18307,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18319,7 +18317,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18329,7 +18327,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18339,7 +18337,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18349,7 +18347,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18359,7 +18357,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18369,7 +18367,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18379,7 +18377,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18389,7 +18387,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18399,7 +18397,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18409,7 +18407,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18419,7 +18417,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18429,7 +18427,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18439,7 +18437,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18449,7 +18447,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18459,7 +18457,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18469,7 +18467,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18479,7 +18477,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18489,7 +18487,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18499,7 +18497,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18509,7 +18507,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18519,7 +18517,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18529,7 +18527,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18539,7 +18537,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18549,7 +18547,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18559,7 +18557,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18569,7 +18567,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18579,7 +18577,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18589,7 +18587,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18599,7 +18597,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18609,7 +18607,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18619,7 +18617,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18629,7 +18627,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18639,7 +18637,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18649,7 +18647,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18659,7 +18657,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18669,7 +18667,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18679,7 +18677,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18689,7 +18687,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18699,7 +18697,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18709,7 +18707,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18719,7 +18717,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18729,7 +18727,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18739,7 +18737,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18749,7 +18747,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18759,7 +18757,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18769,7 +18767,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18779,7 +18777,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18789,7 +18787,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18799,7 +18797,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18809,7 +18807,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18819,7 +18817,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18829,7 +18827,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18839,7 +18837,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18849,7 +18847,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18859,7 +18857,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18869,7 +18867,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18879,7 +18877,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18889,7 +18887,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18899,7 +18897,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18909,7 +18907,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18919,7 +18917,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18929,7 +18927,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18939,7 +18937,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18949,7 +18947,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18959,7 +18957,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18969,7 +18967,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18979,7 +18977,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18989,7 +18987,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -18999,7 +18997,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -19009,7 +19007,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -19019,7 +19017,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -19029,7 +19027,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -19039,17 +19037,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 116
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 241,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 116
+                            "parent": 117
                         }
                     },
                     {
@@ -19069,7 +19057,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 254
+                            "parent": 255
                         }
                     },
                     {
@@ -19079,7 +19067,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 254
+                            "parent": 255
                         }
                     },
                     {
@@ -19089,7 +19077,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 254
+                            "parent": 255
                         }
                     },
                     {
@@ -19099,7 +19087,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 254
+                            "parent": 255
                         }
                     },
                     {
@@ -19109,27 +19097,7 @@
                             "isFolder": false,
                             "folderName": "",
                             "collapsed": false,
-                            "parent": 254
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 0,
-                            "isPrefab": false,
-                            "isFolder": true,
-                            "folderName": "HUD",
-                            "collapsed": true,
-                            "parent": -1
-                        }
-                    },
-                    {
-                        "SceneOutlineItem": {
-                            "entity": 13,
-                            "isPrefab": false,
-                            "isFolder": false,
-                            "folderName": "",
-                            "collapsed": false,
-                            "parent": 260
+                            "parent": 255
                         }
                     }
                 ]

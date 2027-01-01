@@ -98,6 +98,9 @@
             "HealthDisplayComponent": null
         },
         {
+            "RespawnTimerDisplayComponent": null
+        },
+        {
             "SceneOutlineItem": {
                 "collapsed": "bool",
                 "entity": "Uint64",
@@ -178,7 +181,18 @@
                             "flags": 2,
                             "children": {
                                 "struct": "uint64_t",
-                                "contents": null
+                                "contents": [
+                                    {
+                                        "uint64_t": {
+                                            "val": 4
+                                        }
+                                    },
+                                    {
+                                        "uint64_t": {
+                                            "val": 5
+                                        }
+                                    }
+                                ]
                             },
                             "components": [
                                 {
@@ -199,7 +213,7 @@
                                         },
                                         "minX": 0.0,
                                         "minY": 0.0,
-                                        "maxX": 221.0163116455078,
+                                        "maxX": 318.97064208984375,
                                         "maxY": 102.5,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
@@ -217,13 +231,16 @@
                                             }
                                         }
                                     }
+                                },
+                                {
+                                    "ParentComponent": null
                                 }
                             ]
                         }
                     },
                     {
                         "PrefabEntity": {
-                            "entity": 3,
+                            "entity": 4,
                             "name": "Text",
                             "flags": 2,
                             "children": {
@@ -247,7 +264,7 @@
                                                 "z": 0.0
                                             }
                                         },
-                                        "alignment": "Left",
+                                        "alignment": "Center",
                                         "wrap": "Word"
                                     }
                                 },
@@ -267,10 +284,10 @@
                                                 "bottom": 0.0
                                             }
                                         },
-                                        "minX": 18.491374969482422,
-                                        "minY": 8.5,
-                                        "maxX": 199.6400909423828,
-                                        "maxY": 89.0,
+                                        "minX": 99.45359802246094,
+                                        "minY": 4.5,
+                                        "maxX": 280.602294921875,
+                                        "maxY": 85.0,
                                         "minAspectRatio": 0.0,
                                         "maxAspectRatio": 0.0,
                                         "minWidth": 0.0,
@@ -281,6 +298,123 @@
                                 },
                                 {
                                     "HealthDisplayComponent": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "PrefabEntity": {
+                            "entity": 5,
+                            "name": "Icon",
+                            "flags": 2,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 0.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 17.491840362548828,
+                                        "minY": 13.0,
+                                        "maxX": 92.0,
+                                        "maxY": 92.0,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "ImageComponent": {
+                                        "texture": {
+                                            "AssetReference<Texture>": {
+                                                "m_AssetPath": "/assets/textures/ui/hud/health_icon.sass"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "ParentComponent": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "PrefabEntity": {
+                            "entity": 3,
+                            "name": "Respawn Timer",
+                            "flags": 2,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "TextComponent": {
+                                        "font": {
+                                            "AssetReference<Font>": {
+                                                "m_AssetPath": "/engine_assets/fonts/CascadiaCode.sass"
+                                            }
+                                        },
+                                        "fontSize": 80,
+                                        "text": "Respawn: 5.0s",
+                                        "textColour": {
+                                            "Vec3": {
+                                                "x": 1.0,
+                                                "y": 1.0,
+                                                "z": 1.0
+                                            }
+                                        },
+                                        "alignment": "Center",
+                                        "wrap": "Word"
+                                    }
+                                },
+                                {
+                                    "WidgetComponent": {
+                                        "visibility": "Visible",
+                                        "updateEnabled": true
+                                    }
+                                },
+                                {
+                                    "RectTransformComponent": {
+                                        "anchors": {
+                                            "Anchors": {
+                                                "left": 0.0,
+                                                "right": 1.0,
+                                                "top": 0.0,
+                                                "bottom": 0.0
+                                            }
+                                        },
+                                        "minX": 0.0,
+                                        "minY": 273.5,
+                                        "maxX": 0.0,
+                                        "maxY": 350.0,
+                                        "minAspectRatio": 0.0,
+                                        "maxAspectRatio": 0.0,
+                                        "minWidth": 0.0,
+                                        "minHeight": 0.0,
+                                        "maxWidth": 0.0,
+                                        "maxHeight": 0.0
+                                    }
+                                },
+                                {
+                                    "RespawnTimerDisplayComponent": null
                                 }
                             ]
                         }
@@ -308,6 +442,26 @@
                             "folderName": "",
                             "collapsed": false,
                             "parent": 0
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 3,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 4,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": 1
                         }
                     },
                     {

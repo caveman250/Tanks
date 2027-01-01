@@ -11,5 +11,7 @@ namespace app
         SPARK_SINGLETON_COMPONENT()
 
         int health = 0;
+
+        float respawnTime = 0.0f;
     };
 }

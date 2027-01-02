@@ -16,6 +16,8 @@ namespace app
 
     void PlayerMovementSystem::OnSimulate(const ecs::QueryResults& results)
     {
+        SPARK_PROFILE_FUNCTION();
+
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
             const auto* session = updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>();

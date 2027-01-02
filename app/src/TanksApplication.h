@@ -25,6 +25,7 @@ namespace app
         static TanksApplication* GetTanksApplication();
 
         void Init() override;
+        void RegisterAppComponents() override;
 
         void CreateInitialSingletonComponents() override;
 

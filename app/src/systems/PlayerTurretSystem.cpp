@@ -219,6 +219,8 @@ namespace app
 
     void PlayerTurretSystem::OnLateUpdate(const ecs::QueryResults& results)
     {
+        SPARK_PROFILE_FUNCTION();
+
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
             const auto& entities = updateData.GetEntities();
@@ -238,6 +240,8 @@ namespace app
 
     void PlayerTurretSystem::OnSimulate(const ecs::QueryResults& results)
     {
+        SPARK_PROFILE_FUNCTION();
+
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {
             const auto& entities = updateData.GetEntities();

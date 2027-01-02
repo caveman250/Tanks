@@ -1,5 +1,6 @@
 #include "TanksApplication.h"
 #include "generated/Classes.generated.h"
+#include "generated/Components.generated.h"
 #include "generated/Systems.generated.h"
 #include "engine/ecs/Prefab.h"
 #include "singleton_components/EnemyWorldStateComponent.h"
@@ -24,6 +25,11 @@ namespace app
         Application::Init();
         se::app_InitClassReflection();
         se::app_InitSystems(&m_World);
+    }
+
+    void TanksApplication::RegisterAppComponents()
+    {
+        se::app_RegisterComponents(&m_World);
     }
 
     void TanksApplication::OnPeerConnected(const se::net::PeerId peer)

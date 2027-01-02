@@ -20,6 +20,7 @@
 #include "engine/geo/components/OBBColliderComponent.h"
 #include "engine/net/util/SimulationUtil.h"
 #include "engine/particles/util/ParticleUtil.h"
+#include "engine/physics/util/PhysicsUtil.h"
 
 namespace app
 {
@@ -34,6 +35,7 @@ namespace app
     }
 
     constexpr float BulletDamage = 20.f;
+    constexpr float BulletKnockback = 4.f;
 
     static void OnBulletHit(const ecs::Id& bullet, const ecs::Id& other)
     {
@@ -75,6 +77,9 @@ namespace app
             }
         }
 
+        const auto& velocity = world->GetComponent<BulletComponent>(bullet)->velocity;
+        physics::util::ApplyImpulse(*world, other, velocity * BulletKnockback, transform->pos);
+
         if (authority && world->HasComponent<EnemyComponent>(other))
         {
             auto* worldState = world->GetSingletonComponent<EnemyWorldStateComponent>();
@@ -105,7 +110,7 @@ namespace app
         const std::function<void(const ecs::Id&, BulletComponent*, geo::components::OBBColliderComponent*)> launch =
             [forward](const ecs::Id&, BulletComponent* component, geo::components::OBBColliderComponent* obb)
             {
-                component->velocity = forward * 10.f;
+                component->velocity = forward * 25.f;
                 obb->onCollisionEnter.Subscribe(OnBulletHit);
             };
         bullet->ForEachEntity(launch);

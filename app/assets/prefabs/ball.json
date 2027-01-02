@@ -1,0 +1,262 @@
+{
+    "structs": [
+        {
+            "Prefab": {
+                "m_Entities": "Array",
+                "m_Outline": "Array",
+                "m_SourcePath": "String"
+            }
+        },
+        {
+            "PrefabEntity": {
+                "children": "Array",
+                "components": "PolymorphicArray",
+                "entity": "Uint64",
+                "flags": "Int32",
+                "name": "String"
+            }
+        },
+        {
+            "uint64_t": {
+                "val": "Uint64"
+            }
+        },
+        {
+            "Internal_ArrayItem": {
+                "offset": "Uint32",
+                "valid": "bool"
+            }
+        },
+        {
+            "SphereColliderComponent": {
+                "center": "Object",
+                "collisionChannel": "Object",
+                "dynamic": "bool",
+                "onCollisionEnter": "Object",
+                "pushable": "bool",
+                "radius": "Float"
+            }
+        },
+        {
+            "Vec3": {
+                "x": "Float",
+                "y": "Float",
+                "z": "Float"
+            }
+        },
+        {
+            "Signal<Id, Id>": {
+                "m_RegisteredHandles": "Array"
+            }
+        },
+        {
+            "SignalHandle": {
+                "functionName": "String",
+                "systemName": "String"
+            }
+        },
+        {
+            "CollisionChannel": {
+                "channel": "String"
+            }
+        },
+        {
+            "MeshComponent": {
+                "materialAsset": "Object",
+                "materialInstanceAsset": "Object",
+                "model": "Object",
+                "renderLayer": "Int32",
+                "visible": "bool"
+            }
+        },
+        {
+            "AssetReference<Model>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AssetReference<Material>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "AssetReference<MaterialInstance>": {
+                "m_AssetPath": "String"
+            }
+        },
+        {
+            "RootComponent": null
+        },
+        {
+            "TransformComponent": {
+                "pos": "Object",
+                "rot": "Object",
+                "scale": "Object"
+            }
+        },
+        {
+            "SceneOutlineItem": {
+                "collapsed": "bool",
+                "entity": "Uint64",
+                "folderName": "String",
+                "isFolder": "bool",
+                "isPrefab": "bool",
+                "parent": "Int32"
+            }
+        },
+        {
+            "RigidBodyComponent": {
+                "angularDamping": "Float",
+                "angularVelocity": "Object",
+                "freezeRotation": "bool",
+                "friction": "Float",
+                "gravityScale": "Float",
+                "linearDamping": "Float",
+                "linearVelocity": "Object",
+                "mass": "Float",
+                "restitution": "Float",
+                "type": "String"
+            }
+        }
+    ],
+    "root": {
+        "Prefab": {
+            "m_Entities": {
+                "struct": "PrefabEntity",
+                "contents": [
+                    {
+                        "PrefabEntity": {
+                            "entity": 1,
+                            "name": "Root",
+                            "flags": 6,
+                            "children": {
+                                "struct": "uint64_t",
+                                "contents": null
+                            },
+                            "components": [
+                                {
+                                    "SphereColliderComponent": {
+                                        "center": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "radius": 1.0,
+                                        "dynamic": true,
+                                        "pushable": false,
+                                        "onCollisionEnter": {
+                                            "Signal<Id, Id>": {
+                                                "m_RegisteredHandles": {
+                                                    "struct": "SignalHandle",
+                                                    "contents": null
+                                                }
+                                            }
+                                        },
+                                        "collisionChannel": {
+                                            "CollisionChannel": {
+                                                "channel": "Default"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "MeshComponent": {
+                                        "model": {
+                                            "AssetReference<Model>": {
+                                                "m_AssetPath": "/assets/models/sphere.sass"
+                                            }
+                                        },
+                                        "materialAsset": {
+                                            "AssetReference<Material>": {
+                                                "m_AssetPath": ""
+                                            }
+                                        },
+                                        "materialInstanceAsset": {
+                                            "AssetReference<MaterialInstance>": {
+                                                "m_AssetPath": "/assets/materials/MI_Ball.sass"
+                                            }
+                                        },
+                                        "renderLayer": 0,
+                                        "visible": true
+                                    }
+                                },
+                                {
+                                    "RootComponent": null
+                                },
+                                {
+                                    "TransformComponent": {
+                                        "pos": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.62,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "rot": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "scale": {
+                                            "Vec3": {
+                                                "x": 0.6,
+                                                "y": 0.6,
+                                                "z": 0.6
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "RigidBodyComponent": {
+                                        "type": "Dynamic",
+                                        "mass": 10.0,
+                                        "friction": 0.6,
+                                        "restitution": 0.5,
+                                        "linearDamping": 0.05,
+                                        "angularDamping": 1.0,
+                                        "gravityScale": 1.0,
+                                        "freezeRotation": false,
+                                        "linearVelocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "angularVelocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "m_Outline": {
+                "struct": "SceneOutlineItem",
+                "contents": [
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 0,
+                            "isPrefab": false,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    }
+                ]
+            },
+            "m_SourcePath": "/source_assets/prefabs/ball.json"
+        }
+    }
+}

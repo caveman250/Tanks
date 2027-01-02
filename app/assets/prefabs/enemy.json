@@ -144,6 +144,20 @@
                 "isPrefab": "bool",
                 "parent": "Int32"
             }
+        },
+        {
+            "RigidBodyComponent": {
+                "angularDamping": "Float",
+                "angularVelocity": "Object",
+                "freezeRotation": "bool",
+                "friction": "Float",
+                "gravityScale": "Float",
+                "linearDamping": "Float",
+                "linearVelocity": "Object",
+                "mass": "Float",
+                "restitution": "Float",
+                "type": "String"
+            }
         }
     ],
     "root": {
@@ -284,6 +298,32 @@
                                 {
                                     "EnemyComponent": {
                                         "moveSpeed": 2.0
+                                    }
+                                },
+                                {
+                                    "RigidBodyComponent": {
+                                        "type": "Kinematic",
+                                        "mass": 1000.0,
+                                        "friction": 0.5,
+                                        "restitution": 0.0,
+                                        "linearDamping": 0.05,
+                                        "angularDamping": 0.5,
+                                        "gravityScale": 1.0,
+                                        "freezeRotation": false,
+                                        "linearVelocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "angularVelocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        }
                                     }
                                 }
                             ]

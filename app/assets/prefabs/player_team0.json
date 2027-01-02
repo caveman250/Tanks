@@ -119,6 +119,20 @@
             }
         },
         {
+            "RigidBodyComponent": {
+                "angularDamping": "Float",
+                "angularVelocity": "Object",
+                "freezeRotation": "bool",
+                "friction": "Float",
+                "gravityScale": "Float",
+                "linearDamping": "Float",
+                "linearVelocity": "Object",
+                "mass": "Float",
+                "restitution": "Float",
+                "type": "String"
+            }
+        },
+        {
             "PlayerComponent": {
                 "moveSpeed": "Float"
             }
@@ -130,7 +144,8 @@
         },
         {
             "PlayerTurretComponent": {
-                "bulletPrefab": "Object"
+                "bulletPrefab": "Object",
+                "fireRate": "Float"
             }
         },
         {
@@ -247,7 +262,7 @@
                                                         "speed": 1.0,
                                                         "loop": true,
                                                         "playing": true,
-                                                        "time": 0.3500373661518097
+                                                        "time": 0.4336205720901489
                                                     }
                                                 }
                                             ]
@@ -280,8 +295,34 @@
                                     }
                                 },
                                 {
+                                    "RigidBodyComponent": {
+                                        "type": "Kinematic",
+                                        "mass": 1000.0,
+                                        "friction": 0.5,
+                                        "restitution": 0.0,
+                                        "linearDamping": 0.05000000074505806,
+                                        "angularDamping": 0.5,
+                                        "gravityScale": 1.0,
+                                        "freezeRotation": false,
+                                        "linearVelocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        },
+                                        "angularVelocity": {
+                                            "Vec3": {
+                                                "x": 0.0,
+                                                "y": 0.0,
+                                                "z": 0.0
+                                            }
+                                        }
+                                    }
+                                },
+                                {
                                     "PlayerComponent": {
-                                        "moveSpeed": 5.0
+                                        "moveSpeed": 6.0
                                     }
                                 },
                                 {
@@ -340,7 +381,7 @@
                                                         "speed": 1.0,
                                                         "loop": true,
                                                         "playing": true,
-                                                        "time": 0.3500373661518097
+                                                        "time": 0.4336205720901489
                                                     }
                                                 }
                                             ]
@@ -374,6 +415,7 @@
                                 },
                                 {
                                     "PlayerTurretComponent": {
+                                        "fireRate": 0.5,
                                         "bulletPrefab": {
                                             "AssetReference<Prefab>": {
                                                 "m_AssetPath": "/assets/prefabs/bullet.sass"
@@ -411,7 +453,7 @@
                     }
                 ]
             },
-            "m_SourcePath": "/source_assets/prefabs/player.json"
+            "m_SourcePath": "/source_assets/prefabs/player_team0.json"
         }
     }
 }

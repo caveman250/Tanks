@@ -17,7 +17,7 @@ namespace app
                .WithSingletonComponent<LocalPlayerStatsComponent>();
     }
 
-    void RespawnSystem::OnUpdate(const ecs::QueryResults& results)
+    void RespawnSystem::OnFixedUpdate(const ecs::QueryResults& results)
     {
         auto* session = results.updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
         auto* respawn = results.updateData.GetSingletonComponent<RespawnComponent>();

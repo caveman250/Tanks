@@ -118,7 +118,6 @@ namespace app
     }
 
     static void AimAndFire(const ecs::Id& entity,
-                           ecs::components::TransformComponent& transform,
                            PlayerTurretComponent& turret,
                            input::InputComponent* input,
                            const camera::ActiveCameraComponent* camera,
@@ -147,7 +146,6 @@ namespace app
             return;
         }
 
-        transform.rot.y = aim->yawDegrees;
         turret.aimYaw = aim->yawDegrees;
 
         if (turret.fireCooldown <= 0.f)
@@ -185,7 +183,7 @@ namespace app
             for (size_t i = 0; i < entities.size(); ++i)
             {
                 const auto& entity = entities[i];
-                auto& transform = transforms[i];
+                const auto& transform = transforms[i];
                 const math::Mat4 parentWorldTransform = transform.parent
                     ? transform.parent->worldTransform
                     : math::Mat4(1.f);
@@ -213,11 +211,31 @@ namespace app
 
                 if (viewportSize.x > 0 && viewportSize.y > 0 && se::net::util::NetworkUtil::IsLocallyOwned(session, entity))
                 {
-                    AimAndFire(entity, transform, turrets[i], input, camera, worldPos, parentWorldTransform, viewportSize);
+                    AimAndFire(entity, turrets[i], input, camera, worldPos, parentWorldTransform, viewportSize);
                 }
             }
         });
     }
+
+    void PlayerTurretSystem::OnLateUpdate(const ecs::QueryResults& results)
+    {
+        ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
+        {
+            const auto& entities = updateData.GetEntities();
+            auto* transforms = updateData.GetComponentArray<ecs::components::TransformComponent>();
+            const auto* turrets = updateData.GetComponentArray<PlayerTurretComponent>();
+            const auto* session = updateData.GetSingletonComponent<se::net::singleton_components::NetworkSessionComponent>();
+
+            for (size_t i = 0; i < entities.size(); ++i)
+            {
+                if (se::net::util::NetworkUtil::IsLocallyOwned(session, entities[i]))
+                {
+                    transforms[i].rot.y = turrets[i].aimYaw;
+                }
+            }
+        });
+    }
+
     void PlayerTurretSystem::OnSimulate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)

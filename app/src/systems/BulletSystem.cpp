@@ -21,7 +21,7 @@ namespace app
                .WithComponent<ecs::components::TransformComponent>();
     }
 
-    void BulletSystem::OnUpdate(const ecs::QueryResults& results)
+    void BulletSystem::OnFixedUpdate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {

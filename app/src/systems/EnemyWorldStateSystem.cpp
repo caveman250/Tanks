@@ -33,7 +33,7 @@ namespace app
                .WithDependency<PlayerMovementSystem>();
     }
 
-    void EnemyWorldStateSystem::OnUpdate(const ecs::QueryResults& results)
+    void EnemyWorldStateSystem::OnFixedUpdate(const ecs::QueryResults& results)
     {
         if (!se::net::util::NetworkUtil::HasAuthority(results.updateData.GetSingletonComponent<const se::net::singleton_components::NetworkSessionComponent>()))
         {

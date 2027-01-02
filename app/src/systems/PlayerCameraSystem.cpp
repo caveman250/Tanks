@@ -19,7 +19,7 @@ namespace app
             .WithSingletonComponent<camera::ActiveCameraComponent>();
     }
 
-    void PlayerCameraSystem::OnUpdate(const ecs::QueryResults& results)
+    void PlayerCameraSystem::OnLateUpdate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {

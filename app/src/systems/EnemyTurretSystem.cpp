@@ -70,7 +70,7 @@ namespace app
         return WorldDirToLocalYaw(newWorldHeading, parentWorldTransform);
     }
 
-    void EnemyTurretSystem::OnUpdate(const ecs::QueryResults& results)
+    void EnemyTurretSystem::OnFixedUpdate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {

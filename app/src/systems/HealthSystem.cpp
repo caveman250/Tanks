@@ -24,7 +24,7 @@ namespace app
                .WithComponent<const ecs::components::TransformComponent>();
     }
 
-    void HealthSystem::OnUpdate(const ecs::QueryResults& results)
+    void HealthSystem::OnFixedUpdate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {

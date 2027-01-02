@@ -10,6 +10,6 @@ namespace app
 
         static ecs::SystemDeclaration GetSystemDeclaration();
 
-        void OnUpdate(const ecs::QueryResults&) override;
+        void OnLateUpdate(const ecs::QueryResults&) override;
     };
 }

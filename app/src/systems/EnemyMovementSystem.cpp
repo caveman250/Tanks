@@ -26,7 +26,7 @@ namespace app
                .WithDependency<EnemyWorldStateSystem>();
     }
 
-    void EnemyMovementSystem::OnUpdate(const ecs::QueryResults& results)
+    void EnemyMovementSystem::OnFixedUpdate(const ecs::QueryResults& results)
     {
         ecs::ForEachArcheType(results, ecs::UpdateMode::SingleThreaded, false, [](const ecs::SystemUpdateData& updateData)
         {

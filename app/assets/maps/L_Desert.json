@@ -16470,20 +16470,63 @@
                             "maxX": 0.0,
                             "maxY": 0.0
                         }
+                    },
+                    {
+                        "ScenePrefabData": {
+                            "prefab": {
+                                "AssetReference<Prefab>": {
+                                    "m_AssetPath": "/assets/prefabs/bullet.sass"
+                                }
+                            },
+                            "pos": {
+                                "Vec3": {
+                                    "x": 153.91807556152344,
+                                    "y": 17.5340576171875,
+                                    "z": 6.037642478942871
+                                }
+                            },
+                            "rot": {
+                                "Vec3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0
+                                }
+                            },
+                            "scale": {
+                                "Vec3": {
+                                    "x": 0.25,
+                                    "y": 0.25,
+                                    "z": 0.25
+                                }
+                            },
+                            "hasRect": false,
+                            "anchors": {
+                                "Anchors": {
+                                    "left": 0.0,
+                                    "right": 0.0,
+                                    "top": 0.0,
+                                    "bottom": 0.0
+                                }
+                            },
+                            "minX": 0.0,
+                            "minY": 0.0,
+                            "maxX": 0.0,
+                            "maxY": 0.0
+                        }
                     }
                 ]
             },
             "m_EditorCameraPos": {
                 "Vec3": {
-                    "x": 39.27571487426758,
-                    "y": 18.500930786132813,
-                    "z": 8.331361770629883
+                    "x": 37.28163528442383,
+                    "y": 29.569923400878906,
+                    "z": 17.554256439208984
                 }
             },
             "m_EditorCameraRot": {
                 "Vec3": {
-                    "x": -0.4850040078163147,
-                    "y": 17.03518295288086,
+                    "x": -0.6100044846534729,
+                    "y": 16.870180130004883,
                     "z": 0.0
                 }
             },
@@ -16496,7 +16539,7 @@
                             "isPrefab": false,
                             "isFolder": false,
                             "folderName": "",
-                            "collapsed": true,
+                            "collapsed": false,
                             "parent": -1
                         }
                     },
@@ -16516,7 +16559,7 @@
                             "isPrefab": false,
                             "isFolder": true,
                             "folderName": "Walls",
-                            "collapsed": true,
+                            "collapsed": false,
                             "parent": -1
                         }
                     },
@@ -16716,7 +16759,7 @@
                             "isPrefab": false,
                             "isFolder": false,
                             "folderName": "",
-                            "collapsed": true,
+                            "collapsed": false,
                             "parent": 2
                         }
                     },
@@ -19036,7 +19079,7 @@
                             "isPrefab": false,
                             "isFolder": true,
                             "folderName": "Lights",
-                            "collapsed": true,
+                            "collapsed": false,
                             "parent": -1
                         }
                     },
@@ -19093,6 +19136,16 @@
                     {
                         "SceneOutlineItem": {
                             "entity": 1,
+                            "isPrefab": true,
+                            "isFolder": false,
+                            "folderName": "",
+                            "collapsed": false,
+                            "parent": -1
+                        }
+                    },
+                    {
+                        "SceneOutlineItem": {
+                            "entity": 2,
                             "isPrefab": true,
                             "isFolder": false,
                             "folderName": "",
